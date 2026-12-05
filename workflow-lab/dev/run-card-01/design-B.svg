@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 600" width="1050" height="600">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#5a4a35" flood-opacity="0.35"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+      <feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.28  0 0 0 0 0.18  0 0 0 -1.1 0.78"/>
+    </filter>
+    <clipPath id="card"><rect x="40" y="23" width="970" height="554" rx="8"/></clipPath>
+
+    <mask id="slice" maskUnits="userSpaceOnUse" x="0" y="0" width="1050" height="600">
+      <rect width="1050" height="600" fill="#fff"/>
+      <polygon points="372,60 412,60 272,370 232,370" fill="#000"/>
+    </mask>
+
+    <pattern id="h1" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="4.4" fill="#fff"/></pattern>
+    <pattern id="h2" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.2" fill="#fff"/></pattern>
+    <pattern id="h3" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#fff"/></pattern>
+    <pattern id="h4" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#fff"/></pattern>
+    <mask id="halftone" maskUnits="userSpaceOnUse" x="540" y="60" width="100" height="240">
+      <rect x="540" y="60" width="100" height="95" fill="url(#h1)"/>
+      <rect x="540" y="155" width="100" height="60" fill="url(#h2)"/>
+      <rect x="540" y="215" width="100" height="40" fill="url(#h3)"/>
+      <rect x="540" y="255" width="100" height="45" fill="url(#h4)"/>
+    </mask>
+
+    <mask id="screen" maskUnits="userSpaceOnUse" x="0" y="0" width="1050" height="600"><rect width="1050" height="600" fill="url(#h2)"/></mask>
+    <g id="joji">
+      <!-- J: hook becomes a half-circle bowl -->
+      <path d="M105 80 H155 V285 A65 65 0 0 1 25 285 H75 A15 15 0 0 0 105 285 Z"/>
+      <!-- O: ring cut by a diagonal slice -->
+      <circle cx="320" cy="215" r="106" fill="none" stroke="#000" stroke-width="58" mask="url(#slice)" style="stroke:inherit"/>
+      <!-- J: angled top, halftone stem, flat-terminal hook -->
+      <polygon points="566,96 610,80 610,292 566,292" mask="url(#halftone)"/>
+      <path d="M566 290 H610 Q610 352 548 352 Q490 352 490 300 H534 Q534 312 548 312 Q566 312 566 290 Z"/>
+      <!-- I: star dot -->
+      <rect x="650" y="150" width="56" height="200"/>
+      <polygon points="678,64 686.2,86.7 710.3,87.5 691.3,102.3 698,125.5 678,112 658,125.5 664.7,102.3 645.7,87.5 669.8,86.7"/>
+    </g>
+  </defs>
+
+  <!-- desk -->
+  <rect width="1050" height="600" fill="#D9D2C5"/>
+  <rect x="40" y="23" width="970" height="554" rx="8" fill="#F6EFE0" filter="url(#shadow)"/>
+  <rect x="40" y="23" width="970" height="554" rx="8" fill="none" stroke="#fff" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="40" y="23" width="970" height="554" filter="url(#grain)" opacity="0.5" clip-path="url(#card)"/>
+
+  <!-- three ink passes, misregistered down and right -->
+  <g clip-path="url(#card)">
+    <g style="isolation:isolate">
+      <use href="#joji" x="16" y="12" fill="#FFD93B" stroke="#FFD93B" mask="url(#screen)" style="mix-blend-mode:multiply"/>
+      <use href="#joji" x="0" y="0" fill="#FF48B0" stroke="#FF48B0" style="mix-blend-mode:multiply"/>
+      <use href="#joji" x="7" y="7" fill="#00A6D6" stroke="#00A6D6" style="mix-blend-mode:multiply"/>
+    </g>
+    <!-- ink dropout speckle -->
+    <g fill="#F6EFE0">
+      <circle cx="130" cy="150" r="2.6"/><circle cx="141" cy="238" r="1.8"/><circle cx="60" cy="330" r="2.2"/>
+      <circle cx="246" cy="118" r="2"/><circle cx="420" cy="260" r="2.8"/><circle cx="195" cy="300" r="1.6"/>
+      <circle cx="370" cy="330" r="2.2"/><circle cx="678" cy="300" r="2.4"/><circle cx="665" cy="215" r="1.6"/>
+      <circle cx="586" cy="330" r="2"/><circle cx="300" cy="102" r="1.8"/><circle cx="105" cy="115" r="1.5"/>
+    </g>
+  </g>
+
+  <!-- tagline -->
+  <text x="72" y="426" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#1B1B24">Letters with opinions.</text>
+
+  <!-- monogram -->
+  <g transform="translate(940 40)" fill="none" stroke="#1B1B24" stroke-width="6" stroke-linecap="butt">
+    <path d="M26 0 V24 A13 13 0 0 1 0 24"/>
+    <path d="M12 44 V20 A13 13 0 0 1 38 20" stroke-opacity="0.85"/>
+  </g>
+
+  <!-- name block -->
+  <g text-anchor="end" fill="#1B1B24">
+    <text x="975" y="136" font-family="'Neue Haas Grotesk Display','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="30">James Johnson</text>
+    <text x="975" y="162" font-family="'Neue Haas Grotesk Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16">Graphic Designer</text>
+    <text x="975" y="184" font-family="'Neue Haas Grotesk Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16">Identity and Type</text>
+  </g>
+
+  <!-- contact block -->
+  <g text-anchor="end" fill="#1B1B24" font-family="'Space Mono',Menlo,'Courier New',monospace" font-size="17">
+    <text x="975" y="422">joji@jojijohnson.studio</text>
+    <text x="975" y="448">+1 (503) 555-0147</text>
+    <text x="975" y="474">jojijohnson.studio</text>
+    <text x="975" y="500">Portland, Oregon</text>
+  </g>
+  <line x1="725" y1="388" x2="975" y2="388" stroke="#1B1B24" stroke-width="1.5"/>
+
+  <!-- slug, registration, swatches -->
+  <text x="72" y="552" font-family="'Space Mono',Menlo,'Courier New',monospace" font-size="11" letter-spacing="1.2" fill="#1B1B24">RISO / 3 PASSES / EDITION OF 250 / NO. 117</text>
+  <g stroke="#1B1B24" stroke-width="1" fill="none">
+    <circle cx="450" cy="548" r="6"/><path d="M439 548 H461 M450 537 V559"/>
+    <circle cx="66" cy="50" r="6"/><path d="M55 50 H77 M66 39 V61"/>
+  </g>
+  <g style="isolation:isolate">
+    <rect x="815" y="540" width="24" height="16" fill="#FF48B0" style="mix-blend-mode:multiply"/>
+    <rect x="833" y="540" width="24" height="16" fill="#00A6D6" style="mix-blend-mode:multiply"/>
+    <rect x="851" y="540" width="24" height="16" fill="#FFD93B" style="mix-blend-mode:multiply"/>
+    <rect x="893" y="540" width="14" height="16" fill="#1B1B24"/>
+  </g>
+  <g>
+    <rect x="911" y="540" width="14" height="16" fill="#1B1B24" fill-opacity="0.5"/>
+    <rect x="929" y="540" width="14" height="16" fill="#1B1B24" fill-opacity="0.2"/>
+    <rect x="947" y="540" width="14" height="16" fill="none" stroke="#1B1B24" stroke-width="1"/>
+  </g>
+</svg>

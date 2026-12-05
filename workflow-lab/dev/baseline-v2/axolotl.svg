@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fff3f8"/><stop offset="1" stop-color="#d9ecff"/></radialGradient>
+<radialGradient id="body" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#ffc4dc"/><stop offset="1" stop-color="#ff9cc3"/></radialGradient>
+<radialGradient id="cap" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#ff7a8f"/><stop offset="1" stop-color="#d94a68"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g fill="#fff" opacity=".8"><circle cx="150" cy="170" r="10"/><circle cx="880" cy="250" r="14"/><circle cx="820" cy="120" r="7"/><circle cx="210" cy="330" r="6"/></g>
+<g fill="#ffb3d1"><path d="M120 820l12-30 12 30 30 12-30 12-12 30-12-30-30-12z" transform="translate(-20 -60) scale(.9)"/><path d="M860 700l10-24 10 24 24 10-24 10-10 24-10-24-24-10z"/></g>
+<ellipse cx="512" cy="935" rx="300" ry="38" fill="#b9cbe8" opacity=".5"/>
+<!-- mushroom stem -->
+<path d="M400 640 Q380 800 350 920 Q512 965 674 920 Q644 800 624 640z" fill="#fff4e6" stroke="#e8cfb4" stroke-width="6"/>
+<path d="M440 700 Q430 800 410 900" stroke="#f0dcc4" stroke-width="10" fill="none" stroke-linecap="round"/>
+<!-- cap -->
+<path d="M170 660 Q170 470 512 470 Q854 470 854 660 Q854 720 780 700 Q512 740 244 700 Q170 720 170 660z" fill="url(#cap)"/>
+<g fill="#fff"><ellipse cx="270" cy="600" rx="40" ry="28"/><ellipse cx="420" cy="540" rx="30" ry="20"/><ellipse cx="620" cy="545" rx="36" ry="24"/><ellipse cx="760" cy="610" rx="34" ry="24"/><ellipse cx="520" cy="655" rx="44" ry="26"/><ellipse cx="350" cy="670" rx="22" ry="14"/><ellipse cx="690" cy="672" rx="24" ry="15"/></g>
+<!-- tail -->
+<path d="M580 500 Q840 540 850 400 Q860 340 800 350 Q790 450 580 450z" fill="#ffaccb"/>
+<!-- body -->
+<ellipse cx="512" cy="480" rx="120" ry="70" fill="url(#body)"/>
+<!-- feet -->
+<ellipse cx="420" cy="535" rx="42" ry="22" fill="#ff9cc3"/><ellipse cx="604" cy="535" rx="42" ry="22" fill="#ff9cc3"/>
+<!-- gills left -->
+<g stroke="#ff6fa3" stroke-width="22" stroke-linecap="round" fill="none">
+<path d="M290 270 Q215 245 175 215"/><path d="M285 310 Q200 310 150 300"/><path d="M290 350 Q215 375 170 395"/>
+<path d="M734 270 Q809 245 849 215"/><path d="M739 310 Q824 310 874 300"/><path d="M734 350 Q809 375 854 395"/></g>
+<g fill="#ff4f8d"><circle cx="175" cy="215" r="16"/><circle cx="150" cy="300" r="16"/><circle cx="170" cy="395" r="16"/><circle cx="849" cy="215" r="16"/><circle cx="874" cy="300" r="16"/><circle cx="854" cy="395" r="16"/></g>
+<!-- head -->
+<ellipse cx="512" cy="340" rx="240" ry="190" fill="url(#body)"/>
+<!-- cheeks -->
+<ellipse cx="365" cy="395" rx="46" ry="30" fill="#ff6f9f" opacity=".6"/><ellipse cx="659" cy="395" rx="46" ry="30" fill="#ff6f9f" opacity=".6"/>
+<!-- eyes -->
+<ellipse cx="405" cy="335" rx="40" ry="48" fill="#2b1a2e"/><ellipse cx="619" cy="335" rx="40" ry="48" fill="#2b1a2e"/>
+<circle cx="418" cy="316" r="16" fill="#fff"/><circle cx="632" cy="316" r="16" fill="#fff"/>
+<circle cx="393" cy="352" r="7" fill="#fff"/><circle cx="607" cy="352" r="7" fill="#fff"/>
+<!-- mouth -->
+<path d="M482 385 Q497 410 512 388 Q527 410 542 385" stroke="#2b1a2e" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- hands -->
+<ellipse cx="450" cy="500" rx="26" ry="20" fill="#ffaccb"/><ellipse cx="574" cy="500" rx="26" ry="20" fill="#ffaccb"/>
+<!-- little hearts -->
+<path d="M200 520c-20-20 10-40 20-18 10-22 40-2 20 18l-20 22z" fill="#ff7aa8"/>
+</svg>

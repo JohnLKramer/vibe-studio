@@ -1,0 +1,1 @@
+A single colossal poster numeral "8" is built from seven extruded slabs, each a different hot color, standing on a neon perspective grid so the grid and blocks read as one piece of lettering, producing the swagger of a movie-poster title card from a world where everything is bigger, shinier and more certain than real life.

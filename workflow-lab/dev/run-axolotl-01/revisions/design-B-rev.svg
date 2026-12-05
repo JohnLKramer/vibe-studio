@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E2A5C"/>
+      <stop offset="1" stop-color="#6C5B9E"/>
+    </linearGradient>
+    <radialGradient id="horizon" cx="0.85" cy="0.72" r="0.45">
+      <stop offset="0" stop-color="#F2B28C" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#F2B28C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="capShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2E2A5C" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#2E2A5C" stop-opacity="0"/>
+      <stop offset="1" stop-color="#F2B28C" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bodyShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D8789A" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#6C5B9E" stop-opacity="0"/>
+      <stop offset="1" stop-color="#F2B28C" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E2A5C" stop-opacity="0"/><stop offset="1" stop-color="#2E2A5C" stop-opacity="0.7"/></linearGradient>
+    <filter id="blurBig" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="blurSoft"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="glow" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.2  0 0 0 0 0.12  0 0 0 0 0.2  0 0 0 0.9 -0.25"/>
+    </filter>
+    <clipPath id="capClip"><path id="capShape" d="M285 640 C282 560 390 512 510 512 C642 512 742 562 740 640 C740 662 700 670 512 670 C322 670 286 662 285 640 Z"/></clipPath>
+    <clipPath id="moundClip"><path d="M250 860 C270 800 400 782 512 782 C640 782 760 800 782 860 Z"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <g id="background">
+    <rect width="1024" height="1024" fill="url(#sky)"/>
+    <rect width="1024" height="1024" fill="url(#horizon)"/>
+    <path d="M0 800 C120 700 260 690 380 740 C500 690 640 680 760 730 C860 690 950 700 1024 740 L1024 1024 L0 1024 Z" fill="#3A4577" filter="url(#blurSoft)"/>
+    <path d="M0 800 C120 700 260 690 380 740 C500 690 640 680 760 730 C860 690 950 700 1024 740" fill="none" stroke="#F2B28C" stroke-width="3" opacity="0.35" filter="url(#blurSoft)"/>
+    <rect y="800" width="1024" height="224" fill="url(#fade)"/>
+    <!-- moon -->
+    <path d="M200 160 A32 32 0 1 0 214 214 A26 26 0 1 1 200 160 Z" fill="#FFE9A6" opacity="0.9"/>
+  </g>
+
+  <!-- distant mushrooms -->
+  <g id="back-mushrooms" filter="url(#blurBig)" opacity="0.7">
+    <path d="M110 820 C112 785 135 770 165 770 C198 770 220 788 222 820 Z" fill="#E0594F"/>
+    <path d="M150 820 C152 840 150 860 146 870 L186 870 C182 860 182 840 184 820 Z" fill="#F6E3CB"/>
+    <path d="M820 800 C822 770 842 756 868 756 C896 756 914 772 916 800 Z" fill="#E0594F"/>
+    <path d="M855 800 C857 820 855 840 852 852 L886 852 C882 840 882 820 884 800 Z" fill="#F6E3CB"/>
+    <circle cx="150" cy="792" r="6" fill="#FFF1DC"/><circle cx="188" cy="788" r="4" fill="#FFF1DC"/>
+    <circle cx="858" cy="780" r="5" fill="#FFF1DC"/>
+  </g>
+
+  <!-- ground -->
+  <g id="ground">
+    <path d="M200 870 C230 805 380 782 512 782 C650 782 800 805 830 870 C830 900 200 900 200 870 Z" fill="#74B07A"/>
+    <path d="M200 870 C230 805 380 782 512 782 C650 782 800 805 830 870 C830 900 200 900 200 870 Z" fill="#2E2A5C" opacity="0.12"/>
+    <path d="M650 790 C740 800 810 830 830 870 C830 890 760 895 700 890 C760 860 720 820 650 790 Z" fill="#F2B28C" opacity="0.3"/>
+    <rect x="200" y="780" width="640" height="120" filter="url(#grain)" opacity="0.35" clip-path="url(#moundClip)"/>
+    <!-- tiny ferns -->
+    <g fill="none" stroke="#5A7F6B" stroke-width="3" stroke-linecap="round">
+      <path d="M300 836 C300 815 306 805 318 798"/><path d="M300 826 l-10 -6 M302 818 l12 -4 M306 810 l-9 -8"/>
+      <path d="M722 842 C724 822 716 810 704 804"/><path d="M722 832 l10 -6 M718 822 l-12 -2"/>
+    </g>
+  </g>
+
+  <!-- mushroom stem -->
+  <g id="stem">
+    <path d="M440 650 C436 715 428 765 408 800 C450 822 585 820 622 800 C600 765 596 712 586 650 Z" fill="#F6E3CB"/>
+    <path d="M440 650 C436 715 428 765 408 800 C430 812 470 818 500 819 C470 770 470 700 480 650 Z" fill="#6C5B9E" opacity="0.18"/>
+    <path d="M586 650 C596 712 600 765 622 800 L606 806 C590 765 584 712 574 650 Z" fill="#F2B28C" opacity="0.45"/>
+    <path d="M436 676 C480 690 550 692 592 674" fill="none" stroke="#E8C9A6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M432 690 C480 706 555 708 598 688 C596 698 560 716 515 716 C470 716 440 704 432 690 Z" fill="#F6E3CB" stroke="#E8C9A6" stroke-width="2"/>
+    <!-- snail -->
+    <g id="snail" transform="translate(-14 0) translate(580 780) scale(1.6) translate(-580 -780)">
+      <path d="M548 770 C548 760 560 756 575 758 C592 760 606 764 612 770 C612 778 596 780 580 780 C562 780 548 780 548 770 Z" fill="#E8C9A6"/>
+      <path d="M598 764 C600 756 604 752 608 750" fill="none" stroke="#E8C9A6" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="609" cy="749" r="2.5" fill="#3B2536"/>
+      <circle cx="568" cy="750" r="17" fill="#FF8FA3" stroke="#C94A68" stroke-width="1.5"/>
+      <path d="M568 750 m-2 0 a5 5 0 1 1 6 4 a9 9 0 1 1 -11 -9" fill="none" stroke="#C94A68" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- cap -->
+  <g id="cap">
+    <path d="M300 648 C340 690 430 700 512 700 C600 700 690 692 728 648 C700 668 600 676 512 676 C420 676 330 668 300 648 Z" fill="#F6E3CB" stroke="#E8C9A6" stroke-width="2" stroke-linejoin="round"/>
+    <use href="#capShape" fill="#E0594F"/>
+    <path d="M285 640 C282 560 390 512 510 512 C642 512 742 562 740 640 C740 662 700 670 512 670 C322 670 286 662 285 640 Z" fill="url(#capShade)"/>
+    <g clip-path="url(#capClip)">
+      <rect x="280" y="505" width="470" height="170" filter="url(#grain)" opacity="0.4"/>
+      <g fill="#FFF1DC">
+        <ellipse cx="335" cy="612" rx="17" ry="12"/>
+        <ellipse cx="400" cy="560" rx="11" ry="8"/>
+        <ellipse cx="372" cy="648" rx="9" ry="6"/>
+        <ellipse cx="640" cy="568" rx="14" ry="10"/>
+        <ellipse cx="690" cy="622" rx="19" ry="13"/>
+        <ellipse cx="610" cy="644" rx="8" ry="6"/>
+        <ellipse cx="470" cy="632" rx="7" ry="5"/>
+        <ellipse cx="560" cy="534" rx="10" ry="7"/>
+      </g>
+      <path d="M620 520 C690 540 735 580 738 630" fill="none" stroke="#F2B28C" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+    </g>
+    <path d="M352 585 C372 552 410 536 450 532" fill="none" stroke="#FFF1DC" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+    <path d="M285 640 C340 676 420 674 512 674 C620 674 700 670 740 640" fill="none" stroke="#C94A48" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- axolotl -->
+  <g id="axolotl">
+    <!-- cast shadow on cap -->
+    <ellipse cx="510" cy="574" rx="112" ry="24" fill="#6B1F3A" opacity="0.5" filter="url(#blurSoft)"/>
+    <!-- tail curled around cap side, over the edge -->
+    <path d="M572 545 C650 550 718 580 738 640 C746 670 722 690 700 684" fill="none" stroke="#D4678A" stroke-width="32" stroke-linecap="round"/>
+    <path d="M572 545 C650 550 718 580 738 640 C746 670 722 690 700 684" fill="none" stroke="#F7B6C8" stroke-width="25" stroke-linecap="round"/>
+    <path d="M580 540 C650 545 716 574 736 628" fill="none" stroke="#F2B28C" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+    <!-- legs dangling over front edge -->
+    <g stroke="#D4678A" stroke-width="2.5" stroke-linecap="round">
+      <ellipse cx="462" cy="598" rx="23" ry="30" fill="#F7B6C8"/>
+      <ellipse cx="562" cy="600" rx="24" ry="31" fill="#F7B6C8"/>
+    </g>
+    <g fill="#E8809F" opacity="0.8">
+      <circle cx="452" cy="622" r="4"/><circle cx="463" cy="626" r="4"/><circle cx="474" cy="622" r="4"/>
+      <circle cx="552" cy="625" r="4"/><circle cx="563" cy="629" r="4"/><circle cx="574" cy="625" r="4"/>
+    </g>
+    <!-- body -->
+    <ellipse cx="514" cy="520" rx="76" ry="62" fill="#F7B6C8" stroke="#D4678A" stroke-width="2.5"/>
+    <ellipse cx="514" cy="520" rx="76" ry="62" fill="url(#bodyShade)"/>
+    <!-- hands on tummy -->
+    <g fill="#F7B6C8" stroke="#D4678A" stroke-width="2" stroke-linecap="round">
+      <circle cx="482" cy="542" r="15"/>
+      <circle cx="546" cy="542" r="15"/>
+    </g>
+    <g stroke="#D4678A" stroke-width="1.5" stroke-linecap="round">
+      <path d="M476 548 l0 5 M483 550 l0 5 M490 548 l1 4"/>
+      <path d="M552 548 l0 5 M545 550 l0 5 M538 548 l-1 4"/>
+    </g>
+    <!-- back freckles -->
+    <g fill="#E8809F" opacity="0.7">
+      <circle cx="560" cy="490" r="3"/><circle cx="574" cy="506" r="2.5"/><circle cx="546" cy="480" r="2"/>
+    </g>
+
+    <!-- head, tilted -->
+    <g id="head" transform="rotate(-8 512 420)">
+      <!-- gills left -->
+      <g fill="none" stroke="#E8809F" stroke-linecap="round" stroke-width="12">
+        <path d="M420 400 C385 392 360 372 352 340 C350 332 356 326 362 330"/>
+        <path d="M416 422 C372 424 336 410 318 382 C312 374 318 366 326 370"/>
+        <path d="M424 444 C392 456 362 452 342 436 C336 430 340 422 348 424"/>
+      </g>
+      <g fill="none" stroke="#E8809F" stroke-linecap="round" stroke-width="6">
+        <path d="M382 388 C372 376 372 364 380 356"/>
+        <path d="M356 412 C346 402 344 390 352 384"/>
+        <path d="M382 452 C378 438 382 430 392 428"/>
+      </g>
+      <!-- gills right -->
+      <g fill="none" stroke="#E8809F" stroke-linecap="round" stroke-width="12">
+        <path d="M606 396 C640 386 668 364 676 330 C678 322 672 318 666 322"/>
+        <path d="M610 420 C652 420 692 404 706 372 C710 364 704 358 697 362"/>
+        <path d="M604 444 C634 458 662 456 680 440 C686 434 682 426 675 428"/>
+      </g>
+      <g fill="none" stroke="#E8809F" stroke-linecap="round" stroke-width="6">
+        <path d="M644 380 C654 368 654 356 646 348"/>
+        <path d="M668 408 C676 398 678 386 672 378"/>
+        <path d="M640 452 C646 440 644 432 636 428"/>
+      </g>
+      <!-- head shape -->
+      <ellipse cx="512" cy="425" rx="110" ry="86" fill="#F7B6C8" stroke="#E8809F" stroke-width="2"/>
+      <ellipse cx="512" cy="425" rx="110" ry="86" fill="url(#bodyShade)"/>
+      <path d="M590 350 C625 372 630 420 610 462" fill="none" stroke="#F2B28C" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+      <path d="M440 372 C462 354 490 348 516 350" fill="none" stroke="#FFF1DC" stroke-width="5" stroke-linecap="round" opacity="0.25"/>
+      <!-- clover flower behind right gill -->
+      <g id="clover">
+        <circle cx="600" cy="352" r="9" fill="#FFF1DC"/><circle cx="614" cy="344" r="9" fill="#FFF1DC"/>
+        <circle cx="612" cy="360" r="9" fill="#FFF1DC"/><circle cx="598" cy="338" r="8" fill="#FFF1DC"/>
+        <circle cx="606" cy="351" r="6" fill="#F2B28C"/>
+      </g>
+      <!-- blush -->
+      <ellipse cx="438" cy="468" rx="26" ry="15" fill="#FF8FA3" opacity="0.65"/>
+      <ellipse cx="588" cy="468" rx="26" ry="15" fill="#FF8FA3" opacity="0.65"/>
+      <!-- eyes -->
+      <ellipse cx="466" cy="448" rx="11" ry="13.5" fill="#3B2536"/>
+      <ellipse cx="558" cy="448" rx="11" ry="13.5" fill="#3B2536"/>
+      <circle cx="470" cy="443" r="4" fill="#FFFFFF"/>
+      <circle cx="562" cy="443" r="4" fill="#FFFFFF"/>
+      <!-- mouth w -->
+      <path d="M496 468 C500 478 510 478 512 469 C514 478 524 478 528 468" fill="none" stroke="#3B2536" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- fireflies -->
+  <g id="fireflies" fill="#FFE9A6">
+    <g filter="url(#glow)" opacity="0.9">
+      <circle cx="240" cy="470" r="9"/><circle cx="800" cy="400" r="10"/><circle cx="330" cy="330" r="7"/>
+      <circle cx="740" cy="520" r="8"/><circle cx="210" cy="640" r="8"/><circle cx="850" cy="640" r="7"/><circle cx="620" cy="250" r="6"/>
+    </g>
+    <circle cx="240" cy="470" r="4"/><circle cx="800" cy="400" r="4.5"/><circle cx="330" cy="330" r="3"/>
+    <circle cx="740" cy="520" r="3.5"/><circle cx="210" cy="640" r="3.5"/><circle cx="850" cy="640" r="3"/><circle cx="620" cy="250" r="2.5"/>
+  </g>
+
+  <!-- foreground grass -->
+  <g id="grass" fill="#4E9A6A" stroke="#4E9A6A" stroke-width="2" stroke-linejoin="round">
+    <path d="M330 900 C334 860 322 830 300 800 C336 822 350 860 350 900 Z"/>
+    <path d="M352 900 C360 870 372 848 392 832 C380 856 376 880 374 900 Z"/>
+    <path d="M690 900 C688 866 702 838 726 818 C714 846 712 874 714 900 Z"/>
+    <path d="M712 900 C722 876 742 860 766 856 C746 868 736 884 734 900 Z"/>
+  <path d="M262 900 C266 872 256 850 240 834 C268 846 280 872 282 900 Z"/>
+    <path d="M790 900 C792 878 806 862 826 856 C812 872 808 886 810 900 Z"/>
+  </g>
+  <path d="M0 920 C200 890 380 905 512 898 C680 905 840 890 1024 920 L1024 1024 L0 1024 Z" fill="#5A7F6B" opacity="0.0"/>
+</svg>

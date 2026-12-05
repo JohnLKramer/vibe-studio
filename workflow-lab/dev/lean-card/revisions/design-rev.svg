@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 600" width="1050" height="600">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0V24M0 24H24" fill="none" stroke="#E3DCCB" stroke-width="1"/>
+    </pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.1  0 0 0 0 0.12  0.055 0 0 0 0"/>
+    </filter>
+    <filter id="stamp" x="-10%" y="-30%" width="120%" height="170%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="rough"/>
+      <feDropShadow in="rough" dx="0" dy="2" stdDeviation="1" flood-color="#1B1B1F" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="1050" height="600" fill="#F4EFE4"/>
+  <rect width="1050" height="600" fill="url(#grid)"/>
+  <!-- cobalt cut-paper panel -->
+  <path d="M700 0H1050V600H672Z" fill="#2438E8"/>
+  <path d="M700 0L672 600" stroke="#1B1B1F" stroke-opacity="0.25" stroke-width="3" transform="translate(-3 0)"/>
+
+  <!-- crop marks -->
+  <g stroke="#1B1B1F" stroke-width="1.2" fill="none">
+    <path d="M6 24H16M24 6V16"/>
+    <path d="M6 576H16M24 594V584"/>
+  </g>
+  <g stroke="#F4EFE4" stroke-width="1.2" fill="none">
+    <path d="M1044 24H1034M1026 6V16"/>
+    <path d="M1044 576H1034M1026 594V584"/>
+  </g>
+
+  <!-- rejected rows -->
+  <g fill="#1B1B1F" stroke="#1B1B1F" opacity="0.68">
+    <!-- row 1 heavy geometric sans -->
+    <g transform="translate(48 60) scale(0.38)" fill="none" stroke-width="22">
+      <path d="M55 0V67A22 22 0 0 1 11 67"/>
+      <ellipse cx="121" cy="50" rx="30" ry="39"/>
+      <path d="M231 0V67A22 22 0 0 1 187 67"/>
+      <path d="M267 0V100"/>
+    </g>
+    <!-- row 2 high-contrast serif -->
+    <g transform="translate(48 112) scale(0.38)" stroke="none">
+      <rect x="32" y="4" width="16" height="66"/>
+      <rect x="14" y="0" width="52" height="5"/>
+      <path d="M40 66V76Q40 95 16 95" fill="none" stroke="#1B1B1F" stroke-width="12"/>
+      <circle cx="13" cy="88" r="7"/>
+      <path fill-rule="evenodd" d="M80 50a41 50 0 1 0 82 0a41 50 0 1 0 -82 0ZM97 50a24 44 0 1 0 48 0a24 44 0 1 0 -48 0Z"/>
+      <g transform="translate(176 0)">
+        <rect x="32" y="4" width="16" height="66"/>
+        <rect x="14" y="0" width="52" height="5"/>
+        <path d="M40 66V76Q40 95 16 95" fill="none" stroke="#1B1B1F" stroke-width="12"/>
+        <circle cx="13" cy="88" r="7"/>
+      </g>
+      <rect x="268" y="4" width="16" height="92"/>
+      <rect x="256" y="0" width="40" height="5"/>
+      <rect x="256" y="95" width="40" height="5"/>
+    </g>
+    <!-- row 3 rounded monoline -->
+    <g transform="translate(48 164) scale(0.38)" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M56 5V68A22 22 0 0 1 12 68"/>
+      <ellipse cx="108" cy="50" rx="35" ry="45"/>
+      <path d="M216 5V68A22 22 0 0 1 172 68"/>
+      <path d="M233 5V95"/>
+    </g>
+    <!-- row 4 slab -->
+    <g transform="translate(48 216) scale(0.38)" stroke="none">
+      <rect x="15" y="0" width="60" height="12"/>
+      <rect x="35" y="0" width="20" height="70"/>
+      <path d="M45 60V72Q45 91 20 91" fill="none" stroke="#1B1B1F" stroke-width="18"/>
+      <rect x="11" y="68" width="12" height="24"/>
+      <rect x="98" y="9" width="72" height="82" rx="28" fill="none" stroke="#1B1B1F" stroke-width="18"/>
+      <g transform="translate(193 0)">
+        <rect x="15" y="0" width="60" height="12"/>
+        <rect x="35" y="0" width="20" height="70"/>
+        <path d="M45 60V72Q45 91 20 91" fill="none" stroke="#1B1B1F" stroke-width="18"/>
+        <rect x="11" y="68" width="12" height="24"/>
+      </g>
+      <rect x="302" y="0" width="60" height="12"/>
+      <rect x="322" y="0" width="20" height="100"/>
+      <rect x="302" y="88" width="60" height="12"/>
+    </g>
+  </g>
+
+  <!-- reviewer notes on rejects -->
+  <g font-family="'Bradley Hand','Marker Felt','Segoe Print',cursive" font-size="16" fill="#E5322D">
+    <text x="200" y="84" transform="rotate(-2 200 84)">too corporate</text>
+    <text x="200" y="136" transform="rotate(1.5 200 136)">too fancy</text>
+    <text x="200" y="188" transform="rotate(-1 200 188)">too shy</text>
+    <text x="200" y="240" transform="rotate(2 200 240)">too stiff</text>
+  </g>
+
+  <g stroke="#E5322D" stroke-width="1.8" stroke-linecap="round" fill="none">
+    <path d="M44 82L158 76"/>
+    <path d="M45 131L170 135"/>
+    <path d="M44 186L150 181"/>
+    <path d="M46 233L190 238"/>
+  </g>
+
+  <!-- hero: misregistered cobalt shadow -->
+  <g transform="translate(57 314) scale(1.85)" fill="none" stroke="#2438E8" stroke-width="24">
+    <path d="M58 0V62Q58 88 34 88Q12 88 12 66"/>
+    <rect x="92" y="12" width="56" height="76" rx="28"/>
+    <g transform="translate(170 0)"><path d="M58 0V62Q58 88 34 88Q12 88 12 66"/></g>
+    <path d="M270 0V100"/>
+  </g>
+  <!-- hero: tangerine letters, inline -->
+  <g transform="translate(48 305) scale(1.85)" fill="none">
+    <g stroke="#FF6A2B" stroke-width="24">
+      <path d="M58 0V62Q58 88 34 88Q12 88 12 66"/>
+      <rect x="92" y="12" width="56" height="76" rx="28"/>
+      <g transform="translate(170 0)"><path d="M58 0V62Q58 88 34 88Q12 88 12 66"/></g>
+      <path d="M270 0V100"/>
+    </g>
+    <g stroke="#F4EFE4" stroke-width="2.4">
+      <path d="M58 20V62Q58 88 34 88Q12 88 12 74"/>
+      <rect x="92" y="12" width="56" height="76" rx="28"/>
+      <g transform="translate(170 0)"><path d="M58 20V62Q58 88 34 88Q12 88 12 74"/></g>
+      <path d="M270 20V90"/>
+    </g>
+    <g fill="#FF3E9A" stroke="none">
+      <circle cx="58" cy="11" r="7.5"/>
+      <circle cx="228" cy="11" r="7.5"/>
+      <circle cx="270" cy="11" r="7.5"/>
+    </g>
+  </g>
+
+  <!-- red pencil loop, clears all letters, overshoots once -->
+  <g transform="rotate(-1 300 400)" fill="none" stroke="#E5322D" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3.6" d="M120 286C250 279 420 281 510 286C566 290 596 320 596 400C596 470 576 512 506 516C380 524 220 522 110 514C50 508 20 470 20 400C20 330 50 292 120 286C200 282 280 282 345 288"/>
+  </g>
+
+  <!-- keep tick -->
+  <g fill="none" stroke="#E5322D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-3 520 262)">
+    <path d="M470 258L478 267L492 248"/>
+  </g>
+  <text x="500" y="264" font-family="'Bradley Hand','Marker Felt','Segoe Print',cursive" font-size="18" fill="#E5322D" transform="rotate(-3 520 262)">keep</text>
+
+  <!-- handwritten notes + arrow toward the contact panel -->
+  <text x="52" y="556" font-family="'Bradley Hand','Marker Felt','Segoe Print',cursive" font-size="22" fill="#E5322D" transform="rotate(-2 52 556)">kerned by hand, always</text>
+  <text x="440" y="214" font-family="'Bradley Hand','Marker Felt','Segoe Print',cursive" font-size="20" fill="#E5322D" transform="rotate(-3 440 214)">James → Joji, approved.</text>
+  <g fill="none" stroke="#E5322D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M628 204C646 200 660 206 672 224"/>
+    <path d="M663 224L673 227L676 216"/>
+  </g>
+
+  <!-- registration mark logo -->
+  <g stroke="#F4EFE4" stroke-width="1.8" fill="none">
+    <circle cx="985" cy="72" r="14"/>
+    <path d="M957 72H1013M985 44V100"/>
+  </g>
+  <circle cx="985" cy="72" r="3.4" fill="#FF6A2B"/>
+
+  <!-- contact block on cobalt -->
+  <text x="728" y="240" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="-0.6" fill="#F4EFE4">Joji Johnson</text>
+  <text x="728" y="270" font-family="'Courier New', Courier, monospace" font-size="15" fill="#F4EFE4">Graphic Designer &amp; Letter Nerd</text>
+  <rect x="728" y="288" width="120" height="6" fill="#FF6A2B"/>
+  <g fill="#FF6A2B">
+    <rect x="728" y="331" width="10" height="10"/>
+    <rect x="728" y="371" width="10" height="10"/>
+    <rect x="728" y="411" width="10" height="10"/>
+  </g>
+  <g font-family="'Courier New', Courier, monospace" font-size="17" font-weight="700" fill="#F4EFE4">
+    <text x="752" y="341">joji@jojijohnson.design</text>
+    <text x="752" y="381">415 555 0142</text>
+    <text x="752" y="421">jojijohnson.design</text>
+  </g>
+
+  <!-- stamp, overlaps panel edge -->
+  <g transform="translate(632 538) rotate(-8)" filter="url(#stamp)" fill="none" stroke="#E5322D">
+    <rect x="-108" y="-27" width="216" height="54" stroke="none" fill="#F4EFE4"/>
+    <rect x="-108" y="-27" width="216" height="54" stroke-width="3.4"/>
+    <rect x="-102" y="-21" width="204" height="42" stroke-width="1.2"/>
+    <text x="0" y="9" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="26" letter-spacing="2" fill="#E5322D" stroke="none">APPROVED J.J.</text>
+  </g>
+
+  <!-- masking tape -->
+  <g transform="translate(22 20) rotate(-40)">
+    <path d="M-42 -13L-39 -7L-43 0L-39 6L-42 13L41 13L43 6L39 0L43 -7L41 -13Z" fill="#F2D98A" opacity="0.7"/>
+  </g>
+
+  <!-- paper grain -->
+  <rect width="1050" height="600" filter="url(#grain)"/>
+</svg>

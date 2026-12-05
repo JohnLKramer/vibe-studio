@@ -1,0 +1,3 @@
+The card is a single die-cut piece of heavy stock whose outline is a hand-drawn, wobbly speech-bubble-meets-paint-splat shape, so it can't be squared up in a wallet and sits in your hand like a sticker you want to keep. When you flip it, the back is a clear acetate window, so Joji's name on the front lines up with a different layer of his own work seen through it, and turning the card in the light makes the two layers slide against each other.
+
+What it proves: Joji thinks about how people will hold and handle a design, not just how it looks flat. He broke the rectangle, used the material as part of the layout, and made the card reward being turned over, which is a designer's control of form, layering and surprise.

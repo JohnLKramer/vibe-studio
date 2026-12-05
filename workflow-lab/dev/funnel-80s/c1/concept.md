@@ -1,0 +1,1 @@
+A flat neon vector grid, the kind drawn on an arcade cabinet's CRT, is being punched upward from underneath by a heap of solid, glossy, wildly coloured blocks, so the grid's rigid order visibly ripples and gives way, producing the giddy overload of a game cabinet that has been pushed too far at 11pm.

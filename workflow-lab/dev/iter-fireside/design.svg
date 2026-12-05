@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="glow" cx="200" cy="470" r="720" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#FF9A2E" stop-opacity="0.55"/>
+<stop offset="0.3" stop-color="#FF8A1F" stop-opacity="0.25"/>
+<stop offset="0.7" stop-color="#B3260F" stop-opacity="0.07"/>
+<stop offset="1" stop-color="#B3260F" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="vig" cx="300" cy="500" r="800" gradientUnits="userSpaceOnUse">
+<stop offset="0.45" stop-color="#0E0A10" stop-opacity="0"/>
+<stop offset="1" stop-color="#0E0A10" stop-opacity="0.85"/>
+</radialGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#3A2620"/><stop offset="0.4" stop-color="#1A1220"/><stop offset="1" stop-color="#0E0A10"/>
+</linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#4a2c1a"/><stop offset="0.45" stop-color="#2B1D22"/><stop offset="1" stop-color="#0E0A10"/>
+</linearGradient>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#8A4A24"/><stop offset="0.35" stop-color="#5a2a1a"/><stop offset="1" stop-color="#1e0e0e"/>
+</linearGradient>
+<linearGradient id="flannel" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#4F7FB8"/><stop offset="0.5" stop-color="#2E5288"/><stop offset="1" stop-color="#16264A"/>
+</linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#E9A56A"/><stop offset="0.6" stop-color="#9c5f40"/><stop offset="1" stop-color="#4a2a28"/>
+</linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#3a2a28"/><stop offset="0.5" stop-color="#5a3a2a"/><stop offset="1" stop-color="#2a1d22"/>
+</linearGradient>
+<radialGradient id="firein" cx="200" cy="540" r="140" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#FFC24A"/><stop offset="0.5" stop-color="#E8501A"/><stop offset="1" stop-color="#2a0e0a"/>
+</radialGradient>
+<pattern id="check" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+<rect width="14" height="14" fill="none"/>
+<rect width="7" height="14" fill="#0a1636" opacity="0.35"/>
+<rect width="14" height="7" fill="#0a1636" opacity="0.35"/>
+</pattern>
+</defs>
+
+<!-- base -->
+<rect width="1024" height="1024" fill="#0E0A10"/>
+<rect y="0" width="1024" height="470" fill="url(#wall)"/>
+<!-- faint bookshelf -->
+<g fill="none" stroke="#2B1D22" stroke-width="3" opacity="0.7">
+<rect x="620" y="40" width="380" height="430"/>
+<path d="M620 140H1000M620 240H1000M620 340H1000M720 40V470M830 40V470M920 40V470"/>
+</g>
+<g fill="#1f1418" opacity="0.8">
+<rect x="630" y="100" width="14" height="40"/><rect x="650" y="110" width="12" height="30"/><rect x="668" y="95" width="16" height="45"/>
+<rect x="735" y="200" width="14" height="40"/><rect x="755" y="208" width="18" height="32"/>
+<rect x="640" y="300" width="16" height="40"/><rect x="845" y="300" width="14" height="40"/>
+</g>
+<!-- window -->
+<rect x="415" y="110" width="130" height="190" fill="#1F3550"/>
+<rect x="415" y="110" width="130" height="190" fill="#0E0A10" opacity="0.35"/>
+<path d="M480 110V300M415 205H545" stroke="#0E0A10" stroke-width="7"/>
+<rect x="410" y="105" width="140" height="200" fill="none" stroke="#2B1D22" stroke-width="8"/>
+<g fill="#9fb8d0" opacity="0.8"><circle cx="440" cy="150" r="2.5"/><circle cx="505" cy="175" r="2"/><circle cx="455" cy="250" r="3"/><circle cx="520" cy="270" r="2"/><circle cx="500" cy="130" r="1.8"/></g>
+
+<!-- floor -->
+<rect y="470" width="1024" height="554" fill="url(#floor)"/>
+<g stroke="#1A0F0C" stroke-width="2" opacity="0.8" fill="none">
+<path d="M200 470L-300 1024M200 470L-120 1024M200 470L60 1024M200 470L230 1024M200 470L400 1024M200 470L580 1024M200 470L770 1024M200 470L960 1024M200 470L1150 1024M200 470L1400 1024"/>
+<path d="M0 490H1024M0 520H1024M0 565H1024M0 625H1024M0 710H1024M0 830H1024M0 960H1024" stroke-width="1" opacity="0.5"/>
+</g>
+<g stroke="#8A4A24" stroke-width="1.5" opacity="0.35" fill="none">
+<path d="M130 600Q250 640 330 720M300 640Q380 700 470 790M80 760Q200 800 300 900"/>
+<path d="M560 880Q700 900 830 960M640 820Q760 830 900 870"/>
+</g>
+<g fill="#1A0F0C" opacity="0.7"><ellipse cx="700" cy="860" rx="9" ry="4"/><ellipse cx="170" cy="880" rx="8" ry="3.5"/><ellipse cx="880" cy="780" rx="7" ry="3"/></g>
+<!-- floor reflection -->
+<ellipse cx="210" cy="640" rx="110" ry="180" fill="#FF8A1F" opacity="0.22"/>
+<ellipse cx="220" cy="700" rx="40" ry="140" fill="#FFC24A" opacity="0.18"/>
+
+<!-- chimney / hearth -->
+<path d="M30 0H360V610H30Z" fill="url(#stone)"/>
+<g stroke="#1A0F0C" stroke-width="2" opacity="0.7" fill="none">
+<path d="M30 60H360M30 120H360M30 180H360M30 330H360M30 400H360M30 470H360M30 540H360"/>
+<path d="M90 0V60M200 0V60M300 60V120M150 60V120M60 120V180M240 120V180M330 180V250M110 180V250M200 330V340M80 400V470M310 400V470M60 470V540M150 470V540M290 470V540M240 540V610"/>
+</g>
+<!-- stones highlight left -->
+<path d="M30 0H110V610H30Z" fill="#C9783A" opacity="0.12"/>
+<!-- mantel -->
+<rect x="10" y="248" width="370" height="38" fill="#5a3320"/>
+<rect x="10" y="248" width="370" height="8" fill="#C9783A"/>
+<rect x="10" y="286" width="370" height="6" fill="#1A0F0C" opacity="0.7"/>
+<!-- mantel items -->
+<rect x="60" y="214" width="14" height="34" fill="#D8CFC4" opacity="0.85"/>
+<rect x="60" y="214" width="14" height="34" fill="#2B1D22" opacity="0.25"/>
+<rect x="150" y="200" width="56" height="48" rx="4" fill="#8A4A24"/>
+<rect x="150" y="200" width="20" height="48" rx="4" fill="#C9783A" opacity="0.7"/>
+<circle cx="180" cy="224" r="16" fill="#FFC24A" opacity="0.85"/><circle cx="180" cy="224" r="16" fill="none" stroke="#1A0F0C" stroke-width="2"/>
+<path d="M180 224V214M180 224L188 228" stroke="#1A0F0C" stroke-width="2"/>
+<path d="M290 248V215Q290 205 296 200V176H308V200Q314 205 314 215V248Z" fill="#14100f"/>
+<path d="M293 248V215Q293 207 297 202V178" stroke="#C9783A" stroke-width="2" fill="none" opacity="0.7"/>
+<!-- firebox -->
+<path d="M100 600V380Q100 330 150 322H250Q300 330 300 380V600Z" fill="#0a0507"/>
+<path d="M100 600V380Q100 330 150 322H250Q300 330 300 380V600Z" fill="url(#firein)" opacity="0.65"/>
+<path d="M95 605V378Q95 322 150 314H250Q305 322 305 378V605" fill="none" stroke="#1A0F0C" stroke-width="10"/>
+<!-- hearth slab -->
+<path d="M70 600H330L370 640H30Z" fill="#4a3228"/>
+<path d="M70 600H330L340 610H60Z" fill="#C9783A" opacity="0.5"/>
+<!-- logs -->
+<g>
+<rect x="120" y="540" width="160" height="30" rx="14" fill="#2a1410"/>
+<rect x="135" y="515" width="130" height="28" rx="13" fill="#3a1c12"/>
+<rect x="150" y="494" width="100" height="26" rx="12" fill="#4a2616"/>
+<path d="M135 520Q200 508 265 520" stroke="#E8501A" stroke-width="3" fill="none"/>
+<path d="M150 498Q200 490 250 498" stroke="#FFC24A" stroke-width="2" fill="none" opacity="0.8"/>
+<ellipse cx="200" cy="572" rx="90" ry="14" fill="#B3260F"/>
+<ellipse cx="200" cy="574" rx="60" ry="8" fill="#FF8A1F"/>
+<ellipse cx="190" cy="574" rx="25" ry="4" fill="#FFE9A8"/>
+</g>
+<!-- flames -->
+<path d="M130 520Q110 440 150 400Q150 440 170 420Q165 370 200 330Q215 380 235 370Q240 410 255 400Q290 450 270 520Z" fill="#E8501A"/>
+<path d="M148 520Q140 460 172 430Q172 460 190 440Q192 390 212 365Q225 410 240 420Q262 460 252 520Z" fill="#FF8A1F"/>
+<path d="M168 520Q165 470 190 450Q196 420 208 405Q218 440 228 455Q240 480 234 520Z" fill="#FFC24A"/>
+<path d="M188 520Q186 490 202 470Q214 490 218 520Z" fill="#FFE9A8"/>
+<g fill="#FFC24A"><circle cx="250" cy="330" r="2.5"/><circle cx="160" cy="310" r="2"/><circle cx="210" cy="290" r="2.2"/><circle cx="270" cy="360" r="1.8"/></g>
+<!-- poker & basket -->
+<path d="M355 420L372 620" stroke="#1A0F0C" stroke-width="5"/><path d="M355 420Q345 410 352 402" stroke="#1A0F0C" stroke-width="4" fill="none"/>
+<path d="M356 440L368 600" stroke="#C9783A" stroke-width="1.5" opacity="0.5"/>
+<path d="M395 560Q390 640 405 660H495Q505 640 500 560Z" fill="#3a2214"/>
+<path d="M395 560Q390 640 405 660H495Q505 640 500 560Z" fill="none" stroke="#1A0F0C" stroke-width="2"/>
+<g stroke="#1A0F0C" stroke-width="2" opacity="0.7"><path d="M400 580H500M400 605H500M402 630H498M425 560V660M450 560V660M475 560V660"/></g>
+<ellipse cx="447" cy="560" rx="52" ry="10" fill="#6a3a20"/><ellipse cx="420" cy="558" rx="14" ry="7" fill="#C9783A" opacity="0.7"/>
+
+<!-- rug -->
+<ellipse cx="420" cy="810" rx="330" ry="125" fill="#0a0507" opacity="0.6"/>
+<ellipse cx="420" cy="800" rx="320" ry="118" fill="#3a2314"/>
+<ellipse cx="420" cy="800" rx="296" ry="100" fill="#5C3A21"/>
+<ellipse cx="420" cy="800" rx="250" ry="78" fill="none" stroke="#8a5a30" stroke-width="10" opacity="0.6" stroke-dasharray="26 8"/>
+<ellipse cx="420" cy="800" rx="205" ry="58" fill="none" stroke="#a8623a" stroke-width="8" opacity="0.5" stroke-dasharray="20 10"/>
+<ellipse cx="420" cy="800" rx="160" ry="40" fill="none" stroke="#c9a070" stroke-width="5" opacity="0.4" stroke-dasharray="14 8"/>
+<path d="M110 770Q104 790 118 800" stroke="#8A4A24" stroke-width="3" fill="none"/>
+<!-- rug shade from fire side -->
+<ellipse cx="300" cy="790" rx="230" ry="90" fill="#FF8A1F" opacity="0.14"/>
+
+<!-- dog -->
+<ellipse cx="430" cy="858" rx="140" ry="18" fill="#0a0507" opacity="0.6"/>
+<path d="M330 850Q310 790 360 760Q430 735 500 770Q535 800 520 840Q500 868 440 866Q380 868 330 850Z" fill="#6a3d20"/>
+<path d="M330 850Q310 790 360 760Q400 748 430 752Q380 790 395 850Z" fill="#E8C9A0"/>
+<path d="M330 850Q310 790 360 760Q400 748 430 752Q370 770 355 800Q345 830 360 858Z" fill="#FFC24A" opacity="0.5"/>
+<path d="M430 752Q500 745 525 790Q480 770 450 790Z" fill="#8a4f28"/>
+<path d="M470 800Q520 790 520 830Q505 860 445 862Q480 840 470 800Z" fill="#2B1D22" opacity="0.45"/>
+<!-- head tucked -->
+<ellipse cx="400" cy="835" rx="48" ry="30" fill="#E8C9A0"/>
+<ellipse cx="400" cy="835" rx="48" ry="30" fill="#FF8A1F" opacity="0.25"/>
+<path d="M370 825Q395 800 425 815Q420 850 395 855Q372 850 370 825Z" fill="#6a3d20"/>
+<path d="M360 815Q340 835 365 858Q385 850 380 820Z" fill="#4a2814"/>
+<ellipse cx="352" cy="858" rx="8" ry="5" fill="#1A0F0C"/>
+<path d="M395 832Q405 830 412 834" stroke="#1A0F0C" stroke-width="2" fill="none"/>
+<path d="M440 856Q470 868 500 850" stroke="#E8C9A0" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M334 840Q342 800 372 780" stroke="#FFC24A" stroke-width="3" fill="none" opacity="0.7"/>
+
+<!-- chair -->
+<ellipse cx="780" cy="765" rx="230" ry="26" fill="#0a0507" opacity="0.7"/>
+<rect x="640" y="715" width="30" height="48" rx="6" fill="#1e0e0e"/>
+<rect x="900" y="715" width="30" height="48" rx="6" fill="#0e0608"/>
+<path d="M705 640V330Q705 250 800 250Q935 250 945 330V650Z" fill="url(#leather)"/>
+<path d="M705 640V330Q705 250 800 250" fill="none" stroke="#C9783A" stroke-width="4" opacity="0.6"/>
+<g stroke="#1A0F0C" stroke-width="1.5" fill="none" opacity="0.7"><path d="M740 300Q760 330 735 360M760 270Q790 300 780 340M730 420L750 470M725 560Q750 590 730 620"/></g>
+<g fill="#C9A24A" opacity="0.8"><circle cx="708" cy="350" r="3"/><circle cx="708" cy="400" r="3"/><circle cx="708" cy="450" r="3"/><circle cx="708" cy="500" r="3"/></g>
+<path d="M600 620H935V725Q935 735 920 735H615Q600 735 600 722Z" fill="url(#leather)"/>
+<path d="M600 620H935" stroke="#C9783A" stroke-width="3" opacity="0.7"/>
+<g fill="#C9A24A" opacity="0.85"><circle cx="618" cy="700" r="3"/><circle cx="650" cy="702" r="3"/><circle cx="682" cy="703" r="3"/><circle cx="714" cy="703" r="3"/><circle cx="746" cy="703" r="3"/></g>
+<!-- throw on far arm -->
+<path d="M850 560H940V690H895Q880 650 850 640Z" fill="#5a1a14"/>
+<path d="M860 570V680M880 565V690M900 565V690M920 565V690M850 600H940M850 630H940M860 660H940" stroke="#1A0F0C" stroke-width="2" opacity="0.5"/>
+
+<!-- man legs -->
+<path d="M720 600Q660 590 610 610L590 725L640 735L665 660Q710 650 750 665Z" fill="#2a2a3a"/>
+<path d="M720 590Q680 580 620 600L600 640Q660 620 730 640Z" fill="#4a4a60" opacity="0.7"/>
+<path d="M585 725Q570 735 575 752Q600 762 645 752L645 735Z" fill="#8a7a68"/>
+<path d="M585 725Q570 735 575 752Q585 757 600 755L600 730Z" fill="#E9B88a" opacity="0.5"/>
+<!-- torso -->
+<path d="M720 470Q690 520 700 610H870Q890 520 845 470Q790 450 720 470Z" fill="url(#flannel)"/>
+<path d="M720 470Q690 520 700 610H870Q890 520 845 470Q790 450 720 470Z" fill="url(#check)"/>
+<path d="M740 480Q760 540 745 610M790 470Q800 540 790 610M835 480Q845 540 840 610" stroke="#0a1636" stroke-width="2" opacity="0.4" fill="none"/>
+<path d="M740 470Q775 505 810 470L805 460Q775 490 745 460Z" fill="#8a8a90"/>
+<path d="M720 470Q690 520 700 610" stroke="#8fb4de" stroke-width="3" fill="none" opacity="0.6"/>
+<!-- near arm resting on arm of chair -->
+<path d="M730 480Q690 520 680 570L660 610L700 625L725 580Q745 540 750 500Z" fill="#2E5288"/>
+<path d="M730 480Q690 520 680 570L660 610L700 625L725 580Q745 540 750 500Z" fill="url(#check)"/>
+<path d="M730 480Q690 520 680 570" stroke="#8fb4de" stroke-width="3" fill="none" opacity="0.6"/>
+<path d="M680 560Q700 570 725 560" stroke="#0a1636" stroke-width="2" fill="none"/>
+<path d="M668 580Q672 612 660 622L640 610Q645 585 668 580Z" fill="url(#skin)"/>
+<path d="M600 618Q640 598 665 608L670 630Q630 628 605 640Z" fill="url(#skin)"/>
+<path d="M610 624L640 622M608 632L638 630" stroke="#1A0F0C" stroke-width="1.5" opacity="0.7"/>
+<!-- book -->
+<path d="M640 612L700 590L712 622L650 640Z" fill="#3a1a1a"/>
+<path d="M640 612L700 590" stroke="#FFC24A" stroke-width="2" opacity="0.7"/>
+<!-- neck head -->
+<path d="M750 430H800V470Q775 480 750 470Z" fill="#7a4a38"/>
+<ellipse cx="770" cy="395" rx="46" ry="52" fill="url(#skin)"/>
+<!-- hair -->
+<path d="M730 385Q728 345 775 340Q815 342 815 380Q790 358 760 362Q745 368 738 395Z" fill="#4a3a30"/>
+<!-- beard -->
+<path d="M726 395Q722 460 770 470Q820 460 815 395Q800 420 775 420Q745 420 726 395Z" fill="#5a4030"/>
+<path d="M738 430Q770 480 805 435Q790 450 770 452Q752 452 738 430Z" fill="#D8CFC4"/>
+<path d="M732 400Q735 425 750 440" stroke="#FFC24A" stroke-width="3" fill="none" opacity="0.6"/>
+<!-- face detail -->
+<path d="M738 385Q750 380 760 386M778 386Q790 380 802 386" stroke="#1A0F0C" stroke-width="2.5" fill="none"/>
+<path d="M740 390Q750 394 760 390M780 390Q790 394 800 390" stroke="#1A0F0C" stroke-width="2" fill="none"/>
+<path d="M770 395Q765 410 772 413" stroke="#5a3020" stroke-width="2" fill="none"/>
+<path d="M755 425Q770 430 785 425" stroke="#2a1410" stroke-width="3" fill="none"/>
+<ellipse cx="738" cy="395" rx="6" ry="14" fill="#FFC24A" opacity="0.3"/>
+
+<!-- fire glow over scene -->
+<rect width="1024" height="1024" fill="url(#glow)"/>
+<ellipse cx="200" cy="450" rx="130" ry="150" fill="#FF9A2E" opacity="0.12"/>
+<!-- cast shadow of chair away from fire -->
+<path d="M930 735L1024 770V830L880 790Z" fill="#0a0507" opacity="0.5"/>
+<!-- vignette -->
+<rect width="1024" height="1024" fill="url(#vig)"/>
+<!-- re-lit fire on top so it stays bright -->
+<path d="M148 520Q140 460 172 430Q172 460 190 440Q192 390 212 365Q225 410 240 420Q262 460 252 520Z" fill="#FF8A1F" opacity="0.9"/>
+<path d="M168 520Q165 470 190 450Q196 420 208 405Q218 440 228 455Q240 480 234 520Z" fill="#FFC24A"/>
+<path d="M188 520Q186 490 202 470Q214 490 218 520Z" fill="#FFE9A8"/>
+</svg>

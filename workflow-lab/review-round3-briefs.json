@@ -1,0 +1,20 @@
+[
+  {
+    "id": "hamster",
+    "brief": "A hamster running on a wheel. He's running so fast smoke is coming out of the wheel. He's in a glass cage with a ball and a fake plastic plant.",
+    "sources": {
+      "original": "iter-hamster/eval-in/candidate.png",
+      "revision 1": "iter-hamster/revisions/r1.png",
+      "revision 2": "iter-hamster/revisions/r2.png"
+    }
+  },
+  {
+    "id": "fireside",
+    "brief": "Bearded man in a blue flannel shirt, sitting in a leather chair by a fire with a dog curled up on a brown rug. The floor is wooden. The scene is a bit dim as the fire is the primary illumination.",
+    "sources": {
+      "original": "iter-fireside/eval-in/candidate.png",
+      "revision 1": "iter-fireside/revisions/r1.png",
+      "revision 2": "iter-fireside/revisions/r2.png"
+    }
+  }
+]

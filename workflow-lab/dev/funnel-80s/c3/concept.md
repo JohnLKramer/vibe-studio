@@ -1,0 +1,1 @@
+A fluorescent perspective grid runs to a hard horizon, and on it sits a cluster of acid-colored blocks, one caught mid-render, half bare white wire and half flat-shaded fill with its scanline edge still showing, so the image feels like a young computer gleefully showing off that it can make depth, a giddy, overconfident, electric first-time-in-3D rush.

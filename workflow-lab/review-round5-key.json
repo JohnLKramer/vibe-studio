@@ -1,0 +1,32 @@
+{
+  "c1": {
+    "T": {
+      "source": "prompt plus sketch",
+      "file": "funnel-80s/c1/design-sketch.png"
+    },
+    "W": {
+      "source": "prompt only",
+      "file": "funnel-80s/c1/design-prompt.png"
+    }
+  },
+  "c2": {
+    "Z": {
+      "source": "prompt plus sketch",
+      "file": "funnel-80s/c2/design-sketch.png"
+    },
+    "Q": {
+      "source": "prompt only",
+      "file": "funnel-80s/c2/design-prompt.png"
+    }
+  },
+  "c4": {
+    "P": {
+      "source": "prompt plus sketch",
+      "file": "funnel-80s/c4/design-sketch.png"
+    },
+    "Z": {
+      "source": "prompt only",
+      "file": "funnel-80s/c4/design-prompt.png"
+    }
+  }
+}

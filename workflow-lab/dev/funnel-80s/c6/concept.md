@@ -1,0 +1,1 @@
+Every block is a mirror-chrome cube airbrushed with the 80s sky-and-horizon reflection (violet to hot pink, a blazing horizon line, then orange and dark), standing on a floor of bent neon tubing, so the wild color is not paint but light caught on polished metal, and the image feels like a slick, expensive, humming night-chrome showroom of the future as imagined in 1985.

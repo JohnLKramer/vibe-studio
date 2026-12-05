@@ -1,0 +1,4 @@
+candidate-1 = revisions/design-B-rev.png
+candidate-2 = design-A.png
+candidate-3 = revisions/design-A-rev.png
+candidate-4 = design-B.png

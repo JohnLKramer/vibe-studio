@@ -1,0 +1,1 @@
+A top-lit, catalog-photo flat-lay of a hot-pink rubber baseplate with a glowing cyan grid, where a lopsided pile of chunky glossy plastic blocks in clashing toy colors throws long hard shadows across it, producing the giddy, itchy feeling of having just dumped the toy box out and being seconds from building something ridiculous.

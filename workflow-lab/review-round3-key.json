@@ -1,0 +1,30 @@
+{
+  "hamster": {
+    "T": {
+      "source": "original",
+      "file": "iter-hamster/eval-in/candidate.png"
+    },
+    "Q": {
+      "source": "revision 1",
+      "file": "iter-hamster/revisions/r1.png"
+    },
+    "Z": {
+      "source": "revision 2",
+      "file": "iter-hamster/revisions/r2.png"
+    }
+  },
+  "fireside": {
+    "X": {
+      "source": "original",
+      "file": "iter-fireside/eval-in/candidate.png"
+    },
+    "W": {
+      "source": "revision 1",
+      "file": "iter-fireside/revisions/r1.png"
+    },
+    "T": {
+      "source": "revision 2",
+      "file": "iter-fireside/revisions/r2.png"
+    }
+  }
+}

@@ -6,6 +6,8 @@ Outcome so far: useful but not very fruitful. The process beat a single agent on
 
 A first draft skill now exists, untested: `skills/designing-visuals-with-agents/` (SKILL.md, templates.md, rubric.md, scripts/). Its Status section lists what is data-backed and what is untested.
 
+Repo state: merged to `main` in PR #2 (2026-12-05, no conflicts; the branch had already merged `main`, which also carries the unrelated `designing-web-animations` and `producing-3d-assets-with-blender` skills; leave those alone). Start new work on a fresh branch off `main`. The review-round-1 key (`review-round1/key.json`) was not committed, so round 1 cannot be decoded from the repo; its result is summarized in the findings below.
+
 Next steps, in order:
 1. Run the draft skill with fresh agents on the dev briefs and compare with the scored baselines (writing-skills GREEN step). Do not edit the draft before that run.
 2. Fix `skills/.../scripts/make_review.py`, which still assumes the `workflow-lab/dev/...` layout.

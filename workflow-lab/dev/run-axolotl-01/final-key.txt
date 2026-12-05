@@ -1,0 +1,5 @@
+candidate-1 = revisions/design-B-rev.png
+candidate-2 = ../baseline-v2/axolotl.png
+candidate-3 = design-B.png
+candidate-4 = revisions/design-A-rev.png
+candidate-5 = design-A.png

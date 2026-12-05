@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1050 600" width="1050" height="600">
+  <defs>
+    <!-- letterforms for JOJI, custom paths, stroke width 54 -->
+    <g id="joji" fill="none" stroke-width="54" stroke-linejoin="round">
+      <path transform="translate(41,0)" d="M80 0 V150 A47 47 0 0 1 -14 150 V108"/>
+      <ellipse transform="translate(164,0)" cx="95" cy="108" rx="62" ry="86"/>
+      <path transform="translate(411,0)" d="M80 0 V150 A47 47 0 0 1 -14 150 V108"/>
+      <path transform="translate(567,0)" d="M0 0 V220"/>
+    </g>
+
+    <filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="0.4"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.2  0 0 0 0 0.12  0 0 0 -1.2 0.95"/>
+    </filter>
+    <filter id="fibre" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015 0.5" numOctaves="3" seed="3"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.28  0 0 0 0 0.18  0 0 0 -1.6 1.0"/>
+    </filter>
+
+    <!-- halftone screens at 15 / 45 / 75 degrees -->
+    <pattern id="scrC" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(15)">
+      <rect width="9" height="9" fill="#000"/><circle cx="4.5" cy="4.5" r="3.1" fill="#fff"/>
+    </pattern>
+    <pattern id="scrY" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#000"/><circle cx="4.5" cy="4.5" r="3.1" fill="#fff"/>
+    </pattern>
+    <pattern id="scrM" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(75)">
+      <rect width="9" height="9" fill="#000"/><circle cx="4.5" cy="4.5" r="3.1" fill="#fff"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset="0" stop-color="#fff"/><stop offset="0.55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+
+    <mask id="fadeC" maskUnits="userSpaceOnUse" x="-100" y="-100" width="900" height="500"><rect x="-30" y="20" width="200" height="190" fill="url(#fade)"/></mask>
+    <mask id="fadeM" maskUnits="userSpaceOnUse" x="-100" y="-100" width="900" height="500"><rect x="190" y="30" width="190" height="200" fill="url(#fade)"/></mask>
+    <mask id="fadeY" maskUnits="userSpaceOnUse" x="-100" y="-100" width="900" height="500"><rect x="400" y="-20" width="240" height="200" fill="url(#fade)"/></mask>
+
+    <mask id="mC" maskUnits="userSpaceOnUse" x="-100" y="-100" width="900" height="500">
+      <rect x="-100" y="-100" width="900" height="500" fill="#fff"/>
+      <g mask="url(#fadeC)"><rect x="-100" y="-100" width="900" height="500" fill="url(#scrC)"/></g>
+    </mask>
+    <mask id="mM" maskUnits="userSpaceOnUse" x="-100" y="-100" width="900" height="500">
+      <rect x="-100" y="-100" width="900" height="500" fill="#fff"/>
+      <g mask="url(#fadeM)"><rect x="-100" y="-100" width="900" height="500" fill="url(#scrM)"/></g>
+    </mask>
+    <mask id="mY" maskUnits="userSpaceOnUse" x="-100" y="-100" width="900" height="500">
+      <rect x="-100" y="-100" width="900" height="500" fill="#fff"/>
+      <g mask="url(#fadeY)"><rect x="-100" y="-100" width="900" height="500" fill="url(#scrY)"/></g>
+    </mask>
+
+    <!-- aligned name for contact block -->
+    <g id="nm" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="900" font-size="34" letter-spacing="3">
+      <text x="0" y="0">JOJI JOHNSON</text>
+    </g>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1050" height="600" fill="#F4EFE4"/>
+  <rect width="1050" height="600" filter="url(#fibre)" opacity="0.10"/>
+  <rect width="1050" height="600" filter="url(#grain)" opacity="0.06"/>
+
+  <!-- crop marks -->
+  <g stroke="#1B1A1F" stroke-width="1" fill="none">
+    <path d="M8 36H26M36 8V26 M1042 36H1024M1014 8V26 M8 564H26M36 592V574 M1042 564H1024M1014 592V574"/>
+  </g>
+
+  <!-- three misregistered plates of JOJI -->
+  <g transform="translate(70,100)">
+    <g style="mix-blend-mode:multiply" filter="url(#ink)" transform="translate(-9,-6)">
+      <g mask="url(#mC)"><use href="#joji" xlink:href="#joji" stroke="#00A6D6"/></g>
+    </g>
+    <g style="mix-blend-mode:multiply" filter="url(#ink)" transform="translate(8,5) rotate(0.6 300 110)">
+      <g mask="url(#mM)"><use href="#joji" xlink:href="#joji" stroke="#E6007E"/></g>
+    </g>
+    <g style="mix-blend-mode:multiply" filter="url(#ink)" transform="translate(3,13)">
+      <g mask="url(#mY)"><use href="#joji" xlink:href="#joji" stroke="#FFE600"/></g>
+    </g>
+  </g>
+
+  <!-- ink-starved gaps -->
+  <g fill="#F4EFE4">
+    <ellipse cx="231" cy="168" rx="7" ry="2.2" transform="rotate(-24 231 168)"/>
+    <ellipse cx="402" cy="262" rx="5" ry="1.6" transform="rotate(30 402 262)"/>
+    <ellipse cx="604" cy="188" rx="3.5" ry="1.4"/>
+    <ellipse cx="505" cy="320" rx="4" ry="1.5" transform="rotate(12 505 320)"/>
+    <ellipse cx="132" cy="136" rx="3" ry="1.2" transform="rotate(50 132 136)"/>
+  </g>
+
+  <!-- supporting detail, left -->
+  <g fill="#1B1A1F">
+    <text x="76" y="388" font-family="Menlo, Courier New, monospace" font-size="13" letter-spacing="3">James Johnson</text>
+    <text x="76" y="426" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="1.2">Graphic Designer &amp; Image Wrangler</text>
+    <text x="76" y="474" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="22">Everything lines up eventually.</text>
+  </g>
+
+  <!-- tint bar -->
+  <g transform="translate(76,514)" style="isolation:isolate">
+    <rect x="0" y="0" width="28" height="22" fill="#00A6D6" style="mix-blend-mode:multiply"/>
+    <rect x="28" y="0" width="28" height="22" fill="#E6007E" style="mix-blend-mode:multiply"/>
+    <rect x="56" y="0" width="28" height="22" fill="#FFE600" style="mix-blend-mode:multiply"/>
+    <rect x="84" y="0" width="28" height="22" fill="#00A6D6" style="mix-blend-mode:multiply"/><rect x="84" y="0" width="28" height="22" fill="#E6007E" style="mix-blend-mode:multiply"/>
+    <rect x="112" y="0" width="28" height="22" fill="#E6007E" style="mix-blend-mode:multiply"/><rect x="112" y="0" width="28" height="22" fill="#FFE600" style="mix-blend-mode:multiply"/>
+    <rect x="140" y="0" width="28" height="22" fill="#FFE600" style="mix-blend-mode:multiply"/><rect x="140" y="0" width="28" height="22" fill="#00A6D6" style="mix-blend-mode:multiply"/>
+    <rect x="168" y="0" width="28" height="22" fill="#00A6D6" style="mix-blend-mode:multiply"/><rect x="168" y="0" width="28" height="22" fill="#E6007E" style="mix-blend-mode:multiply"/><rect x="168" y="0" width="28" height="22" fill="#FFE600" style="mix-blend-mode:multiply"/>
+    <rect x="196" y="0" width="28" height="22" fill="#1B1A1F"/>
+  </g>
+
+  <!-- monogram -->
+  <g transform="translate(962,92)">
+    <circle r="35.5" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="2" transform="translate(1,1)"/>
+    <circle r="35.5" fill="none" stroke="#1B1A1F" stroke-width="2"/>
+    <g fill="none" stroke-width="6" stroke-linejoin="round">
+      <path d="M0.8 -17 V9 M-13 -17 H13 M0.8 9 A9 9 0 0 1 -17 9 V4 M0.8 9 A9 9 0 0 0 18.6 9 V4" stroke="#fff" stroke-opacity="0.65" transform="translate(0.9,0.9)"/>
+      <path d="M0 -17 V9 M-13 -17 H13 M0 9 A9 9 0 0 1 -18 9 V4 M0 9 A9 9 0 0 0 18 9 V4" stroke="#1B1A1F"/>
+    </g>
+  </g>
+
+  <!-- contact block: plates in register -->
+  <g transform="translate(680,420)" style="isolation:isolate">
+    <g fill="#00A6D6" style="mix-blend-mode:multiply"><use href="#nm" xlink:href="#nm"/></g>
+    <g fill="#E6007E" style="mix-blend-mode:multiply"><use href="#nm" xlink:href="#nm"/></g>
+    <g fill="#FFE600" style="mix-blend-mode:multiply"><use href="#nm" xlink:href="#nm"/></g>
+  </g>
+  <g fill="#1B1A1F" font-family="Menlo, Courier New, monospace" font-size="16" letter-spacing="1.6">
+    <text x="680" y="460">joji@jojijohnson.design</text>
+    <text x="680" y="484">503 555 0142</text>
+    <text x="680" y="508">jojijohnson.design</text>
+    <text x="680" y="532">418 Alder St, Portland, OR</text>
+  </g>
+  <!-- registration crosshair -->
+  <g stroke="#1B1A1F" stroke-width="1.2" fill="none" transform="translate(652,478)">
+    <circle r="11"/><circle r="4"/><path d="M-18 0H18M0 -18V18"/>
+  </g>
+  <text x="1014" y="556" text-anchor="end" font-family="Menlo, Courier New, monospace" font-size="8" letter-spacing="1.5" fill="#1B1A1F">PLATE 4 OF 4 / PROOF 07</text>
+
+  <!-- dust -->
+  <g fill="#1B1A1F" opacity="0.7">
+    <circle cx="318" cy="392" r="1.3"/><circle cx="866" cy="262" r="1"/><circle cx="598" cy="402" r="0.9"/>
+    <circle cx="140" cy="60" r="1.1"/><circle cx="920" cy="352" r="1.4"/><circle cx="470" cy="500" r="0.8"/>
+  </g>
+
+  <!-- paper edge -->
+  <rect x="0.5" y="0.5" width="1049" height="599" fill="none" stroke="#1B1A1F" stroke-opacity="0.18"/>
+</svg>

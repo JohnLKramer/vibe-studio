@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 600" width="1050" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b0b3a"/><stop offset="1" stop-color="#0b0620"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2e93"/><stop offset="1" stop-color="#ff9a1f"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#6c2bff"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c6ff1a"/><stop offset="1" stop-color="#00d98b"/>
+    </linearGradient>
+    <linearGradient id="nameg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff35c"/><stop offset="0.5" stop-color="#ff5fb0"/><stop offset="1" stop-color="#5ce1ff"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#ffffff" opacity="0.12"/>
+    </pattern>
+    <clipPath id="card"><rect width="1050" height="600" rx="28"/></clipPath>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1050" height="600" fill="url(#bg)"/>
+    <rect width="1050" height="600" fill="url(#dots)"/>
+
+    <!-- big shapes right -->
+    <circle cx="880" cy="170" r="190" fill="url(#hot)"/>
+    <circle cx="880" cy="170" r="130" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 12" stroke-linecap="round"/>
+    <path d="M700 600 L930 330 L1130 600 Z" fill="url(#cool)" opacity="0.95"/>
+    <rect x="790" y="360" width="150" height="150" rx="14" fill="url(#lime)" transform="rotate(18 865 435)" opacity="0.9"/>
+    <rect x="790" y="360" width="150" height="150" rx="14" fill="none" stroke="#fff" stroke-width="3" transform="rotate(18 865 435)"/>
+
+    <!-- pen-tool bezier curve with handles -->
+    <path d="M610 520 C 700 300, 820 560, 1010 250" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+    <g stroke="#fff" stroke-width="2" opacity="0.9">
+      <line x1="610" y1="520" x2="700" y2="300"/><line x1="1010" y1="250" x2="820" y2="560"/>
+    </g>
+    <g fill="#fff" stroke="#1b0b3a" stroke-width="3">
+      <rect x="601" y="511" width="18" height="18"/><rect x="1001" y="241" width="18" height="18"/>
+    </g>
+    <g fill="#1b0b3a" stroke="#fff" stroke-width="3">
+      <circle cx="700" cy="300" r="9"/><circle cx="820" cy="560" r="9"/>
+    </g>
+
+    <!-- color swatches -->
+    <g>
+      <circle cx="715" cy="75" r="22" fill="#ff2e93"/>
+      <circle cx="765" cy="75" r="22" fill="#ffd400"/>
+      <circle cx="815" cy="75" r="22" fill="#00e5ff" opacity="0"/>
+    </g>
+
+    <!-- squiggle -->
+    <path d="M60 70 q 20 -30 40 0 t 40 0 t 40 0 t 40 0 t 40 0" fill="none" stroke="#c6ff1a" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- sparkles -->
+    <g fill="#fff">
+      <path d="M640 130 l6 18 18 6 -18 6 -6 18 -6 -18 -18 -6 18 -6z"/>
+      <path d="M1000 400 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+      <path d="M560 40 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+    </g>
+
+    <!-- Name -->
+    <g font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif">
+      <text x="64" y="236" font-size="132" fill="#ff2e93" transform="translate(7 7)">JOJI</text>
+      <text x="64" y="236" font-size="132" fill="#00e5ff" transform="translate(-3 -3)">JOJI</text>
+      <text x="64" y="236" font-size="132" fill="url(#nameg)" stroke="#0b0620" stroke-width="3" paint-order="stroke">JOJI</text>
+    </g>
+    <text x="68" y="296" font-family="'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#fff" letter-spacing="4">JAMES JOHNSON</text>
+
+    <!-- title tag -->
+    <g transform="rotate(-3 70 350)">
+      <rect x="64" y="332" width="360" height="52" rx="26" fill="#c6ff1a"/>
+      <text x="92" y="368" font-family="'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="900" fill="#1b0b3a" letter-spacing="3">GRAPHIC DESIGNER</text>
+    </g>
+
+    <!-- contact -->
+    <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#fff" font-weight="600">
+      <circle cx="74" cy="452" r="8" fill="#ff2e93"/><text x="96" y="460">joji@jojijohnson.design</text>
+      <circle cx="74" cy="494" r="8" fill="#ffd400"/><text x="96" y="502">(555) 010-2468</text>
+      <circle cx="74" cy="536" r="8" fill="#00e5ff"/><text x="96" y="544">@jojimakesthings</text>
+    </g>
+  </g>
+  <rect x="3" y="3" width="1044" height="594" rx="26" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+</svg>

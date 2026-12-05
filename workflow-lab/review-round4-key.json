@@ -1,0 +1,22 @@
+{
+  "hamster": {
+    "T": {
+      "source": "starting point (revision 1)",
+      "file": "iter-hamster/revisions/r1.png"
+    },
+    "R": {
+      "source": "anatomy repair",
+      "file": "iter-hamster/revisions/anat.png"
+    }
+  },
+  "fireside": {
+    "M": {
+      "source": "starting point (original)",
+      "file": "iter-fireside/eval-in/candidate.png"
+    },
+    "X": {
+      "source": "anatomy repair",
+      "file": "iter-fireside/revisions/anat.png"
+    }
+  }
+}

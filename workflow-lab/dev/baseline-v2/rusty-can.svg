@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#6b6558"/><stop offset="1" stop-color="#1f1c18"/></radialGradient>
+<linearGradient id="body" x1="0" x2="1">
+<stop offset="0" stop-color="#2a1a10"/><stop offset=".15" stop-color="#7a4a2a"/><stop offset=".35" stop-color="#a8703f"/><stop offset=".5" stop-color="#8a5530"/><stop offset=".85" stop-color="#4a2c1a"/><stop offset="1" stop-color="#1c110a"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset=".85" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></linearGradient>
+<linearGradient id="label" x1="0" x2="1"><stop offset="0" stop-color="#7d1d12"/><stop offset=".5" stop-color="#b8472c"/><stop offset="1" stop-color="#5a130c"/></linearGradient>
+<linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#5a3a24"/><stop offset=".5" stop-color="#9a6a45"/><stop offset="1" stop-color="#4a2e1c"/></linearGradient>
+<filter id="rust" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.018 0.03" numOctaves="5" seed="7"/>
+<feColorMatrix values="0 0 0 0 .45  0 0 0 0 .2  0 0 0 0 .06  0 0 0 -3.2 1.9"/></filter>
+<filter id="rust2" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="4" seed="21"/>
+<feColorMatrix values="0 0 0 0 .75  0 0 0 0 .38  0 0 0 0 .1  0 0 0 -4 2.1"/></filter>
+<filter id="pit" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.4" numOctaves="2" seed="3"/>
+<feColorMatrix values="0 0 0 0 .1  0 0 0 0 .05  0 0 0 0 .02  0 0 0 -5 2.3"/></filter>
+<filter id="scratch" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.9 0.02" numOctaves="2" seed="5"/>
+<feColorMatrix values="0 0 0 0 .9  0 0 0 0 .8  0 0 0 0 .6  0 0 0 -6 2.6"/></filter>
+<filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14"/></filter>
+<clipPath id="topclip"><ellipse cx="512" cy="270" rx="222" ry="50"/></clipPath>
+<clipPath id="spoutclip"><path d="M470 262 L470 200 L554 200 L554 262 Q512 280 470 262Z"/></clipPath>
+<clipPath id="bodyclip"><path d="M290 270 L290 800 Q290 850 512 856 Q734 850 734 800 L734 270 Z"/></clipPath>
+<clipPath id="labelclip"><path d="M290 400 Q512 430 734 400 L734 690 Q512 720 290 690 Z"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<ellipse cx="512" cy="860" rx="290" ry="40" fill="#000" opacity=".55" filter="url(#blur)"/>
+<!-- body -->
+<g clip-path="url(#bodyclip)">
+<rect x="280" y="250" width="470" height="620" fill="url(#body)"/>
+<rect x="280" y="250" width="470" height="620" filter="url(#rust)" opacity=".95"/>
+<rect x="280" y="250" width="470" height="620" filter="url(#rust2)" opacity=".7"/>
+<rect x="280" y="250" width="470" height="620" filter="url(#pit)" opacity=".6"/>
+<!-- bottom heavy rust -->
+<rect x="280" y="720" width="470" height="150" fill="#3a1a0a" opacity=".55" filter="url(#rough)"/>
+<!-- ribs -->
+<path d="M290 330 Q512 360 734 330" stroke="#1a0e07" stroke-width="6" fill="none" opacity=".7"/>
+<path d="M290 336 Q512 366 734 336" stroke="#c98a57" stroke-width="2" fill="none" opacity=".4"/>
+<path d="M290 770 Q512 800 734 770" stroke="#1a0e07" stroke-width="6" fill="none" opacity=".7"/>
+<path d="M290 776 Q512 806 734 776" stroke="#c98a57" stroke-width="2" fill="none" opacity=".35"/>
+</g>
+<!-- label -->
+<g clip-path="url(#labelclip)">
+<rect x="280" y="380" width="470" height="350" fill="url(#label)"/>
+<rect x="280" y="380" width="470" height="350" fill="#f1dca0" opacity=".25"/>
+<path d="M290 430 Q512 460 734 430 L734 450 Q512 480 290 450Z" fill="#e8c14a" opacity=".85"/>
+<path d="M290 640 Q512 670 734 640 L734 660 Q512 690 290 660Z" fill="#e8c14a" opacity=".85"/>
+<text x="512" y="545" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="58" fill="#f3e2b0" stroke="#3a0d06" stroke-width="2" letter-spacing="3">TRANSMISSION</text>
+<text x="512" y="602" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="58" fill="#f3e2b0" stroke="#3a0d06" stroke-width="2" letter-spacing="8">FLUID</text>
+<text x="512" y="638" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#f3e2b0" letter-spacing="4">TYPE A - 1 U.S. QUART</text>
+<!-- weathering -->
+<rect x="280" y="380" width="470" height="350" filter="url(#rust)" opacity=".9"/>
+<rect x="280" y="380" width="470" height="350" filter="url(#rust2)" opacity=".85"/>
+<rect x="280" y="380" width="470" height="350" filter="url(#scratch)" opacity=".5"/>
+<rect x="280" y="380" width="470" height="350" filter="url(#pit)" opacity=".5"/>
+</g>
+<!-- peeled label edge -->
+<path d="M690 440 Q720 470 712 510 Q700 490 670 480 Z" fill="#6a3a1c" opacity=".8" filter="url(#rough)"/>
+<!-- dent -->
+<ellipse cx="400" cy="760" rx="55" ry="26" fill="#000" opacity=".3" filter="url(#blur)"/>
+<ellipse cx="640" cy="330" rx="50" ry="20" fill="#fff" opacity=".1" filter="url(#blur)"/>
+<!-- shading -->
+<path d="M290 270 L290 800 Q290 850 512 856 Q734 850 734 800 L734 270 Z" fill="url(#shine)"/>
+<!-- drips of rust and oil -->
+<g filter="url(#rough)">
+<path d="M350 800 q4 40 0 70 q-6 -30 0 -70z" fill="#2a1408" opacity=".7"/>
+<path d="M590 740 q5 60 0 100 q-8 -50 0 -100z" fill="#3a1c0a" opacity=".6"/>
+<path d="M440 700 q3 80 -1 120" stroke="#1a0c04" stroke-width="5" fill="none" opacity=".45"/>
+</g>
+<!-- top -->
+<ellipse cx="512" cy="270" rx="222" ry="50" fill="url(#top)"/>
+<ellipse cx="512" cy="270" rx="222" ry="50" fill="none" stroke="#2a170c" stroke-width="5"/>
+<ellipse cx="512" cy="270" rx="196" ry="40" fill="none" stroke="#c18a58" stroke-width="2" opacity=".5"/>
+<g clip-path="url(#topclip)"><rect x="280" y="215" width="470" height="110" filter="url(#rust)" opacity=".9"/><rect x="280" y="215" width="470" height="110" filter="url(#rust2)" opacity=".6"/></g>
+<!-- spout -->
+<path d="M470 262 L470 200 L554 200 L554 262 Q512 280 470 262Z" fill="#6a4228"/>
+<path d="M470 262 L470 200 L554 200 L554 262 Q512 280 470 262Z" fill="url(#shine)" opacity=".8"/>
+<ellipse cx="512" cy="200" rx="42" ry="12" fill="#2a170c"/>
+<ellipse cx="512" cy="201" rx="32" ry="8" fill="#050302"/>
+<path d="M470 205 L554 205" stroke="#1a0e07" stroke-width="4" opacity=".6"/>
+<g clip-path="url(#spoutclip)"><rect x="470" y="200" width="84" height="82" filter="url(#rust)" opacity=".8"/></g>
+<!-- bottom rim -->
+<path d="M290 800 Q290 850 512 856 Q734 850 734 800" fill="none" stroke="#1a0e07" stroke-width="5" opacity=".7"/>
+<!-- vignette -->
+<rect width="1024" height="1024" fill="url(#bg)" opacity="0"/>
+</svg>

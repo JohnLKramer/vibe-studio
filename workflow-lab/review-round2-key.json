@@ -1,0 +1,68 @@
+{
+  "card": {
+    "W": {
+      "source": "lean revised",
+      "file": "lean-card/revisions/design-rev.png"
+    },
+    "K": {
+      "source": "baseline v2",
+      "file": "baseline-v2/joji-card.png"
+    },
+    "Q": {
+      "source": "full workflow, A revised",
+      "file": "run-card-02/revisions/design-A-rev.png"
+    },
+    "X": {
+      "source": "lean original",
+      "file": "lean-card/design.png"
+    },
+    "M": {
+      "source": "full workflow, B revised",
+      "file": "run-card-02/revisions/design-B-rev.png"
+    }
+  },
+  "axolotl": {
+    "W": {
+      "source": "baseline v2",
+      "file": "baseline-v2/axolotl.png"
+    },
+    "M": {
+      "source": "lean original",
+      "file": "lean-axolotl/design.png"
+    },
+    "K": {
+      "source": "lean revised",
+      "file": "lean-axolotl/revisions/design-rev.png"
+    },
+    "T": {
+      "source": "full workflow, A revised",
+      "file": "run-axolotl-01/revisions/design-A-rev.png"
+    },
+    "Q": {
+      "source": "full workflow, B revised",
+      "file": "run-axolotl-01/revisions/design-B-rev.png"
+    }
+  },
+  "can": {
+    "Z": {
+      "source": "full workflow, B revised",
+      "file": "run-can-01/revisions/design-B-rev.png"
+    },
+    "W": {
+      "source": "full workflow, A revised",
+      "file": "run-can-01/revisions/design-A-rev.png"
+    },
+    "X": {
+      "source": "baseline v2",
+      "file": "baseline-v2/rusty-can.png"
+    },
+    "P": {
+      "source": "lean revised",
+      "file": "lean-can/revisions/design-rev.png"
+    },
+    "T": {
+      "source": "lean original",
+      "file": "lean-can/design.png"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#fff4fa"/>
+      <stop offset="1" stop-color="#d9ecff"/>
+    </radialGradient>
+    <radialGradient id="body" cx="50%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffc4dc"/>
+      <stop offset="1" stop-color="#ff9ec4"/>
+    </radialGradient>
+    <radialGradient id="cap" cx="50%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#ff6f7f"/>
+      <stop offset="1" stop-color="#e0455f"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- sparkles -->
+  <g fill="#fff" stroke="#ffd0e4" stroke-width="3">
+    <path d="M150 200l12 30 30 12-30 12-12 30-12-30-30-12 30-12z"/>
+    <path d="M860 160l9 22 22 9-22 9-9 22-9-22-22-9 22-9z"/>
+    <path d="M880 470l8 18 18 8-18 8-8 18-8-18-18-8 18-8z"/>
+    <path d="M120 560l8 18 18 8-18 8-8 18-8-18-18-8 18-8z"/>
+  </g>
+
+  <!-- ground shadow -->
+  <ellipse cx="512" cy="900" rx="270" ry="36" fill="#b9c8e6" opacity=".55"/>
+
+  <!-- mushroom stem -->
+  <path d="M410 640 Q390 780 360 880 Q512 925 664 880 Q634 780 614 640 Z" fill="#fff0dc" stroke="#e8c9a6" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M440 700 Q430 790 415 860" stroke="#f1d8b8" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>
+
+  <!-- mushroom cap -->
+  <path d="M170 650 Q170 440 512 440 Q854 440 854 650 Q854 700 780 695 Q512 740 244 695 Q170 700 170 650 Z" fill="url(#cap)" stroke="#c23650" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#fff6f0">
+    <circle cx="260" cy="610" r="30"/>
+    <circle cx="350" cy="520" r="22"/>
+    <circle cx="700" cy="530" r="26"/>
+    <circle cx="780" cy="620" r="32"/>
+    <circle cx="560" cy="680" r="20"/>
+    <circle cx="430" cy="665" r="16"/>
+  </g>
+
+  <!-- tail -->
+  <path d="M690 470 Q820 470 820 360 Q820 300 770 320 Q790 400 690 410 Z" fill="#ffaecd" stroke="#e36fa0" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- left gills -->
+  <g fill="#ff7fb0" stroke="#e0508a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M330 270 Q230 235 190 170 Q250 175 335 235 Z"/>
+    <path d="M320 310 Q205 305 140 255 Q215 235 325 285 Z"/>
+    <path d="M320 350 Q215 375 150 345 Q225 305 325 330 Z"/>
+    <!-- right gills -->
+    <path d="M694 270 Q794 235 834 170 Q774 175 689 235 Z"/>
+    <path d="M704 310 Q819 305 884 255 Q809 235 699 285 Z"/>
+    <path d="M704 350 Q809 375 874 345 Q799 305 699 330 Z"/>
+  </g>
+  <g fill="#ffb3d1">
+    <circle cx="190" cy="170" r="14"/><circle cx="140" cy="255" r="14"/><circle cx="150" cy="345" r="14"/>
+    <circle cx="834" cy="170" r="14"/><circle cx="884" cy="255" r="14"/><circle cx="874" cy="345" r="14"/>
+  </g>
+
+  <!-- body -->
+  <ellipse cx="512" cy="530" rx="150" ry="125" fill="url(#body)" stroke="#e36fa0" stroke-width="6"/>
+  <ellipse cx="512" cy="560" rx="92" ry="80" fill="#ffe3ee" opacity=".85"/>
+
+  <!-- feet resting on cap -->
+  <g fill="#ffaecd" stroke="#e36fa0" stroke-width="5" stroke-linejoin="round">
+    <ellipse cx="410" cy="640" rx="42" ry="26"/>
+    <ellipse cx="614" cy="640" rx="42" ry="26"/>
+  </g>
+  <!-- arms -->
+  <g fill="#ffaecd" stroke="#e36fa0" stroke-width="5" stroke-linecap="round">
+    <path d="M380 520 Q340 570 365 600 Q395 600 405 560 Z"/>
+    <path d="M644 520 Q684 570 659 600 Q629 600 619 560 Z"/>
+  </g>
+
+  <!-- head -->
+  <ellipse cx="512" cy="330" rx="205" ry="165" fill="url(#body)" stroke="#e36fa0" stroke-width="6"/>
+
+  <!-- eyes -->
+  <g>
+    <ellipse cx="420" cy="345" rx="40" ry="46" fill="#2b1a2e"/>
+    <ellipse cx="604" cy="345" rx="40" ry="46" fill="#2b1a2e"/>
+    <circle cx="434" cy="327" r="15" fill="#fff"/>
+    <circle cx="618" cy="327" r="15" fill="#fff"/>
+    <circle cx="407" cy="364" r="7" fill="#fff"/>
+    <circle cx="591" cy="364" r="7" fill="#fff"/>
+  </g>
+
+  <!-- blush -->
+  <ellipse cx="343" cy="395" rx="38" ry="22" fill="#ff6fa3" opacity=".55"/>
+  <ellipse cx="681" cy="395" rx="38" ry="22" fill="#ff6fa3" opacity=".55"/>
+
+  <!-- mouth -->
+  <path d="M488 392 Q500 412 512 395 Q524 412 536 392" fill="none" stroke="#a8365f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- hearts -->
+  <path d="M232 450 q-22-24 0-38 q14 4 0 20 q-0 0 0 0 q14-16 28-20 q22 14 0 38 l-14 14z" fill="#ff8fb8" opacity=".0"/>
+  <path d="M880 330 q-20-22 0-34 q10 3 14 12 q4-9 14-12 q20 12 0 34 l-14 14z" fill="#ff8fb8"/>
+  <path d="M130 430 q-16-18 0-28 q8 2 11 10 q3-8 11-10 q16 10 0 28 l-11 11z" fill="#ff8fb8"/>
+</svg>

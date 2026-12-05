@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#4a4238"/>
+      <stop offset="1" stop-color="#14100c"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" x2="1">
+      <stop offset="0" stop-color="#3a1f12"/>
+      <stop offset="0.18" stop-color="#8a4a22"/>
+      <stop offset="0.38" stop-color="#b9672e"/>
+      <stop offset="0.6" stop-color="#7a3d1c"/>
+      <stop offset="1" stop-color="#2a150b"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" x2="1">
+      <stop offset="0" stop-color="#4b3a2c"/>
+      <stop offset="0.35" stop-color="#9a8672"/>
+      <stop offset="1" stop-color="#3a2d22"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" x2="1">
+      <stop offset="0" stop-color="#5c3a22"/>
+      <stop offset="0.35" stop-color="#d9b77a"/>
+      <stop offset="0.65" stop-color="#b9955a"/>
+      <stop offset="1" stop-color="#4a2e1a"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" x2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="0.3" stop-color="#000" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".6"/>
+    </linearGradient>
+    <filter id="rust" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="5" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.18  0 0 0 0 0.05  0 0 0 -3.2 1.9"/>
+    </filter>
+    <filter id="grit" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="3"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.05  0 0 0 0 0.02  0 0 0 -2.4 1.3"/>
+    </filter>
+    <filter id="scrape" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.12" numOctaves="4" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.05  0 0 0 0 0.03  0 0 0 0 0.02  0 0 0 -5 2.1"/>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="rough"><feTurbulence baseFrequency="0.04" numOctaves="3" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="10"/></filter>
+    <clipPath id="canClip"><path d="M272 250 H752 V850 Q512 890 272 850 Z"/></clipPath>
+    <clipPath id="lblClip"><rect x="272" y="400" width="480" height="300"/></clipPath>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect y="800" width="1024" height="224" fill="#0c0906" opacity=".6"/>
+  <ellipse cx="512" cy="878" rx="300" ry="34" fill="#000" opacity=".7" filter="url(#blur)"/>
+
+  <!-- body -->
+  <path d="M272 250 H752 V850 Q512 890 272 850 Z" fill="url(#body)"/>
+  <g clip-path="url(#canClip)">
+    <rect x="260" y="240" width="500" height="660" filter="url(#rust)" opacity=".95"/>
+    <rect x="260" y="240" width="500" height="660" filter="url(#grit)" opacity=".8"/>
+    <rect x="260" y="240" width="500" height="660" filter="url(#scrape)" opacity=".5"/>
+
+    <!-- ribs -->
+    <g fill="none" stroke="#1a0c05" stroke-width="5" opacity=".7">
+      <path d="M272 300 Q512 322 752 300"/><path d="M272 780 Q512 802 752 780"/>
+    </g>
+    <g fill="none" stroke="#c98a55" stroke-width="2" opacity=".35">
+      <path d="M272 306 Q512 328 752 306"/><path d="M272 786 Q512 808 752 786"/>
+    </g>
+
+    <!-- label, faded and peeling -->
+    <g clip-path="url(#lblClip)">
+      <path d="M272 400 H752 V700 H272 Z" fill="url(#label)" filter="url(#rough)"/>
+      <rect x="272" y="400" width="480" height="300" filter="url(#rust)" opacity=".85"/>
+      <rect x="272" y="400" width="480" height="300" filter="url(#scrape)" opacity=".7"/>
+      <rect x="272" y="400" width="480" height="300" filter="url(#grit)" opacity=".5"/>
+      <path d="M272 400 H752" stroke="#3a1a0a" stroke-width="8"/>
+      <path d="M272 700 H752" stroke="#3a1a0a" stroke-width="8"/>
+      <rect x="300" y="425" width="424" height="8" fill="#6b1f14" opacity=".75"/>
+      <text x="512" y="520" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="78" fill="#7a1d12" opacity=".8" letter-spacing="3">TRANSMISSION</text>
+      <text x="512" y="595" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="78" fill="#7a1d12" opacity=".8" letter-spacing="8">FLUID</text>
+      <text x="512" y="650" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-style="italic" fill="#3a2414" opacity=".7">Type A  -  1 QUART</text>
+      <rect x="300" y="672" width="424" height="6" fill="#6b1f14" opacity=".6"/>
+      <!-- stains over label -->
+      <rect x="272" y="400" width="480" height="300" filter="url(#rust)" opacity=".45"/>
+    </g>
+
+    <!-- drips -->
+    <path d="M330 255 Q324 420 336 560 Q344 600 338 640" stroke="#2a0f05" stroke-width="14" fill="none" opacity=".35" stroke-linecap="round"/>
+    <path d="M640 255 Q648 360 640 470" stroke="#2a0f05" stroke-width="10" fill="none" opacity=".35" stroke-linecap="round"/>
+    <path d="M500 700 Q496 760 506 830" stroke="#1c0a04" stroke-width="12" fill="none" opacity=".35" stroke-linecap="round"/>
+
+    <!-- dents -->
+    <ellipse cx="640" cy="740" rx="60" ry="34" fill="#000" opacity=".18" filter="url(#blur)"/>
+    <ellipse cx="380" cy="350" rx="40" ry="22" fill="#e0a070" opacity=".12" filter="url(#blur)"/>
+
+    <rect x="272" y="250" width="480" height="640" fill="url(#shade)"/>
+  </g>
+  <path d="M272 850 Q512 890 752 850" fill="none" stroke="#1a0c05" stroke-width="10"/>
+
+  <!-- top rim and lid -->
+  <path d="M262 228 H762 V262 Q512 290 262 262 Z" fill="url(#rim)"/>
+  <rect x="262" y="228" width="500" height="34" fill="url(#shade)" opacity=".6"/>
+  <rect x="262" y="228" width="500" height="64" filter="url(#rust)" opacity=".75"/>
+  <ellipse cx="512" cy="228" rx="250" ry="38" fill="#3a2d22"/>
+  <ellipse cx="512" cy="228" rx="250" ry="38" fill="none" stroke="#a58f78" stroke-width="4"/>
+  <ellipse cx="512" cy="232" rx="222" ry="30" fill="#1b130d"/>
+  <ellipse cx="512" cy="232" rx="222" ry="30" filter="url(#rust)" opacity=".8" fill="#fff" fill-opacity="0"/>
+  <!-- oil residue in opening -->
+  <ellipse cx="512" cy="238" rx="200" ry="22" fill="#0b0705"/>
+  <ellipse cx="470" cy="232" rx="60" ry="6" fill="#7a2a14" opacity=".5"/>
+  <!-- oil run down from rim -->
+  <path d="M590 262 Q596 310 588 372 Q586 392 592 404" stroke="#4a0f0a" stroke-width="9" fill="none" opacity=".55" stroke-linecap="round"/>
+
+  <!-- bottom rim -->
+  <path d="M262 842 Q512 884 762 842 V864 Q512 906 262 864 Z" fill="url(#rim)" opacity=".9"/>
+  <path d="M262 842 Q512 884 762 842 V864 Q512 906 262 864 Z" filter="url(#rust)" opacity=".6"/>
+
+  <!-- vignette -->
+  <rect width="1024" height="1024" fill="url(#bg)" opacity="0"/>
+</svg>

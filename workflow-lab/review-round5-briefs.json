@@ -1,0 +1,32 @@
+[
+  {
+    "id": "c1",
+    "brief": "Idea 1 of 3. Brief: A crazy 80s looking grid and wild colored 3d blocks. Which design is closer to the sketch you picked, and which is better?",
+    "reference": "funnel-80s/c1/sketch.png",
+    "reference_label": "The sketch you picked",
+    "sources": {
+      "prompt only": "funnel-80s/c1/design-prompt.png",
+      "prompt plus sketch": "funnel-80s/c1/design-sketch.png"
+    }
+  },
+  {
+    "id": "c2",
+    "brief": "Idea 2 of 3. Brief: A crazy 80s looking grid and wild colored 3d blocks. Which design is closer to the sketch you picked, and which is better?",
+    "reference": "funnel-80s/c2/sketch.png",
+    "reference_label": "The sketch you picked",
+    "sources": {
+      "prompt only": "funnel-80s/c2/design-prompt.png",
+      "prompt plus sketch": "funnel-80s/c2/design-sketch.png"
+    }
+  },
+  {
+    "id": "c4",
+    "brief": "Idea 3 of 3. Brief: A crazy 80s looking grid and wild colored 3d blocks. Which design is closer to the sketch you picked, and which is better?",
+    "reference": "funnel-80s/c4/sketch.png",
+    "reference_label": "The sketch you picked",
+    "sources": {
+      "prompt only": "funnel-80s/c4/design-prompt.png",
+      "prompt plus sketch": "funnel-80s/c4/design-sketch.png"
+    }
+  }
+]

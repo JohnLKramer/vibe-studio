@@ -1,0 +1,406 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+  <radialGradient id="wall" cx="25%" cy="20%" r="85%">
+    <stop offset="0" stop-color="#2A211A"/><stop offset="0.55" stop-color="#1B1612"/><stop offset="1" stop-color="#0E0B09"/>
+  </radialGradient>
+  <linearGradient id="shelfTop" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#33271B"/><stop offset="1" stop-color="#4A3826"/>
+  </linearGradient>
+  <linearGradient id="shelfFront" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3a2c1f"/><stop offset="1" stop-color="#241b13"/>
+  </linearGradient>
+  <linearGradient id="cream" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#E3D2A4"/><stop offset="0.5" stop-color="#D9C690"/><stop offset="1" stop-color="#C9B27E"/>
+  </linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#D98068"/><stop offset="0.45" stop-color="#C45F46"/><stop offset="1" stop-color="#B2442F"/>
+  </linearGradient>
+  <linearGradient id="cyl" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#000" stop-opacity="0.7"/>
+    <stop offset="0.04" stop-color="#000" stop-opacity="0.3"/>
+    <stop offset="0.16" stop-color="#F2E6C4" stop-opacity="0.32"/>
+    <stop offset="0.26" stop-color="#F2E6C4" stop-opacity="0.08"/>
+    <stop offset="0.5" stop-color="#000" stop-opacity="0.05"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.5"/>
+    <stop offset="0.93" stop-color="#000" stop-opacity="0.72"/>
+    <stop offset="0.985" stop-color="#4a5a66" stop-opacity="0.12"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.7"/>
+  </linearGradient>
+  <linearGradient id="steelTop" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#9a958a"/><stop offset="0.3" stop-color="#7E7A72"/><stop offset="1" stop-color="#4b4741"/>
+  </linearGradient>
+  <linearGradient id="capG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#a39e92"/><stop offset="0.4" stop-color="#7E7A72"/><stop offset="1" stop-color="#3f3b36"/>
+  </linearGradient>
+  <radialGradient id="bulb" cx="0.3" cy="0.25" r="0.8">
+    <stop offset="0" stop-color="#F2E6C4" stop-opacity="0.9"/><stop offset="0.25" stop-color="#6b5440"/><stop offset="1" stop-color="#2B1D12"/>
+  </radialGradient>
+  <clipPath id="body"><path d="M325,262 L325,882 A187,14 0 0 0 699,882 L699,262 Z"/></clipPath>
+  <clipPath id="topface"><ellipse cx="512" cy="262" rx="187" ry="14"/></clipPath>
+  <clipPath id="band"><path d="M325,468 A187,14 0 0 0 699,468 L699,590 A187,14 0 0 1 325,590 Z"/></clipPath>
+  <clipPath id="shield"><path d="M467,296 H557 V352 Q557,388 512,408 Q467,388 467,352 Z"/></clipPath>
+  <clipPath id="cornerGone"><path d="M648,262 L699,262 L699,355 L684,342 L676,320 L660,312 L662,292 L650,280 Z"/></clipPath>
+  <path id="tp-aut" d="M325,497 A187,14 0 0 0 699,497"/>
+  <path id="tp-trans" d="M325,545 A187,14 0 0 0 699,545"/>
+  <path id="tp-fluid" d="M325,574 A187,14 0 0 0 699,574"/>
+  <path id="tp-kes" d="M325,446 A187,14 0 0 0 699,446"/>
+  <path id="tp-net1" d="M325,640 A187,14 0 0 0 699,640"/>
+  <path id="tp-net2" d="M325,656 A187,14 0 0 0 699,656"/>
+  <path id="tp-co" d="M325,742 A187,14 0 0 0 699,742"/>
+  <path id="tp-reg" d="M325,758 A187,14 0 0 0 699,758"/>
+  <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="7" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="rough2" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="10" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="blur1"><feGaussianBlur stdDeviation="1"/></filter>
+  <filter id="blur14" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11"/>
+    <feColorMatrix values="0 0 0 0 0.1  0 0 0 0 0.07  0 0 0 0 0.04  0 0 0 -2.2 1.25"/>
+  </filter>
+  <filter id="wood" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.004 0.18" numOctaves="3" seed="5"/>
+    <feColorMatrix values="0 0 0 0 0.08  0 0 0 0 0.05  0 0 0 0 0.03  0 0 0 -2.4 1.3"/>
+  </filter>
+</defs>
+
+<!-- wall -->
+<rect width="1024" height="1024" fill="url(#wall)"/>
+<!-- wall boards, faint -->
+<g stroke="#0e0b09" stroke-width="3" opacity="0.5">
+  <path d="M170,0 V846"/><path d="M420,0 V846"/><path d="M690,0 V846"/><path d="M880,0 V846"/>
+</g>
+<g stroke="#4a3826" stroke-width="1.2" opacity="0.25">
+  <path d="M173,0 V846"/><path d="M423,0 V846"/><path d="M693,0 V846"/><path d="M883,0 V846"/>
+</g>
+
+<!-- warm rim of light on the wall behind-left of can -->
+<ellipse cx="300" cy="600" rx="140" ry="300" fill="#6b4a2a" opacity="0.10" filter="url(#blur14)"/>
+<rect x="0" y="0" width="1024" height="850" fill="#1B1612" opacity="0.15" filter="url(#blur6)"/>
+<ellipse cx="260" cy="150" rx="260" ry="200" fill="#6b4a2a" opacity="0.14" filter="url(#blur14)"/>
+
+<!-- shelf -->
+<rect x="0" y="846" width="1024" height="110" fill="url(#shelfTop)"/>
+<rect x="0" y="846" width="1024" height="110" filter="url(#wood)" opacity="0.7"/>
+<g stroke="#241b13" stroke-width="1.2" opacity="0.6" fill="none">
+  <path d="M0,872 C200,868 400,876 600,870 S900,866 1024,872"/>
+  <path d="M0,902 C250,906 450,898 700,904 S950,900 1024,903"/>
+  <path d="M0,928 C180,925 420,931 640,926 S900,930 1024,927"/>
+</g>
+<rect x="0" y="846" width="1024" height="3" fill="#0e0b09" opacity="0.7"/>
+<rect x="0" y="954" width="1024" height="70" fill="url(#shelfFront)"/>
+<rect x="0" y="954" width="1024" height="70" filter="url(#wood)" opacity="0.5"/>
+<path d="M0,954 H1024 V960 H0Z" fill="#6a5239" opacity="0.75"/>
+<path d="M0,954 L40,958 L90,954 L150,959 L200,954 L1024,954" stroke="#241b13" stroke-width="2" fill="none" opacity="0.7"/>
+<g stroke="#17110c" stroke-width="1" opacity="0.6" fill="none">
+  <path d="M0,985 C300,982 600,990 1024,984"/><path d="M0,1005 C250,1008 700,1001 1024,1006"/>
+</g>
+
+<!-- cast shadow -->
+<path d="M335,892 L700,892 L930,925 L800,952 L360,912 Z" fill="#000" opacity="0.55" filter="url(#blur14)"/>
+<ellipse cx="512" cy="896" rx="196" ry="14" fill="#000" opacity="0.7" filter="url(#blur3)"/>
+
+<!-- shelf history: ring stain of a different can, dried oil pool, dust -->
+<ellipse cx="270" cy="905" rx="95" ry="12" fill="none" stroke="#1d150e" stroke-width="7" opacity="0.35" filter="url(#blur3)"/>
+<ellipse cx="560" cy="906" rx="26" ry="5" fill="#120c07" opacity="0.8"/>
+<path d="M552,893 C553,899 556,902 560,904" stroke="#2B1D12" stroke-width="3" fill="none" opacity="0.8"/>
+<ellipse cx="500" cy="915" rx="160" ry="4" fill="#8a7658" opacity="0.10" filter="url(#blur3)"/>
+
+<!-- ===== CAN BODY ===== -->
+<path d="M325,262 L325,882 A187,14 0 0 0 699,882 L699,262 Z" fill="url(#cream)"/>
+
+<g clip-path="url(#body)">
+  <!-- yellowing / water stains on cream -->
+  <ellipse cx="610" cy="330" rx="70" ry="40" fill="#B79A5A" opacity="0.28" filter="url(#blur6)"/>
+  <ellipse cx="400" cy="640" rx="50" ry="60" fill="#C9B27E" opacity="0.35" filter="url(#blur6)"/>
+  <path d="M445,610 L452,720 L458,610Z" fill="#9b7d43" opacity="0.25" filter="url(#blur3)"/>
+  <path d="M610,600 L616,700 L624,600Z" fill="#9b7d43" opacity="0.25" filter="url(#blur3)"/>
+  <!-- whole-label yellowing, heavier toward seam side and shoulders -->
+  <rect x="325" y="262" width="374" height="480" fill="#A8863F" opacity="0.18"/>
+  <ellipse cx="672" cy="420" rx="40" ry="150" fill="#8a6a2e" opacity="0.3" filter="url(#blur14)"/>
+  <ellipse cx="510" cy="290" rx="190" ry="30" fill="#8a6a2e" opacity="0.28" filter="url(#blur6)"/>
+  <ellipse cx="360" cy="380" rx="22" ry="60" fill="#E9DCB0" opacity="0.35" filter="url(#blur6)"/>
+  <!-- foxing and water tide marks -->
+  <g fill="#7a5a26" opacity="0.4">
+    <circle cx="372" cy="620" r="2.4"/><circle cx="392" cy="662" r="1.8"/><circle cx="438" cy="628" r="2"/>
+    <circle cx="516" cy="650" r="1.6"/><circle cx="568" cy="632" r="2.2"/><circle cx="604" cy="660" r="1.6"/>
+    <circle cx="352" cy="420" r="2"/><circle cx="440" cy="400" r="1.5"/><circle cx="610" cy="440" r="2"/><circle cx="364" cy="346" r="1.8"/>
+  </g>
+  <path d="M330,668 C380,660 420,676 470,664 C520,672 580,658 640,670" stroke="#8a6a2e" stroke-width="2" fill="none" opacity="0.35" filter="url(#blur1)"/>
+  <!-- scuffs: pale abrasion where shelf stock rubbed -->
+  <g stroke="#F2E6C4" stroke-linecap="round" opacity="0.5" fill="none">
+    <path d="M590,312 L610,346" stroke-width="1.3"/><path d="M596,310 L612,336" stroke-width="0.9"/>
+    <path d="M420,440 L452,426" stroke-width="1.2"/><path d="M360,610 L392,626" stroke-width="1.1"/>
+  </g>
+  <!-- chipped ink: tiny cream-to-tin paint loss on the right shoulder and below band -->
+  <g fill="#7E7A72"><path d="M606,372 l6,-2 3,5 -5,3z"/><path d="M628,402 l5,1 -1,5 -5,-2z"/><path d="M552,612 l5,-1 1,4 -5,1z"/></g>
+  <g fill="#8C3F1A" opacity="0.8"><path d="M612,374 l3,1 -1,3 -3,-1z"/><path d="M630,404 l3,1 -1,3z"/></g>
+
+  <!-- red band -->
+  <path d="M325,468 A187,14 0 0 0 699,468 L699,590 A187,14 0 0 1 325,590 Z" fill="url(#red)"/>
+  <path d="M325,468 A187,14 0 0 0 699,468" stroke="#1b1612" stroke-width="2" fill="none"/>
+  <path d="M325,590 A187,14 0 0 0 699,590" stroke="#1b1612" stroke-width="2" fill="none"/>
+  <path d="M325,476 A187,14 0 0 0 699,476" stroke="#E3D2A4" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <path d="M325,582 A187,14 0 0 0 699,582" stroke="#E3D2A4" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <!-- sun fade bleaching on band, left/top -->
+  <g clip-path="url(#band)">
+    <ellipse cx="380" cy="500" rx="110" ry="60" fill="#E7A18B" opacity="0.5" filter="url(#blur14)"/>
+    <rect x="325" y="468" width="374" height="122" fill="#E3B49A" opacity="0.14"/>
+    <path d="M500,470 C520,500 510,540 530,588 L560,588 C540,540 548,500 530,470Z" fill="#E3B49A" opacity="0.22" filter="url(#blur6)"/>
+    <ellipse cx="640" cy="560" rx="70" ry="40" fill="#7a2c1d" opacity="0.2" filter="url(#blur6)"/>
+  </g>
+
+  <!-- pinstripe border -->
+  <path d="M338,296 A174,13 0 0 0 686,296 L686,852 A174,13 0 0 1 338,852 Z" fill="none" stroke="#1b1612" stroke-width="1.8" opacity="0.85"/>
+
+  <!-- shield + kestrel -->
+  <g>
+    <path d="M467,296 H557 V352 Q557,388 512,408 Q467,388 467,352 Z" fill="#EBDDB1" stroke="#1b1612" stroke-width="3.5"/>
+    <g clip-path="url(#shield)">
+      <rect x="460" y="296" width="105" height="36" fill="#C0583F"/>
+      <rect x="460" y="332" width="105" height="2" fill="#1b1612" opacity="0.6"/>
+      <g fill="#2B1D12">
+        <path d="M483,352 L492,344 Q498,340 505,344 L514,340 L556,322 L542,346 L558,378 L532,366 L510,376 L500,364 Z"/>
+        <path d="M483,352 L474,355 L486,357 Z"/>
+      </g>
+      <circle cx="493" cy="349" r="1.8" fill="#EBDDB1"/>
+      <path d="M512,348 L540,334 M514,356 L536,350" stroke="#EBDDB1" stroke-width="1.2" opacity="0.8"/>
+    </g>
+    <path d="M472,302 H552" stroke="#EBDDB1" stroke-width="1.2" opacity="0.8"/>
+  </g>
+
+  <!-- KESTREL wordmark -->
+  <text font-family="Rockwell, 'Rockwell Extra Bold', 'Roboto Slab', 'Courier New', Georgia, serif" font-weight="900" font-size="50" fill="#B2442F" letter-spacing="3">
+    <textPath href="#tp-kes" startOffset="50%" text-anchor="middle">KESTREL</textPath>
+  </text>
+  <!-- misregistered key line under wordmark -->
+  <text font-family="Rockwell, 'Courier New', Georgia, serif" font-weight="900" font-size="50" fill="#1b1612" opacity="0.5" letter-spacing="3" transform="translate(1.5,1)">
+    <textPath href="#tp-kes" startOffset="50%" text-anchor="middle">KESTREL</textPath>
+  </text>
+
+  <!-- band text -->
+  <g font-family="Rockwell, 'Courier New', Georgia, serif" font-weight="900" fill="#EBDDB1">
+    <text font-size="17" letter-spacing="6"><textPath href="#tp-aut" startOffset="50%" text-anchor="middle">AUTOMATIC</textPath></text>
+    <text font-size="31" letter-spacing="0.5"><textPath href="#tp-trans" startOffset="50%" text-anchor="middle">TRANSMISSION</textPath></text>
+    <text font-size="13" letter-spacing="2"><textPath href="#tp-fluid" startOffset="50%" text-anchor="middle">FLUID  TYPE A, SUFFIX A</textPath></text>
+  </g>
+
+  <!-- starburst -->
+  <g transform="translate(408,686)">
+    <path d="M0,-46 L9,-31 L24,-39 L24,-22 L42,-20 L33,-6 L47,6 L31,13 L36,30 L19,28 L13,44 L0,33 L-13,44 L-19,28 L-36,30 L-31,13 L-47,6 L-33,-6 L-42,-20 L-24,-22 L-24,-39 L-9,-31 Z" fill="#C0634C" stroke="#1b1612" stroke-width="1.5"/>
+    <path d="M-30,-30 L-10,-36 L-6,-20 L-26,-12Z" fill="#E3B49A" opacity="0.35"/>
+    <path d="M14,18 L32,28 L22,34 L8,26Z M-40,12 L-30,16 L-34,22Z" fill="#E3D2A4" opacity="0.7"/>
+    <path d="M-20,24 L-10,20 L-8,26 L-18,30Z" fill="#7E7A72" opacity="0.7"/>
+    <g font-family="Rockwell, 'Courier New', Georgia, serif" font-weight="900" fill="#EBDDB1" text-anchor="middle">
+      <text y="-4" font-size="17">NEW!</text>
+      <text y="9" font-size="6.5">FOR POWERGLIDE</text>
+      <text y="18" font-size="6.5">&amp; HYDRA-MATIC</text>
+    </g>
+  </g>
+
+  <!-- fine print: misregistered ghost then print -->
+  <g font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <g fill="#B2442F" opacity="0.55" transform="translate(1.6,-1.2)" font-size="12">
+      <text><textPath href="#tp-net1" startOffset="75%" text-anchor="middle">NET 1 U.S. QUART</textPath></text>
+      <text><textPath href="#tp-net2" startOffset="75%" text-anchor="middle">(32 FL. OZ.)</textPath></text>
+      <text font-size="10"><textPath href="#tp-co" startOffset="50%" text-anchor="middle">Kestrel Red Band Co., Toledo, Ohio</textPath></text>
+      <text font-size="9"><textPath href="#tp-reg" startOffset="50%" text-anchor="middle">Reg. U.S. Pat. Off.</textPath></text>
+    </g>
+    <g fill="#1b1612" opacity="0.85" font-size="12">
+      <text><textPath href="#tp-net1" startOffset="75%" text-anchor="middle">NET 1 U.S. QUART</textPath></text>
+      <text><textPath href="#tp-net2" startOffset="75%" text-anchor="middle">(32 FL. OZ.)</textPath></text>
+      <text font-size="10"><textPath href="#tp-co" startOffset="50%" text-anchor="middle">Kestrel Red Band Co., Toledo, Ohio</textPath></text>
+      <text font-size="9"><textPath href="#tp-reg" startOffset="50%" text-anchor="middle">Reg. U.S. Pat. Off.</textPath></text>
+    </g>
+  </g>
+
+  <!-- price sticker remnant, half torn -->
+  <g transform="rotate(-3 600 705)">
+    <path d="M560,690 L626,688 L621,696 L628,702 L619,710 L626,718 L560,720 Z" fill="#D9CCA0" stroke="#a8996e" stroke-width="0.8"/>
+    <text x="568" y="713" font-family="Helvetica, Arial, sans-serif" font-weight="900" font-size="22" fill="#B2442F" opacity="0.6">89<tspan font-size="19">c</tspan></text>
+    <path d="M560,690 L574,689 L570,700 L560,703Z" fill="#8a6a2e" opacity="0.35"/>
+    <path d="M560,690 L626,688 L621,696 L628,702 L619,710 L626,718 L560,720 Z" fill="none" stroke="#fff" stroke-opacity="0.2"/>
+    <path d="M608,689 L622,696 L616,705 L626,712 L620,719 L560,720 L560,716 L600,716 Z" fill="#cdbf92" opacity="0.5"/>
+  </g>
+
+  <!-- missing label corner: pitted bare tin -->
+  <g>
+    <path d="M648,262 L699,262 L699,355 L684,342 L676,320 L660,312 L662,292 L650,280 Z" fill="#8a857b"/>
+    <g clip-path="url(#cornerGone)">
+      <rect x="640" y="262" width="70" height="100" fill="#7E7A72"/>
+      <rect x="640" y="262" width="70" height="100" fill="#8C3F1A" opacity="0.45" filter="url(#rough2)"/>
+      <g fill="#2a211a" opacity="0.8">
+        <circle cx="668" cy="300" r="1.8"/><circle cx="680" cy="318" r="1.4"/><circle cx="690" cy="296" r="2"/>
+        <circle cx="672" cy="332" r="1.5"/><circle cx="688" cy="340" r="1.8"/><circle cx="658" cy="288" r="1.2"/>
+        <circle cx="694" cy="324" r="1.2"/><circle cx="664" cy="318" r="1"/>
+      </g>
+      <g fill="#B5581F"><circle cx="676" cy="306" r="3"/><circle cx="662" cy="296" r="2"/><circle cx="690" cy="332" r="2.5"/></g>
+    </g>
+    <path d="M650,280 L662,292 L660,312 L676,320 L684,342 L699,355" fill="none" stroke="#6e5f3c" stroke-width="1.6"/>
+    <path d="M651,282 L663,294 L661,314 L677,322 L685,344 L699,357" fill="none" stroke="#F2E6C4" stroke-width="0.8" opacity="0.5"/>
+  </g>
+
+  <!-- vertical side seam -->
+  <rect x="648" y="284" width="5" height="598" fill="#6a5a38" opacity="0.55"/>
+  <rect x="648" y="284" width="1.2" height="598" fill="#F2E6C4" opacity="0.25"/>
+  <rect x="652" y="284" width="1.4" height="598" fill="#1b1612" opacity="0.5"/>
+  <!-- seam lifting and rusting in places -->
+  <path d="M650,300 L651,380 M650,440 L651,468 M650,600 L651,660" stroke="#8C3F1A" stroke-width="3" opacity="0.6" filter="url(#rough2)"/>
+
+  <!-- rim / seam ridges (curved) -->
+  <g fill="none">
+    <path d="M325,276 A187,14 0 0 0 699,276" stroke="#F2E6C4" stroke-width="2" opacity="0.55"/>
+    <path d="M325,282 A187,14 0 0 0 699,282" stroke="#1b1612" stroke-width="2.5" opacity="0.6"/>
+    <path d="M325,286 A187,14 0 0 0 699,286" stroke="#F2E6C4" stroke-width="1.2" opacity="0.4"/>
+    <path d="M325,858 A187,14 0 0 0 699,858" stroke="#F2E6C4" stroke-width="1.5" opacity="0.4"/>
+    <path d="M325,863 A187,14 0 0 0 699,863" stroke="#1b1612" stroke-width="2.5" opacity="0.65"/>
+  </g>
+
+  <!-- shoulder dent -->
+  <g>
+    <ellipse cx="412" cy="302" rx="36" ry="13" fill="#000" opacity="0.38" filter="url(#blur3)" transform="translate(-2,-2)"/>
+    <ellipse cx="416" cy="305" rx="30" ry="10" fill="#E3D2A4" opacity="0.45" filter="url(#blur3)" transform="translate(4,4)"/>
+    <path d="M382,302 Q412,288 444,304" stroke="#1b1612" stroke-width="1.4" fill="none" opacity="0.5"/>
+    <path d="M386,310 Q414,320 442,309" stroke="#F2E6C4" stroke-width="1.2" fill="none" opacity="0.6"/>
+  </g>
+
+  <!-- paint loss across the T of TRANSMISSION: ragged abrasion, red lost to bare tin and rust, letters eaten irregularly -->
+  <g clip-path="url(#band)">
+    <g filter="url(#rough2)">
+      <path d="M352,520 L368,526 L378,538 L398,546 L410,560 L430,566 L440,580 L422,584 L402,576 L384,572 L366,556 L350,546 L342,532Z" fill="#E3B49A" opacity="0.5"/>
+      <path d="M356,524 L366,528 L376,542 L394,550 L406,562 L424,570 L416,576 L398,568 L380,562 L364,548 L352,538Z" fill="#7E7A72"/>
+      <path d="M362,532 L372,538 L386,552 L402,562 L394,564 L378,556 L364,546Z" fill="#8C3F1A"/>
+    </g>
+    <path d="M366,534 L378,544 L392,556 L404,562" stroke="#B9B5AA" stroke-width="1" fill="none" opacity="0.8"/>
+    <g fill="#7E7A72" opacity="0.9"><path d="M412,532 l5,-1 1,4 -5,1z"/><path d="M446,556 l4,1 -1,4 -4,-1z"/><path d="M338,572 l6,1 -1,4 -5,-1z"/></g>
+    <g fill="#8C3F1A"><path d="M414,534 l2,0 0,2z"/><path d="M340,574 l3,1 -1,2z"/></g>
+    <path d="M356,520 L380,534 L394,546" stroke="#2a1a10" stroke-width="2" fill="none" opacity="0.35" filter="url(#blur1)"/>
+  </g>
+
+  <!-- RUST: layered crust, heaviest at bottom, creeping up from seam/base/rim -->
+  <g>
+    <g filter="url(#rough)">
+      <path d="M300,752 L350,728 L395,754 L440,738 L485,764 L520,740 L565,760 L610,734 L655,752 L720,736 L720,900 L300,900 Z" fill="#8C3F1A" opacity="0.93"/>
+      <path d="M300,796 L360,782 L410,804 L470,786 L530,810 L590,790 L650,808 L720,792 L720,900 L300,900 Z" fill="#9c4a1c" opacity="0.85"/>
+      <path d="M300,846 L380,834 L450,852 L520,838 L600,854 L680,840 L720,848 L720,900 L300,900 Z" fill="#4a1f0c" opacity="0.85"/>
+      <path d="M350,764 L354,696 L358,764Z" fill="#8C3F1A" opacity="0.8"/>
+      <path d="M470,774 L474,718 L479,774Z" fill="#8C3F1A" opacity="0.7"/>
+      <path d="M580,764 L584,702 L589,764Z" fill="#8C3F1A" opacity="0.65"/>
+    </g>
+    <!-- dark crust edge along the top of the rust, so it reads as a lifting scale not a puddle -->
+    <path d="M330,756 L350,730 L395,756 L440,740 L485,766 L520,742 L565,762 L610,736 L655,754 L699,742" stroke="#3a1608" stroke-width="2.5" fill="none" opacity="0.7" filter="url(#rough2)"/>
+    <!-- orange mid-tone scale patches (angular, no circles) -->
+    <g fill="#B5581F" filter="url(#rough2)" opacity="0.8">
+      <path d="M352,800 L392,792 L402,806 L372,818 L350,812Z"/>
+      <path d="M440,826 L486,816 L504,832 L470,846 L444,840Z"/>
+      <path d="M556,800 L598,794 L608,812 L574,820Z"/>
+      <path d="M600,836 L648,830 L660,848 L620,858Z"/>
+    </g>
+    <!-- light flecks on top: sparse, angular -->
+    <g fill="#D07A2E" filter="url(#rough2)" opacity="0.75">
+      <path d="M368,824 l18,-3 6,6 -20,4z"/><path d="M520,856 l22,-2 4,6 -24,2z"/><path d="M428,780 l14,-2 3,5 -15,2z"/>
+      <path d="M640,806 l16,-2 4,5 -16,3z"/>
+    </g>
+    <!-- pitting: dense dark specks fading upward -->
+    <g fill="#2a1409" opacity="0.75">
+      <circle cx="342" cy="772" r="1.4"/><circle cx="376" cy="768" r="1.1"/><circle cx="410" cy="790" r="1.5"/><circle cx="452" cy="772" r="1.2"/>
+      <circle cx="498" cy="792" r="1.4"/><circle cx="534" cy="776" r="1.2"/><circle cx="580" cy="786" r="1.5"/><circle cx="622" cy="770" r="1.1"/>
+      <circle cx="668" cy="790" r="1.4"/><circle cx="352" cy="832" r="1.6"/><circle cx="398" cy="846" r="1.3"/><circle cx="482" cy="840" r="1.6"/>
+      <circle cx="546" cy="826" r="1.3"/><circle cx="592" cy="850" r="1.5"/><circle cx="640" cy="826" r="1.4"/><circle cx="686" cy="846" r="1.6"/>
+      <circle cx="420" cy="752" r="1"/><circle cx="560" cy="746" r="1"/><circle cx="500" cy="742" r="1"/><circle cx="364" cy="742" r="1"/>
+    </g>
+    <!-- flaked-off scale showing bare steel and black under-rust -->
+    <g filter="url(#rough2)">
+      <path d="M362,780 L384,774 L392,788 L370,794Z" fill="#2a1409"/><path d="M366,782 L378,779 L382,786 L370,789Z" fill="#7E7A72" opacity="0.8"/>
+      <path d="M508,818 L538,812 L544,830 L516,836Z" fill="#2a1409"/><path d="M514,820 L530,817 L534,826 L520,830Z" fill="#7E7A72" opacity="0.75"/>
+      <path d="M590,772 L608,768 L612,780 L594,784Z" fill="#2a1409"/>
+      <path d="M430,856 L452,851 L456,861 L436,864Z" fill="#2a1409"/><path d="M436,857 L448,854 L450,860 L438,861Z" fill="#7E7A72" opacity="0.8"/>
+      <path d="M664,792 L678,788 L682,806 L668,810Z" fill="#2a1409"/>
+      <path d="M342,842 L358,836 L364,846 L348,850Z" fill="#7E7A72" opacity="0.75"/>
+    </g>
+    <!-- rust along the seam and bottom rim -->
+    <path d="M648,590 L652,880" stroke="#8C3F1A" stroke-width="5" opacity="0.7" filter="url(#rough2)"/>
+    <path d="M325,870 A187,14 0 0 0 699,870 L699,890 L325,890Z" fill="#4a1f0c" opacity="0.9" filter="url(#rough2)"/>
+    <!-- rust streaks running down from seam and rim, tapering -->
+    <g fill="#8C3F1A" filter="url(#rough2)">
+      <path d="M638,620 L643,620 L641,722 L640,760Z" opacity="0.7"/>
+      <path d="M657,650 L661,650 L660,740Z" opacity="0.6"/>
+      <path d="M690,300 L696,300 L694,380 L692,430Z" opacity="0.55"/>
+    </g>
+    <!-- shoulder and top rim rust: blooms at the crimp, dripping down -->
+    <g filter="url(#rough2)">
+      <path d="M325,276 Q360,292 404,284 Q440,290 470,282 L470,270 L325,270Z" fill="#8C3F1A" opacity="0.7"/>
+      <path d="M560,284 Q610,292 650,284 Q680,290 699,282 L699,270 L560,270Z" fill="#8C3F1A" opacity="0.75"/>
+      <path d="M335,282 L340,330 L344,282Z" fill="#8C3F1A" opacity="0.6"/>
+      <path d="M640,288 L645,350 L650,288Z" fill="#8C3F1A" opacity="0.6"/>
+      <path d="M676,288 L680,330 L684,288Z" fill="#6b2d12" opacity="0.6"/>
+    </g>
+    <g fill="#B5581F" opacity="0.8" filter="url(#rough2)">
+      <path d="M345,278 l20,2 -4,5 -16,-1z"/><path d="M590,282 l22,1 -3,5 -19,-1z"/><path d="M660,280 l16,2 -3,4 -13,-1z"/>
+    </g>
+  </g>
+
+  <!-- oil drip from spout: wide soaked crust at the crimp, tapering, stops above the wordmark -->
+  <g>
+    <ellipse cx="562" cy="284" rx="30" ry="9" fill="#2B1D12" opacity="0.55" filter="url(#blur3)"/>
+    <path d="M548,276 C546,292 551,300 549,318 C548,336 552,350 551,372 C550,388 553,398 555,410 C557,398 560,388 560,372 C562,350 566,336 565,318 C564,300 572,292 574,276 Z" fill="#2B1D12" opacity="0.9"/>
+    <path d="M562,300 C562,325 560,350 558,380" stroke="#a8825a" stroke-width="1" fill="none" opacity="0.6"/>
+    <path d="M574,300 C578,312 577,326 580,338 C578,346 574,340 573,330 Z" fill="#2B1D12" opacity="0.6"/>
+    <ellipse cx="555" cy="412" rx="3.6" ry="4.6" fill="url(#bulb)"/>
+    <path d="M520,360 C524,376 526,392 523,406" stroke="#2B1D12" stroke-width="1.6" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- faint grain: only in worn zone and low band, chalky tin -->
+  <rect x="325" y="262" width="374" height="640" filter="url(#grain)" opacity="0.14"/>
+
+  <rect x="325" y="262" width="374" height="640" fill="#6a4a1c" opacity="0.14"/>
+  <!-- cylinder shading -->
+  <rect x="325" y="262" width="374" height="640" fill="url(#cyl)"/>
+  <!-- rib highlight stripe -->
+  <rect x="368" y="290" width="7" height="570" fill="#F2E6C4" opacity="0.18" filter="url(#blur3)"/>
+  <!-- bottom darkening -->
+  <rect x="325" y="860" width="374" height="40" fill="#000" opacity="0.25"/>
+</g>
+
+<!-- ===== TOP FACE ===== -->
+<ellipse cx="512" cy="262" rx="187" ry="14" fill="url(#steelTop)"/>
+<g clip-path="url(#topface)">
+  <ellipse cx="512" cy="262" rx="187" ry="14" fill="#8C3F1A" opacity="0.4" filter="url(#rough2)"/>
+  <ellipse cx="512" cy="263" rx="120" ry="8.5" fill="none" stroke="#2B1D12" stroke-width="5" opacity="0.4" filter="url(#blur1)"/>
+  <ellipse cx="512" cy="263" rx="118" ry="8" fill="none" stroke="#B5581F" stroke-width="1.5" opacity="0.5"/>
+  <ellipse cx="512" cy="262" rx="172" ry="11.5" fill="none" stroke="#2a211a" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="512" cy="263" rx="171" ry="11" fill="none" stroke="#c9c2b2" stroke-width="0.9" opacity="0.35"/>
+  <path d="M340,262 Q380,252 430,258 Q470,266 440,270 Q380,272 345,268Z" fill="#B5581F" opacity="0.65" filter="url(#rough2)"/>
+  <path d="M620,258 Q660,256 690,262 Q670,272 630,270Z" fill="#6b2d12" opacity="0.75" filter="url(#rough2)"/>
+  <path d="M440,258 Q480,254 500,258 L496,262 Q470,260 442,263Z" fill="#2B1D12" opacity="0.5"/>
+  <path d="M380,266 q10,-5 24,-2" stroke="#F2E6C4" stroke-width="1.2" fill="none" opacity="0.5"/>
+  <rect x="325" y="248" width="374" height="30" fill="url(#cyl)"/>
+</g>
+<ellipse cx="512" cy="262" rx="187" ry="14" fill="none" stroke="#2a211a" stroke-width="1.5"/>
+<path d="M330,258 A185,13 0 0 1 480,250" stroke="#F2E6C4" stroke-width="1.6" fill="none" opacity="0.7"/>
+
+<!-- pour spout, crimped and dented, with seized tilted cap -->
+<g transform="translate(560 262) scale(1.22) translate(-560 -262)">
+  <path d="M542,262 L544,238 Q560,232 576,238 L580,262 Q560,270 542,262 Z" fill="url(#capG)" stroke="#2a211a" stroke-width="1"/>
+  <path d="M544,246 Q560,252 577,246 M543,254 Q560,260 579,254" stroke="#2a211a" stroke-width="1" fill="none" opacity="0.7"/>
+  <g transform="rotate(-13 560 232)">
+    <path d="M540,232 L541,214 Q560,206 580,214 L581,232 Q560,240 540,232 Z" fill="url(#capG)" stroke="#2a211a" stroke-width="1.2"/>
+    <ellipse cx="560.5" cy="214" rx="20" ry="5.5" fill="#8d887d" stroke="#2a211a" stroke-width="1"/>
+    <path d="M545,218 L548,230 M553,220 L555,232 M562,220 L563,233 M571,219 L572,231 M578,217 L578,229" stroke="#2a211a" stroke-width="0.9" opacity="0.6"/>
+    <path d="M572,224 L580,222 L580,232 L572,234Z" fill="#8C3F1A" opacity="0.8"/>
+    <path d="M543,226 L553,224 L552,232 L543,233Z" fill="#B5581F" opacity="0.6"/>
+    <path d="M545,210 Q556,207 566,210" stroke="#F2E6C4" stroke-width="1.2" fill="none" opacity="0.7"/>
+  </g>
+  <path d="M542,244 L548,260 M578,240 L585,262" stroke="#2B1D12" stroke-width="2.2" opacity="0.7"/>
+  <path d="M543,240 L552,238 L551,250 L544,252Z" fill="#8C3F1A" opacity="0.7" filter="url(#rough2)"/>
+  <path d="M566,248 L578,246 L579,258 L568,260Z" fill="#6b2d12" opacity="0.6" filter="url(#rough2)"/>
+  <path d="M540,262 Q548,268 560,268 Q574,268 582,262 L578,258 Q560,262 544,258Z" fill="#2B1D12" opacity="0.7"/>
+  <ellipse cx="558" cy="262" rx="20" ry="3" fill="#2B1D12" opacity="0.6" filter="url(#blur1)"/>
+</g>
+</svg>

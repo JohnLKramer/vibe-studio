@@ -1,0 +1,50 @@
+[
+  {
+    "id": "parses-fonttools",
+    "category": "structure",
+    "tier": 5,
+    "expected": "fontTools reads every table of Halverd-Italic.ttf",
+    "actual": "103 glyphs read",
+    "status": "PASS"
+  },
+  {
+    "id": "parses-ots",
+    "category": "structure",
+    "tier": 5,
+    "expected": "the OpenType Sanitizer accepts Halverd-Italic.ttf and Halverd-Italic.woff2",
+    "actual": "both files sanitized",
+    "status": "PASS"
+  },
+  {
+    "id": "woff2-roundtrip-glyphs",
+    "category": "structure",
+    "tier": 5,
+    "expected": "Halverd-Italic.woff2 decompresses to the same glyph names and outlines as Halverd-Italic.ttf",
+    "actual": "103 glyphs match",
+    "status": "PASS"
+  },
+  {
+    "id": "notdef-present",
+    "category": "structure",
+    "tier": 5,
+    "expected": "glyph ID 0 is named .notdef",
+    "actual": "glyph ID 0 is '.notdef'",
+    "status": "PASS"
+  },
+  {
+    "id": "no-overlapping-contours",
+    "category": "structure",
+    "tier": 5,
+    "expected": "no two contours in a glyph fill the same area",
+    "actual": "no overlaps found",
+    "status": "PASS"
+  },
+  {
+    "id": "winding-consistent",
+    "category": "structure",
+    "tier": 5,
+    "expected": "outer contours clockwise, holes counter-clockwise",
+    "actual": "all contours follow the convention",
+    "status": "PASS"
+  }
+]

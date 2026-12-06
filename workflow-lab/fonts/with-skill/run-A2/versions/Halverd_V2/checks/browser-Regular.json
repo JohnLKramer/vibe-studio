@@ -1,0 +1,42 @@
+[
+  {
+    "id": "font-loads",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the @font-face rule for \"Halverd\" reaches status \"loaded\" in Chrome",
+    "actual": "face statuses: ['loaded']",
+    "status": "PASS"
+  },
+  {
+    "id": "fonts-check-true",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "document.fonts.check(\"48px \\\"Halverd\\\"\") is true and a face named \"Halverd\" is loaded",
+    "actual": "check returned true; faces named \"Halverd\": ['loaded']",
+    "status": "PASS"
+  },
+  {
+    "id": "differs-from-serif-fallback",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the sample is a different width in \"Halverd\" than in plain serif",
+    "actual": "550.56px in the font, 495.94px in serif",
+    "status": "PASS"
+  },
+  {
+    "id": "differs-from-monospace-fallback",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the sample is a different width in \"Halverd\" than in plain monospace",
+    "actual": "550.56px in the font, 664.67px in monospace",
+    "status": "PASS"
+  },
+  {
+    "id": "style-maps-weight-and-style",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the @font-face rule for Halverd-Regular.woff2 declares font-weight 400 and font-style normal (from OS/2 usWeightClass and the italic flag), and asking for normal 400 \"Halverd\" loads a face with that weight and style",
+    "actual": "rules for Halverd-Regular.woff2 declare (weight, style): [('400', 'normal')]; faces Chrome loaded (status, weight, style): [('loaded', '400', 'normal')]",
+    "status": "PASS"
+  }
+]

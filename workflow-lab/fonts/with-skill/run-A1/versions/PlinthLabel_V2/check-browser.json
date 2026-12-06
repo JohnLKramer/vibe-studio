@@ -1,0 +1,42 @@
+[
+  {
+    "id": "font-loads",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the @font-face rule for \"Plinth Label\" reaches status \"loaded\" in Chrome",
+    "actual": "face statuses: ['loaded']",
+    "status": "PASS"
+  },
+  {
+    "id": "fonts-check-true",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "document.fonts.check(\"48px \\\"Plinth Label\\\"\") is true and a face named \"Plinth Label\" is loaded",
+    "actual": "check returned true; faces named \"Plinth Label\": ['loaded']",
+    "status": "PASS"
+  },
+  {
+    "id": "differs-from-serif-fallback",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the sample is a different width in \"Plinth Label\" than in plain serif",
+    "actual": "630.67px in the font, 587.53px in serif",
+    "status": "PASS"
+  },
+  {
+    "id": "differs-from-monospace-fallback",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the sample is a different width in \"Plinth Label\" than in plain monospace",
+    "actual": "630.67px in the font, 664.67px in monospace",
+    "status": "PASS"
+  },
+  {
+    "id": "style-maps-weight-and-style",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the @font-face rule for PlinthLabel-Bold.woff2 declares font-weight 700 and font-style normal (from OS/2 usWeightClass and the italic flag), and asking for normal 700 \"Plinth Label\" loads a face with that weight and style",
+    "actual": "rules for PlinthLabel-Bold.woff2 declare (weight, style): [('700', 'normal')]; faces Chrome loaded (status, weight, style): [('loaded', '700', 'normal')]",
+    "status": "PASS"
+  }
+]

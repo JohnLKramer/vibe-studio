@@ -1,0 +1,42 @@
+[
+  {
+    "id": "font-loads",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the @font-face rule for \"Isobar Symbols\" reaches status \"loaded\" in Chrome",
+    "actual": "face statuses: ['loaded']",
+    "status": "PASS"
+  },
+  {
+    "id": "fonts-check-true",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "document.fonts.check(\"48px \\\"Isobar Symbols\\\"\") is true and a face named \"Isobar Symbols\" is loaded",
+    "actual": "check returned true; faces named \"Isobar Symbols\": ['loaded']",
+    "status": "PASS"
+  },
+  {
+    "id": "differs-from-serif-fallback",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the sample is a different width in \"Isobar Symbols\" than in plain serif",
+    "actual": "480.00px in the font, 480.00px in serif",
+    "status": "FAIL"
+  },
+  {
+    "id": "differs-from-monospace-fallback",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the sample is a different width in \"Isobar Symbols\" than in plain monospace",
+    "actual": "480.00px in the font, 403.59px in monospace",
+    "status": "PASS"
+  },
+  {
+    "id": "style-maps-weight-and-style",
+    "category": "behavior",
+    "tier": 5,
+    "expected": "the @font-face rule for IsobarSymbols-Regular.woff2 declares font-weight 400 and font-style normal (from OS/2 usWeightClass and the italic flag), and asking for normal 400 \"Isobar Symbols\" loads a face with that weight and style",
+    "actual": "rules for IsobarSymbols-Regular.woff2 declare (weight, style): [('400', 'normal')]; faces Chrome loaded (status, weight, style): [('loaded', '400', 'normal')]",
+    "status": "PASS"
+  }
+]

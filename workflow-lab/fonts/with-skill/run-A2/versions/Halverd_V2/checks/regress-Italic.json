@@ -1,0 +1,50 @@
+[
+  {
+    "id": "self-test-zero-diff",
+    "category": "structure",
+    "tier": 5,
+    "expected": "old font rendered twice at 256 px per em shows 0 changed glyphs (changed means a pixel differs by more than 16/255)",
+    "actual": "0 of 103 glyphs changed",
+    "status": "PASS"
+  },
+  {
+    "id": "outlines-unchanged-outside-change-set",
+    "category": "structure",
+    "tier": 5,
+    "expected": "every glyph outside the change set has the exact same outline (fontTools RecordingPen), matched by name and codepoint; no glyph added or removed outside the change set",
+    "actual": "103 shared glyphs compared; no outline differences outside the change set",
+    "status": "PASS"
+  },
+  {
+    "id": "pixels-unchanged-outside-change-set",
+    "category": "presentation",
+    "tier": 5,
+    "expected": "every glyph outside the change set renders the same alone at 256 px per em (Pillow/FreeType, both fonts on one canvas); no pixel differs by more than 16/255",
+    "actual": "99 glyph renders compared; none changed",
+    "status": "PASS"
+  },
+  {
+    "id": "metrics-unchanged-outside-change-set",
+    "category": "contents",
+    "tier": 5,
+    "expected": "global metrics other than [] unchanged; advance width unchanged for every glyph outside the change set",
+    "actual": "no metric or advance differences outside the change set",
+    "status": "PASS"
+  },
+  {
+    "id": "cmap-unchanged-outside-change-set",
+    "category": "structure",
+    "tier": 5,
+    "expected": "every codepoint maps to the same glyph name, except codepoints added or glyphs in the change set",
+    "actual": "102 codepoints compared; no cmap differences outside the change set",
+    "status": "PASS"
+  },
+  {
+    "id": "kerning-unchanged-outside-change-set",
+    "category": "structure",
+    "tier": 5,
+    "expected": "every kerning pair outside the change set has the same value, and no pair appears or disappears",
+    "actual": "69 kerning pairs compared; no differences outside the change set",
+    "status": "PASS"
+  }
+]

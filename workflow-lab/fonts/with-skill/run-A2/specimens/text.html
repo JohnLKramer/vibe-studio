@@ -1,0 +1,63 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Halverd text specimen</title>
+<style>
+@font-face { font-family: "Halverd"; src: url("../Halverd-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Halverd"; src: url("../Halverd-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: block; }
+body { margin: 24px; background: #fff; color: #000; }
+h2, .label { font-family: sans-serif; font-weight: normal; font-style: normal; font-size: 12px; color: #666; }
+section { font-family: "Halverd"; margin-bottom: 32px; }
+.sample { margin: 0 0 12px; white-space: pre-wrap; }
+.label { margin: 0; }
+.pairs { display: flex; flex-wrap: wrap; gap: 24px; }
+.pair { display: flex; flex-direction: column; align-items: flex-start; }
+.kern-on, .kern-off { font-size: 96px; line-height: 1.1; white-space: pre; }
+.kern-on { font-kerning: normal; font-feature-settings: "kern" 1; }
+.kern-off { font-kerning: none; font-feature-settings: "kern" 0; color: #999; }
+.grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.cell { display: flex; flex-direction: column; align-items: center; width: 96px; padding: 8px; border: 1px solid #ccc; }
+.glyph { font-size: 64px; line-height: 1.2; }
+</style></head>
+<body>
+<section style="font-weight: 400; font-style: normal"><h2>Halverd 400 normal (Halverd-Regular.woff2)</h2><p class="label">12px</p><p class="sample" style="font-size: 12px">abcdefghijklm</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">abcdefghijklm</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">abcdefghijklm</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">nopqrstuvwxyz</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">nopqrstuvwxyz</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">nopqrstuvwxyz</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">ABCDEFGHIJKLM</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">ABCDEFGHIJKLM</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">ABCDEFGHIJKLM</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">NOPQRSTUVWXYZ</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">NOPQRSTUVWXYZ</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">NOPQRSTUVWXYZ</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">0123456789 .,:;!?&#x27;&quot;-()[]{}</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">0123456789 .,:;!?&#x27;&quot;-()[]{}</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">0123456789 .,:;!?&#x27;&quot;-()[]{}</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">/\|_*+=&lt;&gt;~^`#$%&amp;@ –—‘’“”…</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">/\|_*+=&lt;&gt;~^`#$%&amp;@ –—‘’“”…</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">/\|_*+=&lt;&gt;~^`#$%&amp;@ –—‘’“”…</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">Humanist letters for reading: the quick brown fox jumps over the lazy dog.</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">Humanist letters for reading: the quick brown fox jumps over the lazy dog.</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">Humanist letters for reading: the quick brown fox jumps over the lazy dog.</p></section>
+<section style="font-weight: 400; font-style: italic"><h2>Halverd 400 italic (Halverd-Italic.woff2)</h2><p class="label">12px</p><p class="sample" style="font-size: 12px">abcdefghijklm</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">abcdefghijklm</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">abcdefghijklm</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">nopqrstuvwxyz</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">nopqrstuvwxyz</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">nopqrstuvwxyz</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">ABCDEFGHIJKLM</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">ABCDEFGHIJKLM</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">ABCDEFGHIJKLM</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">NOPQRSTUVWXYZ</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">NOPQRSTUVWXYZ</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">NOPQRSTUVWXYZ</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">0123456789 .,:;!?&#x27;&quot;-()[]{}</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">0123456789 .,:;!?&#x27;&quot;-()[]{}</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">0123456789 .,:;!?&#x27;&quot;-()[]{}</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">/\|_*+=&lt;&gt;~^`#$%&amp;@ –—‘’“”…</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">/\|_*+=&lt;&gt;~^`#$%&amp;@ –—‘’“”…</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">/\|_*+=&lt;&gt;~^`#$%&amp;@ –—‘’“”…</p>
+<p class="label">12px</p><p class="sample" style="font-size: 12px">Humanist letters for reading: the quick brown fox jumps over the lazy dog.</p>
+<p class="label">16px</p><p class="sample" style="font-size: 16px">Humanist letters for reading: the quick brown fox jumps over the lazy dog.</p>
+<p class="label">48px</p><p class="sample" style="font-size: 48px">Humanist letters for reading: the quick brown fox jumps over the lazy dog.</p></section>
+</body></html>

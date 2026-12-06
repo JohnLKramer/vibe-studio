@@ -8,6 +8,8 @@ Vibe Studio helps developers use code gen tools to generate visual assets and an
 - `skills/producing-3d-assets-with-blender`: 3D assets built with Blender and delivered as a GLB for Three.js.
 - `skills/producing-web-fonts`: fonts and symbol fonts for websites and print, delivered as TTF and WOFF2 with a record of the checks that passed. Its design is in `docs/producing-web-fonts-skill-spec.md`, and the evidence behind it is in `workflow-lab/fonts/`.
 
+- `skills/producing-flat-graphics`: a specific existing image (logo, lettering, card, table layout) redrawn as SVG and PNG from a generator, checked against the reference by measurement. Baseline and with-skill runs are in `workflow-lab/graphics/`.
+
 ## Testing the font skill
 
 Run the two test folders separately. They each have a `conftest.py`, and the two collide when run in one command.
@@ -18,3 +20,11 @@ uv run --no-project --isolated --with fonttools==4.69.1 --with brotli==1.2.1 --w
 ```
 
 The browser tests need Google Chrome. Run `bash skills/producing-web-fonts/scripts/preflight.sh` first to check the tools.
+
+## Testing the flat graphics skill
+
+```bash
+uv run --no-project --isolated --with fonttools==4.69.1 --with pillow==13.0.0 --with numpy==2.5.5 --with pytest python -I -m pytest skills/producing-flat-graphics/tests -q
+```
+
+The render test needs Google Chrome. Run `bash skills/producing-flat-graphics/scripts/preflight.sh` first.

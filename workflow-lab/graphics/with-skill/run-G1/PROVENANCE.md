@@ -1,0 +1,5 @@
+Mode: Reference-matched (Default: the user could not be reached; the brief says "draw the image in reference.png (a company logo)")
+Reference: a generic stock "COMPANY" logo (blue globe, three cyan arcs, the word COMPANY). Maker unknown; the image carries a "Designed by Pngtree" watermark. File: reference/original.png (360x360). Source of the image: supplied by the caller in the run folder. Matched features: globe disc and continent layout, three tapered arcs, the word COMPANY in a thin sans lettering.
+Statement given (Reference-matched): "Imitating the look of existing artwork raises questions that this skill cannot answer, such as trademarks and copyright in logos, card designs and lettering. You are responsible for resolving them. PROVENANCE.md records what the reference was." Written here on 2026-12-05 because the user could not be asked; it is to be read by the user.
+Cleared for publishing on a website: not confirmed (DRAFT). The files are not cleared for publishing until the user confirms the source.
+Method: drawn by hand in source/make_graphic.py from sampled colors and positions. No tracer, no embedded raster, no font file opened.

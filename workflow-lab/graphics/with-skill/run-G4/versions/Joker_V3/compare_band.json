@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "ink_iou": 0.3722,
+    "edge_f": 0.75,
+    "color_diff": 0.0923
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.6,
+    "--min-edge-f": 0.4,
+    "--max-color-diff": 0.1
+  },
+  "failed": [
+    "ink_iou"
+  ],
+  "sheet": "versions/Joker_V3/sheet_band/sheet.png"
+}

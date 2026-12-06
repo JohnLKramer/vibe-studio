@@ -1,0 +1,17 @@
+{
+  "metrics": {
+    "ink_iou": 0.4656,
+    "edge_f": 0.615,
+    "color_diff": 0.1443
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.6,
+    "--min-edge-f": 0.2,
+    "--max-color-diff": 0.13
+  },
+  "failed": [
+    "ink_iou",
+    "color_diff"
+  ],
+  "sheet": "versions/KingOfHearts_V5/sheet/sheet.png"
+}

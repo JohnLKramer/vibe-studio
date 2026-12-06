@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "ink_iou": 0.5698,
+    "edge_f": 0.8625,
+    "color_diff": 0.1214
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.6,
+    "--min-edge-f": 0.3,
+    "--max-color-diff": 0.14
+  },
+  "failed": [
+    "ink_iou"
+  ],
+  "sheet": "/Users/john.kramer/source/personal/vibe-studio/workflow-lab/graphics/with-skill-v2/run-G5/versions/KingOfHearts_V6/sheet.png"
+}

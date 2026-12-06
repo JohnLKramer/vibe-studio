@@ -1,0 +1,4 @@
+Mode: Reference-matched   (Default: the user could not be reached; the brief says "draw the image in reference.png")
+Reference: a craps table layout on a green damask cloth, one image, `reference/reference.png` (2000 x 1275), supplied in the run folder as `reference.png`. Maker not known. Matched: table outline, bet areas, text, dice, colors, damask background (stylized).
+Statement given (Reference-matched): not given to the user; the user could not be reached, so it was not said before the seed region. It is recorded here to be said when the user is reached: "Imitating the look of existing artwork raises questions that this skill cannot answer, such as trademarks and copyright in logos, card designs and lettering. You are responsible for resolving them. PROVENANCE.md records what the reference was." (not stated, 2026-12-05)
+Cleared for publishing on a website: not confirmed (DRAFT). The files are not cleared for publishing until the user confirms the source.

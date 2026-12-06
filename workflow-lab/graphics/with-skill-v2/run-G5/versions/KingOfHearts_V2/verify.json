@@ -1,0 +1,104 @@
+[
+  {
+    "id": "well-formed",
+    "result": "PASS",
+    "expected": "root element is svg",
+    "actual": "svg"
+  },
+  {
+    "id": "viewbox",
+    "result": "PASS",
+    "expected": "viewBox with positive width and height",
+    "actual": "104 60 964 1475"
+  },
+  {
+    "id": "no-live-text",
+    "result": "PASS",
+    "expected": "no text elements",
+    "actual": "none"
+  },
+  {
+    "id": "no-font-reference",
+    "result": "PASS",
+    "expected": "no font-family",
+    "actual": "none"
+  },
+  {
+    "id": "self-contained",
+    "result": "PASS",
+    "expected": "no raster, script, or outside reference",
+    "actual": "none"
+  },
+  {
+    "id": "features:crown",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:crown_dot",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "features:crown_leaf",
+    "result": "PASS",
+    "expected": 18,
+    "actual": 18
+  },
+  {
+    "id": "features:dot_center",
+    "result": "PASS",
+    "expected": 3,
+    "actual": 3
+  },
+  {
+    "id": "features:ermine_drop",
+    "result": "PASS",
+    "expected": 30,
+    "actual": 30
+  },
+  {
+    "id": "features:fist",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:hand",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:head",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:heart_large",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:heart_small",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:k_index",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:sword",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  }
+]

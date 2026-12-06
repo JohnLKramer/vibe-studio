@@ -1,0 +1,80 @@
+[
+  {
+    "id": "well-formed",
+    "result": "PASS",
+    "expected": "root element is svg",
+    "actual": "svg"
+  },
+  {
+    "id": "viewbox",
+    "result": "PASS",
+    "expected": "viewBox with positive width and height",
+    "actual": "0 0 2000 1275"
+  },
+  {
+    "id": "no-live-text",
+    "result": "PASS",
+    "expected": "no text elements",
+    "actual": "none"
+  },
+  {
+    "id": "no-font-reference",
+    "result": "PASS",
+    "expected": "no font-family",
+    "actual": "none"
+  },
+  {
+    "id": "self-contained",
+    "result": "PASS",
+    "expected": "no raster, script, or outside reference",
+    "actual": "none"
+  },
+  {
+    "id": "features:bar-die",
+    "result": "PASS",
+    "expected": 12,
+    "actual": 12
+  },
+  {
+    "id": "features:bar-pip",
+    "result": "PASS",
+    "expected": 72,
+    "actual": 72
+  },
+  {
+    "id": "features:center-die",
+    "result": "PASS",
+    "expected": 16,
+    "actual": 16
+  },
+  {
+    "id": "features:center-pip",
+    "result": "PASS",
+    "expected": 56,
+    "actual": 56
+  },
+  {
+    "id": "features:field-bullet",
+    "result": "PASS",
+    "expected": 8,
+    "actual": 8
+  },
+  {
+    "id": "features:field-ring",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "features:place-box",
+    "result": "PASS",
+    "expected": 6,
+    "actual": 6
+  },
+  {
+    "id": "features:place-divider",
+    "result": "PASS",
+    "expected": 7,
+    "actual": 7
+  }
+]

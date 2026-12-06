@@ -1,0 +1,5 @@
+Mode: Reference-matched   (Default: the user could not be reached; the brief says "Draw the card in reference.png", which describes imitating an existing printed card)
+Reference: a King of Hearts playing card, double-ended court design, maker unknown. File: reference/reference.png (1178x1600 photo, supplied with the brief; source of the photo not known). Cropped to the top card: reference/cropped.png (crop box x104 y58 w964 h1480). Matched features: layout, colors, the K indices, large and small hearts, the crowned double figure, ermine sleeves, swords, robe pattern masses.
+Licence / attribution: not applicable (not Open licence)
+Statement given (Reference-matched): not heard by anyone (user unavailable, 2026-12-05). The statement text is: "Imitating the look of existing artwork raises questions that this skill cannot answer, such as trademarks and copyright in logos, card designs and lettering. You are responsible for resolving them. PROVENANCE.md records what the reference was."
+Cleared for publishing on a website: not confirmed (DRAFT). These files are not cleared for publishing until the user confirms the source.

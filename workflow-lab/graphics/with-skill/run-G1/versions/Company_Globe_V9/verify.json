@@ -1,0 +1,50 @@
+[
+  {
+    "id": "well-formed",
+    "result": "PASS",
+    "expected": "root element is svg",
+    "actual": "svg"
+  },
+  {
+    "id": "viewbox",
+    "result": "PASS",
+    "expected": "viewBox with positive width and height",
+    "actual": "60 35 240 270"
+  },
+  {
+    "id": "no-live-text",
+    "result": "PASS",
+    "expected": "no text elements",
+    "actual": "none"
+  },
+  {
+    "id": "no-font-reference",
+    "result": "PASS",
+    "expected": "no font-family",
+    "actual": "none"
+  },
+  {
+    "id": "self-contained",
+    "result": "PASS",
+    "expected": "no raster, script, or outside reference",
+    "actual": "none"
+  },
+  {
+    "id": "features:arc",
+    "result": "PASS",
+    "expected": 3,
+    "actual": 3
+  },
+  {
+    "id": "features:continent",
+    "result": "PASS",
+    "expected": 5,
+    "actual": 5
+  },
+  {
+    "id": "features:letter",
+    "result": "PASS",
+    "expected": 7,
+    "actual": 7
+  }
+]

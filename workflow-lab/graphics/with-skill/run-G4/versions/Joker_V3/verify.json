@@ -1,0 +1,68 @@
+[
+  {
+    "id": "well-formed",
+    "result": "PASS",
+    "expected": "root element is svg",
+    "actual": "svg"
+  },
+  {
+    "id": "viewbox",
+    "result": "PASS",
+    "expected": "viewBox with positive width and height",
+    "actual": "0 0 600 900"
+  },
+  {
+    "id": "no-live-text",
+    "result": "PASS",
+    "expected": "no text elements",
+    "actual": "none"
+  },
+  {
+    "id": "no-font-reference",
+    "result": "PASS",
+    "expected": "no font-family",
+    "actual": "none"
+  },
+  {
+    "id": "self-contained",
+    "result": "PASS",
+    "expected": "no raster, script, or outside reference",
+    "actual": "none"
+  },
+  {
+    "id": "features:crown-point",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "features:index-mark",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:milestone-digit",
+    "result": "PASS",
+    "expected": 3,
+    "actual": 3
+  },
+  {
+    "id": "features:sleeve-spade",
+    "result": "PASS",
+    "expected": 6,
+    "actual": 6
+  },
+  {
+    "id": "features:title-letter",
+    "result": "PASS",
+    "expected": 5,
+    "actual": 5
+  },
+  {
+    "id": "features:wheel",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  }
+]

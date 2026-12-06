@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts.css">
+<style>body{font:20px monospace;margin:20px} .s{font-family:"Halverd";font-size:40px}</style></head><body>
+<p class="s">Halverd Regular, <i>Halverd Italic</i></p><pre id="out">running</pre>
+<script>
+Promise.all([document.fonts.load('400 normal 40px "Halverd"'), document.fonts.load('400 italic 40px "Halverd"')]).then(()=>{
+ const rows=[]; document.fonts.forEach(f=>rows.push(f.family+' '+f.weight+' '+f.style+' '+f.status));
+ document.getElementById('out').textContent='faces: '+rows.join(' | ')+'\ncheck normal: '+document.fonts.check('400 normal 40px "Halverd"')+'\ncheck italic: '+document.fonts.check('400 italic 40px "Halverd"');
+}).catch(e=>{document.getElementById('out').textContent='ERROR '+e});
+</script></body></html>

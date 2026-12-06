@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labelgeo Bold specimen</title>
+<style>
+  @font-face {
+    font-family: "Labelgeo";
+    src: url("fonts/Labelgeo-Bold.woff2") format("woff2"),
+         url("fonts/Labelgeo-Bold.woff") format("woff"),
+         url("fonts/Labelgeo-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: block;
+  }
+  @page { size: A4; margin: 15mm; }
+  body { margin: 32px; font: 14px/1.4 system-ui, sans-serif; color: #111; }
+  .lg { font-family: "Labelgeo", monospace; font-weight: 700; }
+  h1 { font-size: 72px; margin: 0 0 8px; letter-spacing: 0.02em; }
+  .set { font-size: 54px; line-height: 1.15; margin: 0 0 18px; }
+  .labels { display: flex; flex-wrap: wrap; gap: 14px; margin: 18px 0; }
+  .label { background: #111; color: #f4f4f0; border-radius: 6px; padding: 6px 14px;
+           font-size: 30px; letter-spacing: 0.04em; }
+  .label.white { background: #f4f4f0; color: #111; border: 2px solid #111; }
+  .sizes div { margin: 2px 0; }
+  .zero { font-feature-settings: "zero" 1; }
+  .meta { color: #555; font-size: 12px; }
+  #status { font: 12px monospace; color: #555; }
+</style>
+</head>
+<body>
+  <h1 class="lg">LABELGEO BOLD</h1>
+  <p class="meta">Bold geometric display face: capitals, digits and label punctuation. Lowercase input prints as capitals.</p>
+
+  <div class="lg set">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>0123456789<br>#+-/:;.,!'()%</div>
+
+  <div class="labels lg">
+    <span class="label">SHELF B-12</span>
+    <span class="label white">BIN 004</span>
+    <span class="label">LOT# 2026-0417</span>
+    <span class="label white">CABLE 7 / RACK 01</span>
+    <span class="label">fragile!</span>
+    <span class="label white zero">SN 0O0-1I1</span>
+  </div>
+
+  <div class="sizes lg">
+    <div style="font-size:10px">10PX  WAREHOUSE AISLE 14 / BAY 03 / 2026-12-05</div>
+    <div style="font-size:14px">14PX  WAREHOUSE AISLE 14 / BAY 03 / 2026-12-05</div>
+    <div style="font-size:20px">20PX  WAREHOUSE AISLE 14 / BAY 03 / 2026-12-05</div>
+    <div style="font-size:32px">32PX  WAREHOUSE AISLE 14 / BAY 03</div>
+  </div>
+
+  <p class="meta">Tabular figures (each column lines up):</p>
+  <div class="lg" style="font-size:28px">11111<br>40872<br>90365</div>
+
+  <p id="status">font status: pending</p>
+<script>
+  document.fonts.load('700 40px "Labelgeo"').then(function (faces) {
+    var face = faces[0];
+    var probe = document.createElement('span');
+    probe.textContent = 'WWWW0000';
+    probe.style.cssText = 'font: 700 100px "Labelgeo", monospace; position:absolute; visibility:hidden';
+    document.body.appendChild(probe);
+    var w1 = probe.getBoundingClientRect().width;
+    probe.style.fontFamily = 'monospace';
+    var w2 = probe.getBoundingClientRect().width;
+    document.getElementById('status').textContent =
+      'font status: ' + (face ? face.status : 'none') +
+      ' | faces=' + faces.length +
+      ' | check=' + document.fonts.check('700 40px "Labelgeo"') +
+      ' | probeWidth=' + Math.round(w1) + ' vs fallback ' + Math.round(w2);
+  });
+</script>
+</body>
+</html>

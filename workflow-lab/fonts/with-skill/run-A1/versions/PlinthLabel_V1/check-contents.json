@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cmap-coverage",
+    "category": "contents",
+    "tier": 4,
+    "expected": "cmap maps all 37 required codepoints",
+    "actual": "all required codepoints mapped",
+    "status": "PASS"
+  },
+  {
+    "id": "no-empty-glyphs",
+    "category": "contents",
+    "tier": 4,
+    "expected": "every glyph has an outline except ['space']",
+    "actual": "no unexpected empty glyphs",
+    "status": "PASS"
+  },
+  {
+    "id": "metrics-match",
+    "category": "contents",
+    "tier": 4,
+    "expected": "unitsPerEm=1000, ascender (hhea)=800, descender (hhea)=-200, ascender (OS/2 typo)=800, descender (OS/2 typo)=-200, capHeight (top of H)=700, xHeight not applicable",
+    "actual": "unitsPerEm=1000, ascender (hhea)=800, descender (hhea)=-200, ascender (OS/2 typo)=800, descender (OS/2 typo)=-200, capHeight (top of H)=700",
+    "status": "PASS"
+  },
+  {
+    "id": "advances-present",
+    "category": "contents",
+    "tier": 5,
+    "expected": "every glyph has a positive advance width in hmtx",
+    "actual": "38 glyphs have advances",
+    "status": "PASS"
+  },
+  {
+    "id": "within-symbol-box",
+    "category": "contents",
+    "tier": 4,
+    "expected": "no symbol box: alphabetic family",
+    "actual": "not applicable",
+    "status": "N/A"
+  }
+]

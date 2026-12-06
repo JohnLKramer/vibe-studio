@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weather Ten</title>
+<link rel="stylesheet" href="weather-ten.css">
+<style>
+  body { font-family: system-ui, sans-serif; margin: 32px; color: #222; }
+  .grid { display: grid; grid-template-columns: repeat(5, 160px); gap: 16px; }
+  .cell { text-align: center; }
+  .cell .wt { font-size: 96px; display: block; }
+  .cell code { font-size: 13px; color: #666; }
+  .sizes span { margin-right: 24px; }
+  .inline { font-size: 18px; }
+  @media print { body { margin: 0; } }
+</style>
+</head>
+<body>
+<h1>Weather Ten</h1>
+<div class="grid">
+  <div class="cell"><i class="wt wt-sun" aria-hidden="true"></i><span>Sun</span><br><code>.wt-sun U+E000</code></div>
+  <div class="cell"><i class="wt wt-moon" aria-hidden="true"></i><span>Moon</span><br><code>.wt-moon U+E001</code></div>
+  <div class="cell"><i class="wt wt-partly-cloudy" aria-hidden="true"></i><span>Partly cloudy</span><br><code>.wt-partly-cloudy U+E002</code></div>
+  <div class="cell"><i class="wt wt-cloudy" aria-hidden="true"></i><span>Cloudy</span><br><code>.wt-cloudy U+E003</code></div>
+  <div class="cell"><i class="wt wt-rain" aria-hidden="true"></i><span>Rain</span><br><code>.wt-rain U+E004</code></div>
+  <div class="cell"><i class="wt wt-thunderstorm" aria-hidden="true"></i><span>Thunderstorm</span><br><code>.wt-thunderstorm U+E005</code></div>
+  <div class="cell"><i class="wt wt-snow" aria-hidden="true"></i><span>Snow</span><br><code>.wt-snow U+E006</code></div>
+  <div class="cell"><i class="wt wt-sleet" aria-hidden="true"></i><span>Sleet</span><br><code>.wt-sleet U+E007</code></div>
+  <div class="cell"><i class="wt wt-fog" aria-hidden="true"></i><span>Fog</span><br><code>.wt-fog U+E008</code></div>
+  <div class="cell"><i class="wt wt-wind" aria-hidden="true"></i><span>Wind</span><br><code>.wt-wind U+E009</code></div>
+</div>
+
+<h2>Sizes</h2>
+<p class="sizes">
+  <span class="wt" style="font-size:12px">&#xE000;&#xE001;&#xE002;&#xE003;&#xE004;&#xE005;&#xE006;&#xE007;&#xE008;&#xE009;</span>
+  <span class="wt" style="font-size:16px">&#xE000;&#xE001;&#xE002;&#xE003;&#xE004;&#xE005;&#xE006;&#xE007;&#xE008;&#xE009;</span>
+  <span class="wt" style="font-size:24px">&#xE000;&#xE001;&#xE002;&#xE003;&#xE004;&#xE005;&#xE006;&#xE007;&#xE008;&#xE009;</span>
+  <span class="wt" style="font-size:48px">&#xE000;&#xE001;&#xE002;&#xE003;&#xE004;&#xE005;&#xE006;&#xE007;&#xE008;&#xE009;</span>
+</p>
+
+<h2>In running text</h2>
+<p class="inline">Monday <i class="wt wt-sun" aria-hidden="true"></i> 24&deg; &middot; Tuesday <i class="wt wt-rain" aria-hidden="true"></i> 17&deg; &middot; Wednesday <i class="wt wt-thunderstorm" aria-hidden="true"></i> 15&deg;</p>
+<p class="inline">Standard code points also work: <span class="wt">&#x2600; &#x2601; &#x26C5; &#x2744;</span></p>
+
+<p id="status">font status: checking</p>
+<script>
+  document.fonts.ready.then(() => {
+    const ok = document.fonts.check('16px "Weather Ten"', "");
+    const face = [...document.fonts].find(f => f.family.replace(/"/g, "") === "Weather Ten");
+    document.getElementById("status").textContent =
+      "font status: " + (ok && face && face.status === "loaded" ? "LOADED" : "NOT LOADED (" + (face && face.status) + ")");
+  });
+</script>
+</body>
+</html>

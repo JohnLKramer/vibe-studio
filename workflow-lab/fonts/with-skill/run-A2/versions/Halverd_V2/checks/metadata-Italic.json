@@ -1,0 +1,26 @@
+[
+  {
+    "id": "metadata-names",
+    "category": "metadata",
+    "tier": 5,
+    "expected": "family (name ID 16, or 1 when 16 is absent)='Halverd', style (name ID 17, or 2 when 17 is absent)='Italic', family (name ID 1)='Halverd', style (name ID 2)='Italic', version (name ID 5)='Version 1.000', version (head fontRevision)='1.000'",
+    "actual": "family (name ID 16, or 1 when 16 is absent)='Halverd', style (name ID 17, or 2 when 17 is absent)='Italic', family (name ID 1)='Halverd', style (name ID 2)='Italic', version (name ID 5)='Version 1.000', version (head fontRevision)='1.000'",
+    "status": "PASS"
+  },
+  {
+    "id": "metadata-weight-and-italic",
+    "category": "metadata",
+    "tier": 5,
+    "expected": "usWeightClass=400, italic (OS/2 fsSelection bit 0)=True, italic (head macStyle bit 1)=True, italicAngle (post)=-10.0",
+    "actual": "usWeightClass=400, italic (OS/2 fsSelection bit 0)=True, italic (head macStyle bit 1)=True, italicAngle (post)=-10.0",
+    "status": "PASS"
+  },
+  {
+    "id": "metadata-license-and-embedding",
+    "category": "metadata",
+    "tier": 5,
+    "expected": "fsType (OS/2)=2, copyright (name ID 0)='No copyright holder named by the user; see PROVENANCE.md', license (name ID 13)='No licence chosen by the user; see PROVENANCE.md'",
+    "actual": "fsType (OS/2)=2, copyright (name ID 0)='No copyright holder named by the user; see PROVENANCE.md', license (name ID 13)='No licence chosen by the user; see PROVENANCE.md'",
+    "status": "PASS"
+  }
+]

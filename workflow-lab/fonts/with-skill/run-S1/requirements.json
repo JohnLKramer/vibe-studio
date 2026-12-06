@@ -1,0 +1,12 @@
+{
+  "codepoints": [9728, 9729, 9730, 9925, 9928, 10052, 127769, 127783, 127784, 127787],
+  "unitsPerEm": 1000,
+  "ascender": 800,
+  "descender": -200,
+  "xHeight": null,
+  "capHeight": null,
+  "emptyOk": [],
+  "symbolBox": [150, -100, 950, 700],
+  "uniformAdvance": true,
+  "verticalAlign": {"axis": 300, "tolerance": 1}
+}

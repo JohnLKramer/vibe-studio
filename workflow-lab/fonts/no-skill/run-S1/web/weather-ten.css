@@ -1,0 +1,32 @@
+/* Weather Ten icon font. Copy this file and the dist/ folder next to each other,
+   or change the url() paths below. */
+@font-face {
+  font-family: "Weather Ten";
+  src: url("../dist/WeatherTen.woff2") format("woff2"),
+       url("../dist/WeatherTen.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block; /* avoid flashing fallback glyphs in place of icons */
+}
+
+.wt {
+  font-family: "Weather Ten";
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  line-height: 1;
+  speak: never;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.wt-sun::before           { content: "\e000"; }
+.wt-moon::before          { content: "\e001"; }
+.wt-partly-cloudy::before { content: "\e002"; }
+.wt-cloudy::before        { content: "\e003"; }
+.wt-rain::before          { content: "\e004"; }
+.wt-thunderstorm::before  { content: "\e005"; }
+.wt-snow::before          { content: "\e006"; }
+.wt-sleet::before         { content: "\e007"; }
+.wt-fog::before           { content: "\e008"; }
+.wt-wind::before          { content: "\e009"; }

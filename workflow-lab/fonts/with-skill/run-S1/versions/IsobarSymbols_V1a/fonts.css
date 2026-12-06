@@ -1,0 +1,8 @@
+@font-face {
+  font-family: "Isobar Symbols";
+  src: url("IsobarSymbols-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+2600-2602, U+26C5, U+26C8, U+2744, U+1F319, U+1F327-1F328, U+1F32B;
+}

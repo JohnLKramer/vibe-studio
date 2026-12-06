@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ferrite Mono specimen</title>
+<style>
+  @font-face {
+    font-family: "Ferrite Mono";
+    src: url("dist/FerriteMono-Regular.woff2") format("woff2"),
+         url("dist/FerriteMono-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+  }
+  body { margin: 32px; background: #fff; color: #111; font-family: sans-serif; }
+  .ferrite { font-family: "Ferrite Mono", monospace; }
+  .big { font-size: 64px; line-height: 1.2; }
+  .mid { font-size: 24px; line-height: 1.3; }
+  .term { font-size: 16px; line-height: 1.3; background: #0d1a10; color: #8dff9a; padding: 16px; white-space: pre; }
+  .grid span { display: inline-block; outline: 1px solid #ccc; }
+  @page { size: A4; margin: 15mm; }
+  @media print { .big { font-size: 40px; } }
+</style>
+</head>
+<body>
+  <div id="status" style="font-size:12px"></div>
+  <div class="ferrite big">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</div>
+  <div class="ferrite mid grid"><span>I</span><span>l</span><span>1</span><span>O</span><span>0</span><span>o</span><span>W</span><span>m</span><span>i</span></div>
+  <div class="ferrite mid">The quick brown fox jumps over the lazy dog 1234567890</div>
+  <div class="ferrite term">root 0x7F3A cd bin
+ls tmp etc usr var
+make all ok 200 OK
+</div>
+  <script>
+    document.fonts.ready.then(() => {
+      const ok = document.fonts.check('64px "Ferrite Mono"');
+      const loaded = [...document.fonts].filter(f => f.family.includes("Ferrite") && f.status === "loaded").length;
+      const w = s => { const c = document.createElement("canvas").getContext("2d"); c.font = '100px "Ferrite Mono"'; return c.measureText(s).width; };
+      const widths = ["iiiiiiiiii", "WWWWWWWWWW", "0000000000", "mmmmmmmmmm"].map(w);
+      document.getElementById("status").textContent =
+        `FONT_LOADED=${ok && loaded > 0} WIDTHS=${widths.join(",")}`;
+    });
+  </script>
+</body>
+</html>

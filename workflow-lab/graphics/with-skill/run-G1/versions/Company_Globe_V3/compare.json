@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "ink_iou": 0.7147,
+    "edge_f": 0.873,
+    "color_diff": 0.0388
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.8,
+    "--min-edge-f": 0.45,
+    "--max-color-diff": 0.06
+  },
+  "failed": [
+    "ink_iou"
+  ],
+  "sheet": "/Users/john.kramer/source/personal/vibe-studio/workflow-lab/graphics/with-skill/run-G1/versions/Company_Globe_V3/sheet.png"
+}

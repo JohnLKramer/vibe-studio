@@ -1,0 +1,6 @@
+uv: /opt/homebrew/bin/uv (uv 0.10.7 (Homebrew 2026-02-27))
+chrome: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome (Google Chrome 158.0.8127.108 )
+fonttools: 4.69.1
+pillow: 13.0.0
+numpy: 2.5.5
+preflight: all tools present

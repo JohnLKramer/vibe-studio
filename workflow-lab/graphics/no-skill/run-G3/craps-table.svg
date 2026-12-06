@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1275" width="2000" height="1275">
+<defs>
+<linearGradient id="felt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0ea05c"/><stop offset="1" stop-color="#0a8a4f"/></linearGradient>
+<linearGradient id="tbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b8f52"/><stop offset="1" stop-color="#087542"/></linearGradient>
+<g id="motif" fill="#0b8a4e">
+<path d="M0,-90 C30,-60 40,-30 0,0 C-40,-30 -30,-60 0,-90Z"/>
+<path d="M0,90 C30,60 40,30 0,0 C-40,30 -30,60 0,90Z"/>
+<path d="M-90,0 C-60,-30 -30,-40 0,0 C-30,40 -60,30 -90,0Z"/>
+<path d="M90,0 C60,-30 30,-40 0,0 C30,40 60,30 90,0Z"/>
+<circle r="14" fill="#0ea05c"/>
+<path d="M-60,-60 C-30,-70 -20,-40 -35,-30 C-50,-35 -60,-45 -60,-60Z M60,-60 C30,-70 20,-40 35,-30 C50,-35 60,-45 60,-60Z M-60,60 C-30,70 -20,40 -35,30 C-50,35 -60,45 -60,60Z M60,60 C30,70 20,40 35,30 C50,35 60,45 60,60Z"/>
+</g>
+<pattern id="damask" width="400" height="320" patternUnits="userSpaceOnUse">
+<use href="#motif" x="100" y="80"/><use href="#motif" x="300" y="240"/>
+</pattern>
+<filter id="sh"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#04361f" flood-opacity=".5"/></filter><g id="die"><rect width="38" height="38" rx="6"/></g>
+</defs>
+<rect width="2000" height="1275" fill="url(#felt)"/>
+<rect width="2000" height="1275" fill="url(#damask)"/>
+<path d="M310,338 H1690 L1752,400 V850 Q1752,1028 1570,1028 H430 Q248,1028 248,850 V400 Z" fill="url(#tbl)" filter="url(#sh)"/>
+<path d="M248,400 L310,338 M248,400 V850 Q248,1028 430,1028 H810 V560" fill="none" stroke="#e3b92f" stroke-width="4"/><path d="M314,342 V820 Q314,962 450,962 H810" fill="none" stroke="#e3b92f" stroke-width="4"/><path d="M375,340 V800 Q375,898 470,898 H810" fill="none" stroke="#e3b92f" stroke-width="4"/><path d="M375,727 H810 M375,558 H810 M500,558 V727" fill="none" stroke="#e3b92f" stroke-width="4"/>
+<g transform="translate(2000,0) scale(-1,1)"><path d="M248,400 L310,338 M248,400 V850 Q248,1028 430,1028 H810 V560" fill="none" stroke="#e3b92f" stroke-width="4"/><path d="M314,342 V820 Q314,962 450,962 H810" fill="none" stroke="#e3b92f" stroke-width="4"/><path d="M375,340 V800 Q375,898 470,898 H810" fill="none" stroke="#e3b92f" stroke-width="4"/><path d="M375,727 H810 M375,558 H810 M500,558 V727" fill="none" stroke="#e3b92f" stroke-width="4"/></g>
+<path d="M375,340 V555" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<path d="M583,340 V555" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<path d="M792,340 V555" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<path d="M1000,340 V555" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<path d="M1208,340 V555" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<path d="M1417,340 V555" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<path d="M1625,340 V555" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<path d="M375,340 H1625 M375,395 H1625 M375,410 H1625 M375,538 H1625 M375,552 H1625" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<path d="M1625,340 V560" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<rect x="818" y="562" width="364" height="466" rx="52" fill="#0a8a4f" stroke="#e3b92f" stroke-width="4"/>
+<path d="M820,625 H1180 M820,710 H1180 M820,795 H1180 M820,880 H1180 M820,962 H1180 M1000,625 V962" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<rect x="954" y="842" width="92" height="76" rx="6" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<text x="482" y="508" font-family="Georgia,serif" font-size="100" font-weight="bold" fill="#e3b92f" text-anchor="middle" >4</text>
+<text x="682" y="508" font-family="Georgia,serif" font-size="100" font-weight="bold" fill="#e3b92f" text-anchor="middle" >5</text>
+<text x="894" y="490" font-family="Georgia,serif" font-size="54" font-weight="normal" fill="#e3b92f" text-anchor="middle" >Six</text>
+<text x="1102" y="508" font-family="Georgia,serif" font-size="100" font-weight="bold" fill="#e3b92f" text-anchor="middle" >8</text>
+<text x="1312" y="490" font-family="Georgia,serif" font-size="54" font-weight="normal" fill="#e3b92f" text-anchor="middle" >Nine</text>
+<text x="1522" y="508" font-family="Georgia,serif" font-size="100" font-weight="bold" fill="#e3b92f" text-anchor="middle" >10</text>
+<text x="482" y="549" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="bold" fill="#e3b92f" text-anchor="middle" >PLACE BET PAYS 9 TO 5</text>
+<text x="682" y="549" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="bold" fill="#e3b92f" text-anchor="middle" >PLACE BET PAYS 7 TO 5</text>
+<text x="894" y="549" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="bold" fill="#e3b92f" text-anchor="middle" >PLACE BET PAYS 7 TO 6</text>
+<text x="1102" y="549" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="bold" fill="#e3b92f" text-anchor="middle" >PLACE BET PAYS 7 TO 6</text>
+<text x="1312" y="549" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="bold" fill="#e3b92f" text-anchor="middle" >PLACE BET PAYS 7 TO 5</text>
+<text x="1522" y="549" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="bold" fill="#e3b92f" text-anchor="middle" >PLACE BET PAYS 9 TO 5</text>
+<text x="655" y="682" font-family="Helvetica,Arial,sans-serif" font-size="88" font-weight="normal" fill="#e0182d" text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs">COME</text>
+<text x="1345" y="682" font-family="Helvetica,Arial,sans-serif" font-size="88" font-weight="normal" fill="#e0182d" text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs">COME</text>
+<text x="438" y="607" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >Don't</text>
+<text x="438" y="630" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >Come</text>
+<text x="438" y="654" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >Bar</text>
+<text x="1562" y="607" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >Don't</text>
+<text x="1562" y="630" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >Come</text>
+<text x="1562" y="654" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >Bar</text>
+<rect x="399" y="663" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="410" cy="671" r="3.4" fill="#fff"/>
+<circle cx="410" cy="681" r="3.4" fill="#fff"/>
+<circle cx="410" cy="691" r="3.4" fill="#fff"/>
+<circle cx="424" cy="671" r="3.4" fill="#fff"/>
+<circle cx="424" cy="681" r="3.4" fill="#fff"/>
+<circle cx="424" cy="691" r="3.4" fill="#fff"/>
+<rect x="439" y="663" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="450" cy="671" r="3.4" fill="#fff"/>
+<circle cx="450" cy="681" r="3.4" fill="#fff"/>
+<circle cx="450" cy="691" r="3.4" fill="#fff"/>
+<circle cx="464" cy="671" r="3.4" fill="#fff"/>
+<circle cx="464" cy="681" r="3.4" fill="#fff"/>
+<circle cx="464" cy="691" r="3.4" fill="#fff"/>
+<rect x="1524" y="663" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="1535" cy="671" r="3.4" fill="#fff"/>
+<circle cx="1535" cy="681" r="3.4" fill="#fff"/>
+<circle cx="1535" cy="691" r="3.4" fill="#fff"/>
+<circle cx="1549" cy="671" r="3.4" fill="#fff"/>
+<circle cx="1549" cy="681" r="3.4" fill="#fff"/>
+<circle cx="1549" cy="691" r="3.4" fill="#fff"/>
+<rect x="1564" y="663" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="1575" cy="671" r="3.4" fill="#fff"/>
+<circle cx="1575" cy="681" r="3.4" fill="#fff"/>
+<circle cx="1575" cy="691" r="3.4" fill="#fff"/>
+<circle cx="1589" cy="671" r="3.4" fill="#fff"/>
+<circle cx="1589" cy="681" r="3.4" fill="#fff"/>
+<circle cx="1589" cy="691" r="3.4" fill="#fff"/>
+<text x="511" y="940" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >Don't Pass Bar</text>
+<rect x="613" y="912" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="624" cy="920" r="3.4" fill="#fff"/>
+<circle cx="624" cy="930" r="3.4" fill="#fff"/>
+<circle cx="624" cy="940" r="3.4" fill="#fff"/>
+<circle cx="638" cy="920" r="3.4" fill="#fff"/>
+<circle cx="638" cy="930" r="3.4" fill="#fff"/>
+<circle cx="638" cy="940" r="3.4" fill="#fff"/>
+<rect x="653" y="912" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="664" cy="920" r="3.4" fill="#fff"/>
+<circle cx="664" cy="930" r="3.4" fill="#fff"/>
+<circle cx="664" cy="940" r="3.4" fill="#fff"/>
+<circle cx="678" cy="920" r="3.4" fill="#fff"/>
+<circle cx="678" cy="930" r="3.4" fill="#fff"/>
+<circle cx="678" cy="940" r="3.4" fill="#fff"/>
+<text x="1383" y="940" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >Don't Pass Bar</text>
+<rect x="1486" y="912" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="1497" cy="920" r="3.4" fill="#fff"/>
+<circle cx="1497" cy="930" r="3.4" fill="#fff"/>
+<circle cx="1497" cy="940" r="3.4" fill="#fff"/>
+<circle cx="1511" cy="920" r="3.4" fill="#fff"/>
+<circle cx="1511" cy="930" r="3.4" fill="#fff"/>
+<circle cx="1511" cy="940" r="3.4" fill="#fff"/>
+<rect x="1526" y="912" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="1537" cy="920" r="3.4" fill="#fff"/>
+<circle cx="1537" cy="930" r="3.4" fill="#fff"/>
+<circle cx="1537" cy="940" r="3.4" fill="#fff"/>
+<circle cx="1551" cy="920" r="3.4" fill="#fff"/>
+<circle cx="1551" cy="930" r="3.4" fill="#fff"/>
+<circle cx="1551" cy="940" r="3.4" fill="#fff"/>
+<text x="558" y="1007" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="normal" fill="#f4f1e6" text-anchor="middle" textLength="254" lengthAdjust="spacingAndGlyphs">PASS LINE</text>
+<text x="1440" y="1007" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="normal" fill="#f4f1e6" text-anchor="middle" textLength="254" lengthAdjust="spacingAndGlyphs">PASS LINE</text>
+<text x="282" y="638" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="normal" fill="#f4f1e6" text-anchor="middle" transform="rotate(90 282 638)">PASS LINE</text>
+<text x="1718" y="638" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="normal" fill="#f4f1e6" text-anchor="middle" transform="rotate(-90 1718 638)">PASS LINE</text>
+<text x="346" y="595" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#f4f1e6" text-anchor="middle" transform="rotate(90 346 595)">Don't Pass Bar</text>
+<text x="1656" y="690" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#f4f1e6" text-anchor="middle" transform="rotate(-90 1656 690)">Don't Pass Bar</text>
+<rect x="327" y="697" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="335" cy="708" r="3.4" fill="#fff"/>
+<circle cx="335" cy="722" r="3.4" fill="#fff"/>
+<circle cx="345" cy="708" r="3.4" fill="#fff"/>
+<circle cx="345" cy="722" r="3.4" fill="#fff"/>
+<circle cx="355" cy="708" r="3.4" fill="#fff"/>
+<circle cx="355" cy="722" r="3.4" fill="#fff"/>
+<rect x="327" y="737" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="335" cy="748" r="3.4" fill="#fff"/>
+<circle cx="335" cy="762" r="3.4" fill="#fff"/>
+<circle cx="345" cy="748" r="3.4" fill="#fff"/>
+<circle cx="345" cy="762" r="3.4" fill="#fff"/>
+<circle cx="355" cy="748" r="3.4" fill="#fff"/>
+<circle cx="355" cy="762" r="3.4" fill="#fff"/>
+<rect x="1640" y="515" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="1648" cy="526" r="3.4" fill="#fff"/>
+<circle cx="1648" cy="540" r="3.4" fill="#fff"/>
+<circle cx="1658" cy="526" r="3.4" fill="#fff"/>
+<circle cx="1658" cy="540" r="3.4" fill="#fff"/>
+<circle cx="1668" cy="526" r="3.4" fill="#fff"/>
+<circle cx="1668" cy="540" r="3.4" fill="#fff"/>
+<rect x="1640" y="555" width="36" height="36" rx="4" fill="#e8283a"/>
+<circle cx="1648" cy="566" r="3.4" fill="#fff"/>
+<circle cx="1648" cy="580" r="3.4" fill="#fff"/>
+<circle cx="1658" cy="566" r="3.4" fill="#fff"/>
+<circle cx="1658" cy="580" r="3.4" fill="#fff"/>
+<circle cx="1668" cy="566" r="3.4" fill="#fff"/>
+<circle cx="1668" cy="580" r="3.4" fill="#fff"/>
+<text x="601" y="848" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#e3b92f" text-anchor="middle" >FIELD</text>
+<text x="601" y="818" font-family="Georgia,serif" font-size="34" font-weight="normal" fill="#e3b92f" text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs">3 • 4 • 9 • 10 • 11</text>
+<circle cx="435" cy="822" r="26" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<text x="435" y="836" font-family="Georgia,serif" font-size="38" font-weight="normal" fill="#e3b92f" text-anchor="middle" font-style="italic">2</text>
+<text x="435" y="782" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#e3b92f" text-anchor="middle" transform="rotate(-18 435 782)">Pays Double</text>
+<circle cx="758" cy="822" r="26" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<text x="758" y="836" font-family="Georgia,serif" font-size="38" font-weight="normal" fill="#e3b92f" text-anchor="middle" font-style="italic">12</text>
+<text x="758" y="782" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#e3b92f" text-anchor="middle" transform="rotate(-18 758 782)">Pays Double</text>
+<text x="1417" y="848" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#e3b92f" text-anchor="middle" >FIELD</text>
+<text x="1417" y="818" font-family="Georgia,serif" font-size="34" font-weight="normal" fill="#e3b92f" text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs">3 • 4 • 9 • 10 • 11</text>
+<circle cx="1249" cy="822" r="26" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<text x="1249" y="836" font-family="Georgia,serif" font-size="38" font-weight="normal" fill="#e3b92f" text-anchor="middle" font-style="italic">2</text>
+<text x="1249" y="782" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#e3b92f" text-anchor="middle" transform="rotate(18 1249 782)">Pays Double</text>
+<circle cx="1575" cy="822" r="26" stroke="#e3b92f" stroke-width="4" fill="none"/>
+<text x="1575" y="836" font-family="Georgia,serif" font-size="38" font-weight="normal" fill="#e3b92f" text-anchor="middle" font-style="italic">12</text>
+<text x="1575" y="782" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#e3b92f" text-anchor="middle" transform="rotate(18 1575 782)">Pays Double</text>
+<text x="868" y="603" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >4 TO 1</text>
+<text x="1132" y="603" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >4 TO 1</text>
+<text x="1000" y="604" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="normal" fill="#e0182d" text-anchor="middle" >ANY SEVEN</text>
+<rect x="862" y="638" width="38" height="38" rx="6" fill="#f6d423"/>
+<circle cx="870.36" cy="646.36" r="3.42" fill="#222"/>
+<circle cx="881.0" cy="657.0" r="3.42" fill="#222"/>
+<circle cx="891.64" cy="667.64" r="3.42" fill="#222"/>
+<rect x="917" y="638" width="38" height="38" rx="6" fill="#f6d423"/>
+<circle cx="925.36" cy="646.36" r="3.42" fill="#222"/>
+<circle cx="946.64" cy="667.64" r="3.42" fill="#222"/>
+<text x="906" y="700" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >9 TO 1</text>
+<rect x="1052" y="638" width="38" height="38" rx="6" fill="#f6d423"/>
+<circle cx="1060.36" cy="646.36" r="3.42" fill="#222"/>
+<circle cx="1081.64" cy="646.36" r="3.42" fill="#222"/>
+<circle cx="1071.0" cy="657.0" r="3.42" fill="#222"/>
+<circle cx="1060.36" cy="667.64" r="3.42" fill="#222"/>
+<circle cx="1081.64" cy="667.64" r="3.42" fill="#222"/>
+<rect x="1107" y="638" width="38" height="38" rx="6" fill="#f6d423"/>
+<circle cx="1115.36" cy="646.36" r="3.42" fill="#222"/>
+<circle cx="1136.64" cy="646.36" r="3.42" fill="#222"/>
+<circle cx="1115.36" cy="657.0" r="3.42" fill="#222"/>
+<circle cx="1136.64" cy="657.0" r="3.42" fill="#222"/>
+<circle cx="1115.36" cy="667.64" r="3.42" fill="#222"/>
+<circle cx="1136.64" cy="667.64" r="3.42" fill="#222"/>
+<text x="1095" y="700" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >7 TO 1</text>
+<rect x="862" y="722" width="38" height="38" rx="6" fill="#f6d423"/>
+<circle cx="870.36" cy="730.36" r="3.42" fill="#222"/>
+<circle cx="891.64" cy="730.36" r="3.42" fill="#222"/>
+<circle cx="870.36" cy="751.64" r="3.42" fill="#222"/>
+<circle cx="891.64" cy="751.64" r="3.42" fill="#222"/>
+<rect x="917" y="722" width="38" height="38" rx="6" fill="#f6d423"/>
+<circle cx="925.36" cy="730.36" r="3.42" fill="#222"/>
+<circle cx="946.64" cy="730.36" r="3.42" fill="#222"/>
+<circle cx="925.36" cy="751.64" r="3.42" fill="#222"/>
+<circle cx="946.64" cy="751.64" r="3.42" fill="#222"/>
+<text x="906" y="786" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >9 TO 1</text>
+<rect x="1052" y="722" width="38" height="38" rx="6" fill="#f6d423"/>
+<circle cx="1060.36" cy="730.36" r="3.42" fill="#222"/>
+<circle cx="1081.64" cy="751.64" r="3.42" fill="#222"/>
+<rect x="1107" y="722" width="38" height="38" rx="6" fill="#f6d423"/>
+<circle cx="1115.36" cy="730.36" r="3.42" fill="#222"/>
+<circle cx="1136.64" cy="751.64" r="3.42" fill="#222"/>
+<text x="1095" y="786" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >7 TO 1</text>
+<rect x="838" y="807" width="38" height="38" rx="6" fill="#e8283a"/>
+<circle cx="857.0" cy="826.0" r="3.42" fill="#fff"/>
+<rect x="893" y="807" width="38" height="38" rx="6" fill="#e8283a"/>
+<circle cx="912.0" cy="826.0" r="3.42" fill="#fff"/>
+<text x="888" y="875" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >30 TO 1</text>
+<rect x="1056" y="807" width="38" height="38" rx="6" fill="#e8283a"/>
+<circle cx="1064.36" cy="815.36" r="3.42" fill="#fff"/>
+<circle cx="1085.64" cy="815.36" r="3.42" fill="#fff"/>
+<circle cx="1064.36" cy="826.0" r="3.42" fill="#fff"/>
+<circle cx="1085.64" cy="826.0" r="3.42" fill="#fff"/>
+<circle cx="1064.36" cy="836.64" r="3.42" fill="#fff"/>
+<circle cx="1085.64" cy="836.64" r="3.42" fill="#fff"/>
+<rect x="1111" y="807" width="38" height="38" rx="6" fill="#e8283a"/>
+<circle cx="1119.36" cy="815.36" r="3.42" fill="#fff"/>
+<circle cx="1140.64" cy="815.36" r="3.42" fill="#fff"/>
+<circle cx="1119.36" cy="826.0" r="3.42" fill="#fff"/>
+<circle cx="1140.64" cy="826.0" r="3.42" fill="#fff"/>
+<circle cx="1119.36" cy="836.64" r="3.42" fill="#fff"/>
+<circle cx="1140.64" cy="836.64" r="3.42" fill="#fff"/>
+<text x="1105" y="875" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >30 TO 1</text>
+<rect x="838" y="891" width="38" height="38" rx="6" fill="#e8283a"/>
+<circle cx="857.0" cy="910.0" r="3.42" fill="#fff"/>
+<rect x="893" y="891" width="38" height="38" rx="6" fill="#e8283a"/>
+<circle cx="901.36" cy="899.36" r="3.42" fill="#fff"/>
+<circle cx="922.64" cy="920.64" r="3.42" fill="#fff"/>
+<text x="888" y="958" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >15 TO 1</text>
+<rect x="1056" y="891" width="38" height="38" rx="6" fill="#e8283a"/>
+<circle cx="1064.36" cy="899.36" r="3.42" fill="#fff"/>
+<circle cx="1085.64" cy="899.36" r="3.42" fill="#fff"/>
+<circle cx="1064.36" cy="910.0" r="3.42" fill="#fff"/>
+<circle cx="1085.64" cy="910.0" r="3.42" fill="#fff"/>
+<circle cx="1064.36" cy="920.64" r="3.42" fill="#fff"/>
+<circle cx="1085.64" cy="920.64" r="3.42" fill="#fff"/>
+<rect x="1111" y="891" width="38" height="38" rx="6" fill="#e8283a"/>
+<circle cx="1119.36" cy="899.36" r="3.42" fill="#fff"/>
+<circle cx="1140.64" cy="899.36" r="3.42" fill="#fff"/>
+<circle cx="1130.0" cy="910.0" r="3.42" fill="#fff"/>
+<circle cx="1119.36" cy="920.64" r="3.42" fill="#fff"/>
+<circle cx="1140.64" cy="920.64" r="3.42" fill="#fff"/>
+<text x="1105" y="958" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >15 TO 1</text>
+<text x="1000" y="873" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="normal" fill="#e0182d" text-anchor="middle" >HORN</text>
+<text x="1000" y="903" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="normal" fill="#e0182d" text-anchor="middle" >BET</text>
+<text x="886" y="1007" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >7 TO 1</text>
+<text x="1112" y="1007" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="normal" fill="#f4f1e6" text-anchor="middle" >7 TO 1</text>
+<text x="1000" y="992" font-family="Helvetica,Arial,sans-serif" font-size="20" font-weight="normal" fill="#e0182d" text-anchor="middle" >ANY</text>
+<text x="1000" y="1020" font-family="Helvetica,Arial,sans-serif" font-size="30" font-weight="normal" fill="#e0182d" text-anchor="middle" >CRAPS</text>
+</svg>

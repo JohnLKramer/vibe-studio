@@ -1,0 +1,68 @@
+[
+  {
+    "id": "well-formed",
+    "result": "PASS",
+    "expected": "root element is svg",
+    "actual": "svg"
+  },
+  {
+    "id": "viewbox",
+    "result": "PASS",
+    "expected": "viewBox with positive width and height",
+    "actual": "0 0 495 360"
+  },
+  {
+    "id": "no-live-text",
+    "result": "PASS",
+    "expected": "no text elements",
+    "actual": "none"
+  },
+  {
+    "id": "no-font-reference",
+    "result": "PASS",
+    "expected": "no font-family",
+    "actual": "none"
+  },
+  {
+    "id": "self-contained",
+    "result": "PASS",
+    "expected": "no raster, script, or outside reference",
+    "actual": "none"
+  },
+  {
+    "id": "features:diamond",
+    "result": "PASS",
+    "expected": 5,
+    "actual": 5
+  },
+  {
+    "id": "features:dot",
+    "result": "PASS",
+    "expected": 6,
+    "actual": 6
+  },
+  {
+    "id": "features:drip",
+    "result": "PASS",
+    "expected": 6,
+    "actual": 6
+  },
+  {
+    "id": "features:feather",
+    "result": "PASS",
+    "expected": 16,
+    "actual": 16
+  },
+  {
+    "id": "features:letter",
+    "result": "PASS",
+    "expected": 5,
+    "actual": 5
+  },
+  {
+    "id": "features:sparkle",
+    "result": "PASS",
+    "expected": 7,
+    "actual": 7
+  }
+]

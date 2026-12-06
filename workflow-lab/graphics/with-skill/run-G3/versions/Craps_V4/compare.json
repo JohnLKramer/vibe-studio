@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "ink_iou": 0.4605,
+    "edge_f": 0.7489,
+    "color_diff": 0.0584
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.8,
+    "--min-edge-f": 0.25,
+    "--max-color-diff": 0.08
+  },
+  "failed": [
+    "ink_iou"
+  ],
+  "sheet": "versions/Craps_V4/sheet.png"
+}

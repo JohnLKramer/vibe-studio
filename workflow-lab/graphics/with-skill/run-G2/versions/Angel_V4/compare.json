@@ -1,0 +1,17 @@
+{
+  "metrics": {
+    "ink_iou": 0.3844,
+    "edge_f": 0.7451,
+    "color_diff": 0.1275
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.75,
+    "--min-edge-f": 0.4,
+    "--max-color-diff": 0.12
+  },
+  "failed": [
+    "ink_iou",
+    "color_diff"
+  ],
+  "sheet": "versions/Angel_V4/sheet.png"
+}

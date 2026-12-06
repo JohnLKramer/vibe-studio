@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fe0f4"/><stop offset="1" stop-color="#2f9ad0"/>
+    </linearGradient>
+    <clipPath id="globe"><circle cx="172" cy="140" r="67"/></clipPath>
+  </defs>
+  <circle cx="172" cy="140" r="67" fill="#6aaee6"/>
+  <g clip-path="url(#globe)" fill="#fff">
+    <!-- North America -->
+    <path d="M104 110 C108 100 116 98 124 100 C130 96 138 98 142 104 C146 110 140 116 134 118 C136 124 132 130 128 134 C124 130 122 126 118 126 C112 122 106 118 104 110 Z"/>
+    <path d="M122 92 C128 88 136 90 138 94 C132 96 126 96 122 92 Z"/>
+    <!-- South America -->
+    <path d="M132 148 C140 146 150 150 156 158 C162 164 160 172 154 180 C150 190 148 198 144 206 C140 200 140 190 138 180 C134 170 130 158 132 148 Z"/>
+    <!-- Greenland -->
+    <path d="M160 82 C166 78 172 80 172 86 C168 90 162 90 160 82 Z"/>
+    <!-- Europe -->
+    <path d="M186 104 C190 96 196 92 204 90 C210 86 218 90 222 96 C226 102 222 108 214 110 C208 114 200 114 194 112 C190 110 186 108 186 104 Z"/>
+    <!-- Africa -->
+    <path d="M182 120 C192 116 206 118 216 122 C224 126 230 134 228 142 C224 152 218 160 214 172 C210 182 206 190 200 194 C194 188 192 176 190 164 C188 152 180 142 176 132 C176 126 178 122 182 120 Z"/>
+    <!-- Asia -->
+    <path d="M226 92 C234 88 244 92 246 100 C248 110 244 122 238 128 C232 128 228 120 226 112 C222 104 222 96 226 92 Z"/>
+  </g>
+  <!-- crescent arcs: outer ellipse minus an offset ellipse, clipped to a side -->
+  <defs>
+    <mask id="m1"><rect width="360" height="360" fill="#000"/>
+      <g transform="rotate(12 165 142)"><ellipse cx="165" cy="142" rx="113" ry="97" fill="#fff"/><ellipse cx="156" cy="142" rx="113" ry="97" fill="#000"/></g>
+      <rect x="0" y="0" width="190" height="215" fill="#000"/></mask>
+    <mask id="m2"><rect width="360" height="360" fill="#000"/>
+      <g transform="rotate(12 165 142)"><ellipse cx="165" cy="142" rx="104" ry="92" fill="#fff"/><ellipse cx="159" cy="142" rx="104" ry="92" fill="#000"/></g>
+      <rect x="0" y="0" width="180" height="360" fill="#000"/></mask>
+    <mask id="m3"><rect width="360" height="360" fill="#000"/>
+      <g transform="rotate(12 165 142)"><ellipse cx="163" cy="142" rx="118" ry="102" fill="#fff"/><ellipse cx="160" cy="142" rx="118" ry="102" fill="#000"/></g>
+      <rect x="0" y="0" width="215" height="360" fill="#000"/></mask>
+    <mask id="m4"><rect width="360" height="360" fill="#000"/>
+      <g transform="rotate(12 165 142)"><ellipse cx="165" cy="142" rx="112" ry="100" fill="#fff"/><ellipse cx="162" cy="142" rx="112" ry="100" fill="#000"/></g>
+      <rect x="140" y="0" width="240" height="360" fill="#000"/><rect x="0" y="0" width="360" height="190" fill="#000"/></mask>
+  </defs>
+  <rect width="360" height="360" fill="#9bdcf2" mask="url(#m4)"/>
+  <rect width="360" height="360" fill="#8ed8ee" mask="url(#m3)"/>
+  <rect width="360" height="360" fill="#5fc6ea" mask="url(#m2)"/>
+  <rect width="360" height="360" fill="url(#g1)" mask="url(#m1)"/>
+  <path d="M124 64 C96 110 104 190 150 233 C185 250 235 236 262 190" fill="none" stroke="#4aaedc" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="182" y="291" text-anchor="middle" textLength="204" lengthAdjust="spacingAndGlyphs" font-family="Helvetica Neue" font-weight="200" font-size="40" fill="#3466c4">COMPANY</text>
+</svg>

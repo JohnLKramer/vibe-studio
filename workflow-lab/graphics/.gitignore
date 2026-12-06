@@ -1,0 +1,8 @@
+# Renders and sheets are rebuilt by each run's source/build.sh.
+*.png
+*.webp
+*.jpg
+*.jpeg
+# The reference images are other people's artwork; they are not redistributed here.
+reference/
+__pycache__/

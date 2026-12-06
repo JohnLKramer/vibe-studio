@@ -1,0 +1,92 @@
+[
+  {
+    "id": "well-formed",
+    "result": "PASS",
+    "expected": "root element is svg",
+    "actual": "svg"
+  },
+  {
+    "id": "viewbox",
+    "result": "PASS",
+    "expected": "viewBox with positive width and height",
+    "actual": "0 0 954 1473"
+  },
+  {
+    "id": "no-live-text",
+    "result": "PASS",
+    "expected": "no text elements",
+    "actual": "none"
+  },
+  {
+    "id": "no-font-reference",
+    "result": "PASS",
+    "expected": "no font-family",
+    "actual": "none"
+  },
+  {
+    "id": "self-contained",
+    "result": "PASS",
+    "expected": "no raster, script, or outside reference",
+    "actual": "none"
+  },
+  {
+    "id": "features:bar-dot",
+    "result": "PASS",
+    "expected": 3,
+    "actual": 3
+  },
+  {
+    "id": "features:crown-dot",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "features:crown-leaf",
+    "result": "PASS",
+    "expected": 18,
+    "actual": 18
+  },
+  {
+    "id": "features:curl",
+    "result": "PASS",
+    "expected": 10,
+    "actual": 10
+  },
+  {
+    "id": "features:ermine-drop",
+    "result": "PASS",
+    "expected": 28,
+    "actual": 28
+  },
+  {
+    "id": "features:finger-line",
+    "result": "PASS",
+    "expected": 14,
+    "actual": 14
+  },
+  {
+    "id": "features:hair-strand",
+    "result": "PASS",
+    "expected": 26,
+    "actual": 26
+  },
+  {
+    "id": "features:index-heart",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:pip-heart",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:robe-dot",
+    "result": "PASS",
+    "expected": 6,
+    "actual": 6
+  }
+]

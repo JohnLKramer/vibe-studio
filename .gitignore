@@ -1,0 +1,4 @@
+# Local editor and agent config
+.claude/
+.idea/
+.nimbalyst/

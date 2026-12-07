@@ -1,0 +1,116 @@
+[
+  {
+    "id": "well-formed",
+    "result": "PASS",
+    "expected": "root element is svg",
+    "actual": "svg"
+  },
+  {
+    "id": "viewbox",
+    "result": "PASS",
+    "expected": "viewBox with positive width and height",
+    "actual": "0 0 964 1475"
+  },
+  {
+    "id": "no-live-text",
+    "result": "PASS",
+    "expected": "no text elements",
+    "actual": "none"
+  },
+  {
+    "id": "no-font-reference",
+    "result": "PASS",
+    "expected": "no font-family",
+    "actual": "none"
+  },
+  {
+    "id": "self-contained",
+    "result": "PASS",
+    "expected": "no raster, script, or outside reference",
+    "actual": "none"
+  },
+  {
+    "id": "features:crown-dot",
+    "result": "PASS",
+    "expected": 6,
+    "actual": 6
+  },
+  {
+    "id": "features:crown-spray",
+    "result": "PASS",
+    "expected": 8,
+    "actual": 8
+  },
+  {
+    "id": "features:curl",
+    "result": "PASS",
+    "expected": 8,
+    "actual": 8
+  },
+  {
+    "id": "features:drop-sleeve",
+    "result": "PASS",
+    "expected": 10,
+    "actual": 10
+  },
+  {
+    "id": "features:drop-stole",
+    "result": "PASS",
+    "expected": 20,
+    "actual": 20
+  },
+  {
+    "id": "features:eye",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "features:finger",
+    "result": "PASS",
+    "expected": 8,
+    "actual": 8
+  },
+  {
+    "id": "features:hand",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "features:index-heart",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:index-k",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:pip",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:robe-dot",
+    "result": "PASS",
+    "expected": 8,
+    "actual": 8
+  },
+  {
+    "id": "features:sword",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:white-chevron",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  }
+]

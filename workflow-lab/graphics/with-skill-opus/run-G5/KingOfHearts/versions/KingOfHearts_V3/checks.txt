@@ -1,0 +1,196 @@
+== verify_svg
+[
+  {
+    "id": "well-formed",
+    "result": "PASS",
+    "expected": "root element is svg",
+    "actual": "svg"
+  },
+  {
+    "id": "viewbox",
+    "result": "PASS",
+    "expected": "viewBox with positive width and height",
+    "actual": "0 0 654 1000"
+  },
+  {
+    "id": "no-live-text",
+    "result": "PASS",
+    "expected": "no text elements",
+    "actual": "none"
+  },
+  {
+    "id": "no-font-reference",
+    "result": "PASS",
+    "expected": "no font-family",
+    "actual": "none"
+  },
+  {
+    "id": "self-contained",
+    "result": "PASS",
+    "expected": "no raster, script, or outside reference",
+    "actual": "none"
+  },
+  {
+    "id": "features:beard_spiral",
+    "result": "PASS",
+    "expected": 6,
+    "actual": 6
+  },
+  {
+    "id": "features:big_heart",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:crown_dot",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "features:crown_spray",
+    "result": "PASS",
+    "expected": 6,
+    "actual": 6
+  },
+  {
+    "id": "features:ermine_drop",
+    "result": "PASS",
+    "expected": 18,
+    "actual": 18
+  },
+  {
+    "id": "features:ermine_drop_shoulder",
+    "result": "PASS",
+    "expected": 18,
+    "actual": 18
+  },
+  {
+    "id": "features:hand",
+    "result": "PASS",
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "features:index_heart",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  },
+  {
+    "id": "features:index_k",
+    "result": "PASS",
+    "expected": 2,
+    "actual": 2
+  }
+]
+exit 0
+== whole
+{
+  "metrics": {
+    "ink_iou": 0.563,
+    "edge_f": 0.765,
+    "color_diff": 0.1513
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.55,
+    "--min-edge-f": 0.3,
+    "--max-color-diff": 0.12
+  },
+  "failed": [
+    "color_diff"
+  ],
+  "sheet": "versions/KingOfHearts_V3/sheet.png"
+}
+exit 1
+== whole@327
+{
+  "metrics": {
+    "ink_iou": 0.5754,
+    "edge_f": 0.9332,
+    "color_diff": 0.1455
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.55,
+    "--min-edge-f": 0.3,
+    "--max-color-diff": 0.12
+  },
+  "failed": [
+    "color_diff"
+  ],
+  "sheet": "versions/KingOfHearts_V3/sheet327/sheet.png"
+}
+exit 1
+== R1 index
+{
+  "metrics": {
+    "ink_iou": 0.8191,
+    "edge_f": 0.8117,
+    "color_diff": 0.0577
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.75,
+    "--min-edge-f": 0.5,
+    "--max-color-diff": 0.1
+  },
+  "failed": [],
+  "sheet": "versions/KingOfHearts_V3/R1/sheet.png"
+}
+exit 0
+== R2 big heart
+{
+  "metrics": {
+    "ink_iou": 0.8322,
+    "edge_f": 0.5918,
+    "color_diff": 0.0687
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.85,
+    "--min-edge-f": 0.5,
+    "--max-color-diff": 0.1
+  },
+  "failed": [
+    "ink_iou"
+  ],
+  "sheet": "versions/KingOfHearts_V3/R2/sheet.png"
+}
+exit 1
+== R4 head
+{
+  "metrics": {
+    "ink_iou": 0.3813,
+    "edge_f": 0.932,
+    "color_diff": 0.1781
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.4,
+    "--min-edge-f": 0.25,
+    "--max-color-diff": 0.15
+  },
+  "failed": [
+    "ink_iou",
+    "color_diff"
+  ],
+  "sheet": "versions/KingOfHearts_V3/R4/sheet.png"
+}
+exit 1
+== R5 figure
+{
+  "metrics": {
+    "ink_iou": 0.4395,
+    "edge_f": 0.8229,
+    "color_diff": 0.1992
+  },
+  "thresholds": {
+    "--min-ink-iou": 0.45,
+    "--min-edge-f": 0.25,
+    "--max-color-diff": 0.15
+  },
+  "failed": [
+    "ink_iou",
+    "color_diff"
+  ],
+  "sheet": "versions/KingOfHearts_V3/R5/sheet.png"
+}
+exit 1

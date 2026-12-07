@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Concept sheet</title>
+<style>
+  body { font: 16px/1.4 system-ui, sans-serif; margin: 2rem auto; max-width: 1400px; padding: 0 1rem 6rem; color: #222; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 1.25rem; }
+  .card { margin: 0; border: 1px solid #ddd; border-radius: 8px; padding: .75rem; background: #fafafa; }
+  .card.picked { border-color: #36c; box-shadow: 0 0 0 2px #36c; }
+  .card img { width: 100%; display: block; border-radius: 4px; background: #fff; }
+  .pick { font-weight: 600; }
+  textarea { width: 100%; min-height: 3.5rem; box-sizing: border-box; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid #ccc; padding: .6rem 1rem; }
+  button { font-size: 1rem; padding: .5rem 1.1rem; }
+  pre { background: #f0f0f0; padding: 1rem; overflow: auto; max-height: 40vh; margin: .5rem 0 0; }
+</style></head><body>
+<h1>Concept sheet</h1>
+<p><b>Brief:</b> A crazy 80s looking grid and wild colored 3d blocks</p>
+<p>Each card is a rough sketch of a different idea. Judge the sketch and the one-sentence concept, not the polish. Pick 2 or 3 to be drawn in full. Picks save as you go. Click a sketch to open it large.</p>
+<div class="grid">
+<figure class="card" data-id="c1">
+  <a href="img/c1.png" target="_blank"><img src="img/c1.png" alt="Sketch c1"></a>
+  <figcaption>
+    <label class="pick"><input type="checkbox"> Pick this one</label>
+    <p>A flat neon vector grid, the kind drawn on an arcade cabinet&#x27;s CRT, is being punched upward from underneath by a heap of solid, glossy, wildly coloured blocks, so the grid&#x27;s rigid order visibly ripples and gives way, producing the giddy overload of a game cabinet that has been pushed too far at 11pm.</p>
+    <textarea placeholder="Notes (optional): what you like, what to keep or drop"></textarea>
+  </figcaption>
+</figure>
+<figure class="card" data-id="c2">
+  <a href="img/c2.png" target="_blank"><img src="img/c2.png" alt="Sketch c2"></a>
+  <figcaption>
+    <label class="pick"><input type="checkbox"> Pick this one</label>
+    <p>A Memphis-era gift-wrap sheet: a loud off-register graph-paper grid is the paper, and chunky three-flat-color blocks are scattered across it like terrazzo chips that happen to have depth, producing the giddy, slightly tacky joy of a 1985 mall-store shopping bag.</p>
+    <textarea placeholder="Notes (optional): what you like, what to keep or drop"></textarea>
+  </figcaption>
+</figure>
+<figure class="card" data-id="c3">
+  <a href="img/c3.png" target="_blank"><img src="img/c3.png" alt="Sketch c3"></a>
+  <figcaption>
+    <label class="pick"><input type="checkbox"> Pick this one</label>
+    <p>A fluorescent perspective grid runs to a hard horizon, and on it sits a cluster of acid-colored blocks, one caught mid-render, half bare white wire and half flat-shaded fill with its scanline edge still showing, so the image feels like a young computer gleefully showing off that it can make depth, a giddy, overconfident, electric first-time-in-3D rush.</p>
+    <textarea placeholder="Notes (optional): what you like, what to keep or drop"></textarea>
+  </figcaption>
+</figure>
+<figure class="card" data-id="c4">
+  <a href="img/c4.png" target="_blank"><img src="img/c4.png" alt="Sketch c4"></a>
+  <figcaption>
+    <label class="pick"><input type="checkbox"> Pick this one</label>
+    <p>A top-lit, catalog-photo flat-lay of a hot-pink rubber baseplate with a glowing cyan grid, where a lopsided pile of chunky glossy plastic blocks in clashing toy colors throws long hard shadows across it, producing the giddy, itchy feeling of having just dumped the toy box out and being seconds from building something ridiculous.</p>
+    <textarea placeholder="Notes (optional): what you like, what to keep or drop"></textarea>
+  </figcaption>
+</figure>
+<figure class="card" data-id="c5">
+  <a href="img/c5.png" target="_blank"><img src="img/c5.png" alt="Sketch c5"></a>
+  <figcaption>
+    <label class="pick"><input type="checkbox"> Pick this one</label>
+    <p>A single colossal poster numeral &quot;8&quot; is built from seven extruded slabs, each a different hot color, standing on a neon perspective grid so the grid and blocks read as one piece of lettering, producing the swagger of a movie-poster title card from a world where everything is bigger, shinier and more certain than real life.</p>
+    <textarea placeholder="Notes (optional): what you like, what to keep or drop"></textarea>
+  </figcaption>
+</figure>
+<figure class="card" data-id="c6">
+  <a href="img/c6.png" target="_blank"><img src="img/c6.png" alt="Sketch c6"></a>
+  <figcaption>
+    <label class="pick"><input type="checkbox"> Pick this one</label>
+    <p>Every block is a mirror-chrome cube airbrushed with the 80s sky-and-horizon reflection (violet to hot pink, a blazing horizon line, then orange and dark), standing on a floor of bent neon tubing, so the wild color is not paint but light caught on polished metal, and the image feels like a slick, expensive, humming night-chrome showroom of the future as imagined in 1985.</p>
+    <textarea placeholder="Notes (optional): what you like, what to keep or drop"></textarea>
+  </figcaption>
+</figure></div>
+<div class="bar"><button id="export">Copy my picks</button> <span id="msg"></span><pre id="out" hidden></pre></div>
+<script>
+const KEY = 'concept-sheet-' + location.pathname;
+function collect() {
+  const res = {};
+  document.querySelectorAll('.card').forEach(c => {
+    res[c.dataset.id] = { picked: c.querySelector('input').checked, note: c.querySelector('textarea').value };
+    c.classList.toggle('picked', c.querySelector('input').checked);
+  });
+  return res;
+}
+function save() { localStorage.setItem(KEY, JSON.stringify(collect())); }
+const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+if (saved) for (const [id, v] of Object.entries(saved)) {
+  const c = document.querySelector('.card[data-id="' + id + '"]');
+  if (!c) continue;
+  c.querySelector('input').checked = v.picked;
+  c.querySelector('textarea').value = v.note || '';
+}
+collect();
+document.addEventListener('change', save);
+document.addEventListener('input', save);
+document.getElementById('export').onclick = () => {
+  const res = collect();
+  const text = JSON.stringify(res, null, 2);
+  const n = Object.values(res).filter(v => v.picked).length;
+  document.getElementById('out').hidden = false;
+  document.getElementById('out').textContent = text;
+  document.getElementById('msg').textContent = n >= 2 && n <= 3 ? 'Copied. Paste it into the chat.' : 'Copied, but you picked ' + n + ' (aim for 2 or 3).';
+  if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+};
+</script></body></html>

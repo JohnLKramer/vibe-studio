@@ -1,0 +1,46 @@
+{
+  "axolotl": {
+    "R": {
+      "source": "baseline v2",
+      "file": "baseline-v2/axolotl.png"
+    },
+    "P": {
+      "source": "B revised",
+      "file": "run-axolotl-01/revisions/design-B-rev.png"
+    },
+    "K": {
+      "source": "B original",
+      "file": "run-axolotl-01/design-B.png"
+    },
+    "Q": {
+      "source": "A original",
+      "file": "run-axolotl-01/design-A.png"
+    },
+    "M": {
+      "source": "A revised",
+      "file": "run-axolotl-01/revisions/design-A-rev.png"
+    }
+  },
+  "can": {
+    "P": {
+      "source": "B revised",
+      "file": "run-can-01/revisions/design-B-rev.png"
+    },
+    "Q": {
+      "source": "A revised",
+      "file": "run-can-01/revisions/design-A-rev.png"
+    },
+    "X": {
+      "source": "A original",
+      "file": "run-can-01/design-A.png"
+    },
+    "M": {
+      "source": "baseline v2",
+      "file": "baseline-v2/rusty-can.png"
+    },
+    "K": {
+      "source": "B original",
+      "file": "run-can-01/design-B.png"
+    }
+  }
+}

@@ -29,7 +29,10 @@ A subjective requirement, such as "feels like an art deco poster", is split into
 - unitsPerEm:
 - ascender / descender:
 - x-height / cap height:
-- stem weight, contrast, overshoot, slant:
+- stem weight (vertical strokes), contrast, slant:
+- horizontal stroke weight, as a fraction of the stem weight (see "Optical corrections" in glyph-model.md):
+- diagonal stroke weight, as a fraction of the stem weight:
+- overshoot: round shapes <n> units, pointed shapes <n> units:
 
 ## Character set
 - <list every character, or name the set and list it in full; the requirements file uses this list>

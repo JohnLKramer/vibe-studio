@@ -10,6 +10,19 @@ Each glyph is a function of those parameters plus its own shape rules. A rule su
 
 The generator is a script in the delivery's `source/` folder. It reads the parameters and writes the JSON source described below. Run it again for every revision, so that a change to a parameter regenerates every glyph that uses it. Do not edit the JSON source by hand.
 
+## Optical corrections
+
+Readers see strokes and shapes as heavier, longer or lower than they measure. A font drawn to equal measurements looks uneven, so the generator applies four corrections, each as a named parameter in `SPEC.md`:
+
+- **Horizontal strokes are thinner than vertical stems.** A crossbar as thick as the stems looks heavier. Letters affected include A, E, F, H, L, T, f, t and z. Start with a horizontal weight of about 0.9 of the stem and adjust it by eye on the specimen.
+- **Diagonal strokes sit between the two.** A diagonal drawn as thick as a vertical looks a little heavier than the vertical and lighter than the horizontal. Affected letters include K, N, R, V, W, X, Y, k, v, w, x, y and 7. Start between the horizontal and vertical weights.
+- **Round shapes overshoot flat ones.** The tops and bottoms of o, e, s, C, O, S and 0 extend past the x-height, cap height and baseline by a small amount, so they look the same height as flat letters.
+- **Pointed shapes overshoot more than round ones.** A, V, W, v and w that end in a sharp point extend further than round shapes do: start with about 1.5 times the round overshoot, and never less than it. A point flattened to a stem width needs less, in proportion to its flat width.
+
+Where two strokes cross, as in x, X, k, K and #, offset the bars slightly so they look joined, not misaligned.
+
+These are judged on the rendered specimen, not computed from the numbers. A spec row such as "every vertical stem is 80 units wide" measures only vertical stems.
+
 ## Building a font
 
 Compile a source file with:

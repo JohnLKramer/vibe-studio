@@ -24,14 +24,6 @@ The skill treats outlines that came out of a font file as off limits unless the 
 
 No script in this skill imports outlines from a font file. Converting someone else's font file is out of scope for the first version.
 
-## The statement for Reference-matched designs
-
-For the Reference-matched mode, the agent tells the user in plain language that imitating an existing design raises questions the skill cannot answer, that the user is responsible for resolving them, and that `PROVENANCE.md` records what the reference was. The agent says this before drawing the seed set:
-
-> Imitating the look of an existing font raises questions that this skill cannot answer. You are responsible for resolving them. PROVENANCE.md records what the reference was.
-
-The agent does not state or imply that the result is lawful, original, or free of third-party rights. It does not add reassurance, such as "this should be fine because the outlines are new". `PROVENANCE.md` records that the statement was given and the date.
-
 ## Licence, copyright, embedding permission and version
 
 Four keys in the font source are decisions the user makes: `license`, `copyright`, `fsType` and `version`. The agent asks the user about each one, records the answer in `PROVENANCE.md` and `SPEC.md`, and copies it into the generator. The agent never fills one in itself. In particular it must not choose a licence, and must not write a copyright holder the user did not name.

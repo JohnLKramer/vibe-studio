@@ -21,7 +21,7 @@ This skill is not for choosing an existing font, or for drawing lettering as a o
 
 Run `bash scripts/preflight.sh`. If it exits non-zero, show the user its install instructions and stop. Keep its output: the tool versions go into `VERIFICATION.md`.
 
-Run every script through `bash scripts/run.sh <script.py> ...`. Run the generator with `uv run --no-project --isolated python -I source/make_font.py`. If it imports a package outside the standard library, such as `skia-pathops` to merge overlapping strokes, add `--with <package>` for each one: `uv run --no-project --isolated --with skia-pathops python -I source/make_font.py`. List those packages in the README rebuild step. Never call the system Python directly: it has none of the font libraries.
+Run every script through `bash scripts/run.sh <script.py> ...`. Run the generator with `uv run --no-project --isolated python -I source/make_font.py`. If it imports a package outside the standard library, such as `skia-pathops` to merge overlapping strokes (it reverses contour direction, see `reference/glyph-model.md`), add `--with <package>` for each one: `uv run --no-project --isolated --with skia-pathops python -I source/make_font.py`. List those packages in the README rebuild step. Never call the system Python directly: it has none of the font libraries.
 
 Paths in `scripts/`, `reference/` and `examples/` are relative to this skill's folder. Paths in `source/`, `versions/` and `specimens/`, and `fonts.css`, `SPEC.md`, `PROVENANCE.md`, `VERIFICATION.md` and `README.md`, are relative to the delivery folder. The delivery folder layout and every template are in `reference/spec-and-delivery.md`.
 

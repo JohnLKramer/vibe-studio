@@ -64,6 +64,8 @@ Every contour is closed: the last point joins the first. Each contour must have 
 
 Draw outer contours clockwise and holes counter-clockwise. That is the TrueType convention, and renderers use it to decide which areas are filled.
 
+`skia-pathops` returns the opposite direction, the PostScript convention. If the generator merges overlaps with it, reverse every contour before writing the JSON, for example by drawing the result through `fontTools.pens.reverseContourPen.ReverseContourPen`. Without that step, `verify_structure.py` fails `winding-consistent`.
+
 This square is a filled box 400 units wide and 700 tall:
 
 ```json

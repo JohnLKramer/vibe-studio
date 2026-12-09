@@ -21,7 +21,7 @@ This skill is for drawing a **specific image**. For a graphic invented from a pr
 
 Run `bash scripts/preflight.sh`. If it exits non-zero, show the user its install instructions and stop. Keep its output: the versions go into `VERIFICATION.md`.
 
-Run every script through `bash scripts/run.sh <script.py> ...`, except `render.sh`, which you run directly. Run the generator with `uv run --no-project --isolated python -I source/make_graphic.py`, adding `--with <package>` for each package it imports outside the standard library, and list them in the README rebuild step. Never call the system Python for these scripts.
+Run every script through `bash scripts/run.sh <script.py> ...`, except `render.sh`, which you run directly. Run the generator with `uv run --no-project --isolated python -I source/make_graphic.py > /tmp/flat-gen.log 2>&1; echo "exit=$?"; tail -n 20 /tmp/flat-gen.log`, adding `--with <package>` for each package it imports outside the standard library, and list them in the README rebuild step. Never call the system Python for these scripts.
 
 Paths in `scripts/`, `reference/` and `examples/` are relative to this skill's folder. Everything else is relative to the delivery folder, whose layout and templates are in `reference/spec-and-delivery.md`. **Make the delivery folder before writing any code, and keep the generator and every script you write inside it.** A generator in `/tmp` is a lost source.
 
@@ -36,20 +36,11 @@ Paths in `scripts/`, `reference/` and `examples/` are relative to this skill's f
 | 5 | Verify | Run the checks and the Presentation step. Fill in `VERIFICATION.md`, including its defect list. | Every row in `SPEC.md` has a recorded result, and every row of the defect list has a disposition. |
 | 6 | Deliver and freeze | Save the build in `versions/<Name>_V<n>/`. Write `README.md`. | Every deliverable exists. |
 
-Do not start a phase until the previous phase's exit is met. When a Phase 5 check fails, change the generator, save the repair as a new version folder (the failed one stays), and go back to Phase 4. Each region gets at most 3 repair rounds. A region still below its threshold after round 3 goes to Phase 6 with the status below.
+Do not start a phase until the previous phase's exit is met. When a Phase 5 check fails, change the generator, save the repair as a new version folder (the failed one stays), and go back to Phase 4. Each region gets at most 3 repair rounds. A region still below its threshold after round 3 goes to Phase 6 with the status in `reference/verification.md`.
 
 ## Defect list and status
 
-Phase 5 produces a defect list in `VERIFICATION.md`, one row per defect seen on the sheet, in your own reading, or reported by the critic. Every row has exactly one disposition:
-
-| Disposition | Requires |
-|---|---|
-| Fixed in V<n> | the version folder where the sheet no longer shows it |
-| Allowed by SPEC row <n> | a hard-region decision (Stylized or Leave out) that covers it |
-| Rejected: <evidence> | the reference crop that shows the defect is not real |
-| Unfixed at repair limit | the region, the metric, the number and the threshold |
-
-A critic's finding is a row like any other: test it against the reference, then give it a disposition. A defect with no disposition blocks Phase 6. If any row is Unfixed at repair limit, the first line of `README.md` and of your final report reads `TARGET NOT REACHED: <region> <metric> <actual> vs <threshold>` for each one, above any `DRAFT` line.
+Read the "Defect list and status" section of `reference/verification.md` when you start Phase 5. It holds the disposition table and the `TARGET NOT REACHED` rule.
 
 ## Drawing rules
 
@@ -64,25 +55,22 @@ A critic's finding is a row like any other: test it against the reference, then 
 ## Checks
 
 ```
-bash scripts/run.sh verify_svg.py <name.svg> --features <features.json>
+bash scripts/run.sh verify_svg.py <name.svg> --features <features.json> > /tmp/flat-verify.json; echo "exit=$?"; jq -c '.[] | {id,result,expected,actual}' /tmp/flat-verify.json
 bash scripts/render.sh <name.svg> <name.png> <width> <height> [transparent]
-bash scripts/run.sh compare.py <reference-cropped.png> <name.png> <specimens/> --min-ink-iou X --min-edge-f X --max-color-diff X
+bash scripts/run.sh compare.py <reference-cropped.png> <name.png> <specimens/> --min-ink-iou X --min-edge-f X --max-color-diff X > /tmp/flat-compare.json; echo "exit=$?"; jq -c '{metrics,failed,sheet}' /tmp/flat-compare.json
 ```
 
-Each script prints JSON. Exit 0 means no check failed, 1 means one failed, 2 means the script could not run: fix the cause and run it again. Exit 2 is never a pass. Crop the reference to the subject (one card from a photo) before comparing. Set the thresholds in `SPEC.md` in Phase 2, before drawing, never after you see the numbers. The metrics and what they miss are in `reference/verification.md`.
+Each script prints JSON (the commands above save it under `/tmp` and print one line per row). Exit 0 means no check failed, 1 means one failed, 2 means the script could not run: fix the cause and run it again. Exit 2 is never a pass. Crop the reference to the subject (one card from a photo) before comparing. Set the thresholds in `SPEC.md` in Phase 2, before drawing, never after you see the numbers. The metrics and what they miss are in `reference/verification.md`.
 
 Write every result into `VERIFICATION.md` with the input, the expected result, the actual result copied from the output, and PASS or FAIL. After any edit to the generator, run every check again and re-render every sheet you cite.
 
 ## Presentation step
 
-1. Render the final PNG at each size the spec names and build `specimens/sheet.png` with `compare.py`.
-2. Read the sheet for stated properties: missing regions, wrong counts, text that is not the right words, defects at the edges, shapes clipped by the frame.
-3. When a subagent tool exists, dispatch one fresh critic. Give it the reference and the render only: not the generator, the spec or the history. Ask for a summary under 150 words of what differs. Record it in `VERIFICATION.md` with what changed because of it. Its findings are advice, never approval.
-4. Show the reference and the render side by side to the user and ask for approval. The look is approved only when the user says so in a message.
+Read the "Presentation step" section of `reference/verification.md` when you start Phase 5.
 
 ## When the user cannot be reached
 
-Neither your review nor the critic's is approval. Choose defaults, mark each one Default in `SPEC.md`, record the Phase 3 approval as `not approved (DRAFT)` in `VERIFICATION.md`, and continue through Phase 6 as a **draft**. When the mode is Reference-matched, copy the provenance statement into `README.md` under the status line, since no one heard it. The first line of `README.md` and the first line of your final report both read `DRAFT: look not approved by the user`. The hard-region decision defaults to stylized (`reference/hard-regions.md`). In `PROVENANCE.md` record the mode the brief describes, marked "Default: the user could not be reached", and under its status line say the files are not cleared for publishing until the user confirms the source. Never write "approved" for something the user has not approved.
+Read the "When the user cannot be reached" section of `reference/provenance.md` when you cannot get a user message for the Phase 1 questions or the Phase 3 approval.
 
 ## Deliverables (all required)
 
@@ -93,38 +81,6 @@ Neither your review nor the critic's is approval. Choose defaults, mark each one
 5. The final `<name>.svg` and a `<name>.png` at each stated size
 6. `specimens/`, the comparison sheets
 
-## Common mistakes
+## Common mistakes, rationalizations and red flags
 
-| Mistake | Fix |
-|---|---|
-| Generator saved in `/tmp` or not at all | Make the delivery folder first; the generator lives in `source/`. |
-| "Matches by eye" as the whole check | Run `compare.py` against thresholds set in the spec, and read the sheet. |
-| `<text>` with Georgia or Helvetica | Outline it, or draw the letters. `verify_svg.py` fails it. |
-| Counting pips or feathers by memory | Write the count in `SPEC.md` from the reference; let `--features` check it. |
-| Describing a visible defect in the README instead of fixing it | Give it a disposition in the defect list: Fixed, Allowed by a spec row, Rejected with evidence, or Unfixed at repair limit with `TARGET NOT REACHED`. |
-| Critic findings read and then ignored | Each finding is a row in the defect list. |
-| Picking a card that is mostly hidden | Follow `reference/hard-regions.md`: list candidates, pick a fully visible one, say why. |
-| Embedding the reference or auto-tracing it | Draw from the generator. |
-| Trusting a render from ImageMagick or Quick Look | Use `render.sh`. |
-| Sheet or PNG older than the SVG | Re-render after the last edit. |
-
-## Rationalizations
-
-| Excuse | Reality |
-|---|---|
-| "It's a close match" | Say how close with `compare.py` numbers against the spec's thresholds. |
-| "The generator is in /tmp, the SVG is the deliverable" | A revision then starts from scratch. Source lives in `source/`. |
-| "System fonts are fine, it's a website" | The page renders in whatever the visitor has. Outline the text. |
-| "The user isn't here, so my choices are final" | Your review is not approval. Ship a labelled DRAFT. |
-| "Faces can't be drawn in SVG, so I'll note it at the end" | Ask the hard-region question in Phase 1 and record the answer. |
-| "All checks pass" | A count is not a record. Write each result with expected and actual values. |
-
-## Red flags
-
-- You are about to write a script, generator or source file outside the delivery folder.
-- You are about to write "matches", "close" or "approved" and have no `compare.py` output, or the user has not said so in a message.
-- A render, sheet or PNG you cite is older than the SVG it shows.
-- The SVG contains `<text>`, `<image>`, or a `font-family`.
-- You can see a defect in the render and are about to describe it in the report instead of giving it a row and a disposition.
-- You are on a fourth repair round for one region.
-- A countable feature has no count in `SPEC.md`.
+Read `reference/pitfalls.md` when you start Phase 4 and again before Phase 6.

@@ -21,9 +21,9 @@ This skill is not for choosing an existing font, or for drawing lettering as a o
 
 Run `bash scripts/preflight.sh`. If it exits non-zero, show the user its install instructions and stop. Keep its output: the tool versions go into `VERIFICATION.md`.
 
-Run every script through `bash scripts/run.sh <script.py> ...`. Run the generator with `uv run --no-project --isolated python -I source/make_font.py`. If it imports a package outside the standard library, such as `skia-pathops` to merge overlapping strokes (it reverses contour direction, see `reference/glyph-model.md`), add `--with <package>` for each one: `uv run --no-project --isolated --with skia-pathops python -I source/make_font.py`. List those packages in the README rebuild step. Never call the system Python directly: it has none of the font libraries.
+Run every script through `bash scripts/run.sh <script.py> ...`. Run the generator with `uv run --no-project --isolated python -I source/make_font.py`. If it imports a package outside the standard library, such as `skia-pathops` to merge overlapping strokes (it reverses contour direction, see `reference/glyph-model.md`), add `--with <package>` for each one: `uv run --no-project --isolated --with skia-pathops python -I source/make_font.py`. Send the generator's output to a log: `uv run ... python -I source/make_font.py > /tmp/producing-web-fonts-make_font.log 2>&1; echo "exit=$?"; tail -n 20 /tmp/producing-web-fonts-make_font.log`. Never call the system Python directly: it has none of the font libraries.
 
-Paths in `scripts/`, `reference/` and `examples/` are relative to this skill's folder. Paths in `source/`, `versions/` and `specimens/`, and `fonts.css`, `SPEC.md`, `PROVENANCE.md`, `VERIFICATION.md` and `README.md`, are relative to the delivery folder. The delivery folder layout and every template are in `reference/spec-and-delivery.md`.
+Paths in `scripts/`, `reference/` and `examples/` are relative to this skill's folder. Paths in `source/`, `versions/` and `specimens/`, and `fonts.css`, `SPEC.md`, `PROVENANCE.md`, `VERIFICATION.md` and `README.md`, are relative to the delivery folder. The delivery folder layout and every template are indexed in `reference/spec-and-delivery.md`, which names the one file to read for each artifact.
 
 ## Phases
 
@@ -79,13 +79,13 @@ Re-run the generator for every revision. Never edit the JSON source by hand. The
 Run these for every style:
 
 ```
-bash scripts/run.sh verify_structure.py <font.ttf> <font.woff2>
-bash scripts/run.sh verify_contents.py <font.ttf> <requirements.json>
-bash scripts/run.sh verify_metadata.py <font.ttf> <metadata.json>
-bash scripts/run.sh verify_browser.py <font.woff2> <family> <sample> --css fonts.css
+bash scripts/run.sh verify_structure.py <font.ttf> <font.woff2> > /tmp/producing-web-fonts-structure.json; echo "exit=$?"
+bash scripts/run.sh verify_contents.py <font.ttf> <requirements.json> > /tmp/producing-web-fonts-contents.json; echo "exit=$?"
+bash scripts/run.sh verify_metadata.py <font.ttf> <metadata.json> > /tmp/producing-web-fonts-metadata.json; echo "exit=$?"
+bash scripts/run.sh verify_browser.py <font.woff2> <family> <sample> --css fonts.css > /tmp/producing-web-fonts-browser.json; echo "exit=$?"
 ```
 
-Each script prints a JSON list of results. Exit 0 means no check failed, exit 1 means a check failed, and exit 2 means the script could not run: fix the cause and run it again. Exit 2 is never a pass. For a symbols-only family, the browser sample is the family's own characters.
+Each script writes a JSON list of results to its file; errors still print to the terminal. After each run, print the failures with `jq -c '.[]|select(.status!="PASS")' <file>`, and the check count with `jq length <file>`. To fill `VERIFICATION.md`, print every row with `jq -c '.[]|[.id,.status,.expected,.actual]' <file>`. Use a separate set of files for each style. Exit 0 means no check failed, exit 1 means a check failed, and exit 2 means the script could not run: fix the cause and run it again. Exit 2 is never a pass. For a symbols-only family, the browser sample is the family's own characters.
 
 Write every result into `VERIFICATION.md` from the template, with every field filled in: the input or action, the expected result, the actual result copied from the output, the check id, and PASS or FAIL. Record the test environment from the preflight output, the OS and the date. A check that does not apply, such as kerning in a monospaced face, is recorded as not applicable with the reason.
 
@@ -117,7 +117,7 @@ In `PROVENANCE.md`, record the provenance mode the brief describes, marked "Defa
 - Evidence tiers, the verification matrix, the independence rules, the stale-evidence rule and the test-record format are in `reference/verification.md`. Follow it in Phases 2, 6 and 7.
 - Every requirement row in `SPEC.md` carries an Evidence field naming the check that proves it and the evidence tier that check reaches, as in `reference/spec-and-delivery.md`. A row with no Evidence entry is a question for the user.
 - The final report states the evidence tier of each claim. A claim that rests on tier 1 alone is reported as self-review, not as verified.
-- Known-good versions, the declared change set and the regression check are in `reference/regression.md`. On every revision after the first, write `change_set.json` before editing any glyph, then run `bash scripts/run.sh regress.py <old.ttf> <new.ttf> <change_set.json>` for each style that has an earlier known-good version.
+- Known-good versions, the declared change set and the regression check are in `reference/regression.md`. On every revision after the first, write `change_set.json` before editing any glyph, then run `bash scripts/run.sh regress.py <old.ttf> <new.ttf> <change_set.json> > /tmp/producing-web-fonts-regress.json; echo "exit=$?"` for each style (print results with `jq -c '.[]|[.id,.status,.expected,.actual]' /tmp/producing-web-fonts-regress.json`) that has an earlier known-good version.
 <!-- layer:end -->
 
 ## Deliverables (all required)
@@ -131,38 +131,6 @@ In `PROVENANCE.md`, record the provenance mode the brief describes, marked "Defa
 7. `VERIFICATION.md`
 8. `README.md`, with the status line, file list, known limitations and how to rebuild. A family with Private Use Area characters includes the section on what the symbols mean to screen readers.
 
-## Common mistakes
+## Common mistakes, rationalizations and red flags
 
-| Mistake | Fix |
-|---|---|
-| Writing a licence or copyright holder into the `name` table | Ask the user. Unreachable: use the placeholder defaults above. |
-| Setting `fsType` 0 because the font is meant for the web | `fsType` is the user's choice. The unreachable default is 2. |
-| Delivering your own design choices as final | Get approval in a message, or label the run DRAFT. |
-| Dropping characters from the set (such as punctuation) | The character set is the user's. Ask, and list it in full in `SPEC.md`. |
-| Results only in terminal output or the report | Write `VERIFICATION.md` from the template. |
-| Overwriting the last build | Save each build in `versions/`; never overwrite a version folder. |
-| A screenshot or specimen older than the delivered font | Re-run the checks and re-render after the last build. |
-| No kerning-pair sheet, or kerning silently skipped | Render `pairs`. Without pairs, record kerning as not applicable with the reason. |
-| No README or no stand-alone `fonts.css` | Both are deliverables. |
-| Private Use Area symbols with no note on meaning | Add the README section from the template. |
-| x-height and cap height in a symbols-only font | Declare a symbol box and vertical alignment instead. |
-
-## Rationalizations
-
-| Excuse | Reality |
-|---|---|
-| "The licence is flagged in my summary, so choosing it myself is fine" | The user chooses it. Ask, or write the placeholder default. |
-| "fsType 0 is OK for print and web" | What the file should allow is the user's decision. |
-| "The user isn't here, so my choices are final" | Your review is not approval. Ship a labelled DRAFT. |
-| "All checks pass" | A count is not a record. Write each result with its expected and actual values. |
-| "The screenshot exists" | It shows the build it was taken from. Re-render after the last build. |
-| "Spacing judged by eye" | That is self-review. Render the pair sheet, run the critic, ask the user. |
-
-## Red flags
-
-- You are about to write a licence, copyright holder, `fsType` or version the user did not give you.
-- You are about to write "approved", "final" or "done" and the user has not said so in a message.
-- A specimen or screenshot you cite is older than the font file it shows.
-- A check result exists only in terminal output.
-- A build is about to replace an earlier one outside `versions/`.
-- A deliverable from the list above does not exist yet.
+Read `reference/common-mistakes.md` before Phase 6 and before writing the final report.

@@ -24,13 +24,9 @@ Each check script prints a JSON list. Every item has these keys: `id`, `category
 
 Each script exits 0 when no check fails, 1 when any check fails, and 2 when it cannot run, for example because a file is missing or an input is malformed. Exit 2 is not a failed check and not a pass. The agent fixes the cause and runs the script again.
 
-Run every script through `run.sh`, never with bare `python3`:
+Run every script through `run.sh`, never with bare `python3`. The four check commands are in the Checks section of `SKILL.md`. The regression command is:
 
 ```
-bash scripts/run.sh verify_structure.py <font.ttf> <font.woff2>
-bash scripts/run.sh verify_contents.py <font.ttf> <requirements.json>
-bash scripts/run.sh verify_metadata.py <font.ttf> <metadata.json>
-bash scripts/run.sh verify_browser.py <font.woff2> <family> <sample> [--css fonts.css] [--chrome PATH]
 bash scripts/run.sh regress.py <old.ttf> <new.ttf> <change_set.json>
 ```
 

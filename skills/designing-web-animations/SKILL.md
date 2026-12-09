@@ -27,8 +27,7 @@ brainstorming disagree, this skill wins.
 
 Visual judgment, both in the interview and in drawing and checking sprites,
 is where smaller models fall short. Use the most capable model your runtime
-offers: for Anthropic, Fable, then Opus; for OpenAI, its top-tier model; or
-a model built for visual work if your human partner names one.
+offers, or a model built for visual work if your human partner names one.
 
 - **If this session is running on a smaller model,** say so in one line
   before your first question and recommend switching. Continue if they
@@ -123,7 +122,7 @@ The review step:
    cell. The page shows a loop at on-screen size, then each frame at
    on-screen size and enlarged, on the site's background.
 2. Screenshot the page with a headless browser, for example
-   `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars --window-size=1400,900 --screenshot=<shot.png> file://<out.html>`.
+   `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars --window-size=1400,900 --screenshot=<shot.png> file://<out.html> > /tmp/designing-web-animations-shot.log 2>&1; echo "exit=$?"; tail -n 5 /tmp/designing-web-animations-shot.log`.
    Avoid `qlmanage` thumbnails: they are square and white-backed, so the
    sprite is never seen on the real background.
 3. Look at the screenshot yourself. Fix clipping, overlaps, seams, and

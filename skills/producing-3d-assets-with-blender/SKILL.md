@@ -21,6 +21,8 @@ shows outcomes the game decided. It never decides them.
 Run `bash scripts/preflight.sh`. If it exits non-zero, show the user its install instructions and stop.
 All Blender work goes through `bash scripts/blender_run.sh <script.py> --flag value ...` (headless, exits
 non-zero on Python errors; the wrapper adds the `--` separator itself, so do not pass one).
+Run it as `bash scripts/blender_run.sh <script.py> --flag value ... > /tmp/blender-<script>.log 2>&1; echo "exit=$?"; tail -n 40 /tmp/blender-<script>.log`.
+If exit is not 0, run `grep -nE 'Error|Traceback' /tmp/blender-<script>.log | head -n 20` and read the log around those lines.
 Paths below are relative to this skill's folder.
 
 ## Phases
@@ -31,7 +33,7 @@ Paths below are relative to this skill's folder.
 | 2 | Spec | Fill in the spec template from `reference/spec-and-delivery.md` and save it as `SPEC.md`. List what will not export cleanly (`reference/gltf-export-gotchas.md`). | `SPEC.md` exists and the user has been shown it. |
 | 3 | Build | Write parameterized `bpy` modules (start from `examples/dice/make_dice.py`). Save the `.blend`. | The script runs headless and saves `source/<name>.blend`. |
 | 4 | Review | `render_previews.py` (several views, `--floor`). Read every PNG yourself, and read every PNG again after each re-render. Fix, re-render, repeat. Then show the user. | The user has approved the look in a message. |
-| 5 | Export | `export_glb.py`, then `node scripts/validate_glb.mjs`. | Validator and budgets pass, and every node and material name in the spec is in the output. |
+| 5 | Export | `export_glb.py`, then `node scripts/validate_glb.mjs <file.glb> > /tmp/glb-validate.log 2>&1; echo "exit=$?"; grep -nE '^(PASS|FAIL|INFO)' /tmp/glb-validate.log \| head -n 40`. Read the `--- scene inventory ---` section of the log only when checking spec node names or writing the README node tree. | Validator and budgets pass, and every node and material name in the spec is in the output. |
 | 6 | Browser | Start from `examples/dice/web/`. Load the GLB, screenshot it, read the screenshot, exercise every interaction the spec lists. | Each spec behavior has been seen working in a browser. |
 | 7 | Deliver | Folder layout and README from `reference/spec-and-delivery.md`. | Every deliverable below exists. |
 
@@ -83,7 +85,7 @@ of symmetric bodies, then relabel the resting face with a cube symmetry so it sh
 | "The user isn't here, so my review counts as approval" | It does not. Ship as a labelled DRAFT. |
 | "The choices are in the README, a spec file is redundant" | Phase 2 needs `SPEC.md` so the next person can see and change what was decided. |
 | "I only changed a color, I don't need to re-open the other previews" | Open every re-rendered image. Lighting and reflections change everywhere. |
-| "The tests printed PASS in the tail" | Read the whole output, or rerun it uncut. |
+| "The tests printed PASS in the tail" | Write the output to `/tmp/<name>.log` and run `grep -nE 'PASS\|FAIL' /tmp/<name>.log \| head -n 40`. Every check must show PASS. On any FAIL, read the log lines around it. |
 | "It exported without errors, so it's done" | Validate it and load it in the viewer. |
 
 ## Red flags

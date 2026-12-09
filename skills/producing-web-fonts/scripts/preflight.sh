@@ -5,6 +5,7 @@
 # version is printed when it is installed, but no script uses it yet.
 set -u
 MISSING=0
+. "$(cd "$(dirname "$0")" && pwd)/pins.sh"
 
 if command -v uv >/dev/null 2>&1; then
   echo "uv: $(command -v uv) ($(uv --version))"
@@ -60,7 +61,7 @@ fi
 
 if command -v uv >/dev/null 2>&1; then
   if LIBS="$(uv run --quiet --no-project --isolated \
-      --with fonttools==4.69.1 --with brotli==1.2.1 --with opentype-sanitizer==9.2.0 --with pillow==13.0.0 --with numpy==2.5.5 \
+      "${PIN_ARGS[@]}" \
       python -I -c '
 import importlib.metadata as m
 from PIL import features

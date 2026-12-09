@@ -23,8 +23,8 @@ if [ ! -f "$DIR/$SCRIPT" ]; then
   exit 2
 fi
 
-# The versions are pinned to the ones the skill's tests and runs used. Change them
-# here and in preflight.sh together, then re-run both test folders.
+# The versions are pinned in pins.sh, shared with preflight.sh.
+. "$DIR/pins.sh"
 exec uv run --no-project --isolated \
-  --with fonttools==4.69.1 --with brotli==1.2.1 --with opentype-sanitizer==9.2.0 --with pillow==13.0.0 --with numpy==2.5.5 \
+  "${PIN_ARGS[@]}" \
   python -I "$DIR/$SCRIPT" "$@"

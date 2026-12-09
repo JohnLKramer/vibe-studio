@@ -29,3 +29,7 @@ Do not state or imply that the result is lawful, original, or free of third-part
 ## Cleared for publishing
 
 Ask: "Is this graphic cleared for publishing on a website?" Record yes or no in `PROVENANCE.md`. A DRAFT run records "not confirmed (DRAFT)" and still builds every file so the user can review it. If the user answers no, deliver the source and sheets for review and no web-ready SVG; the README says so.
+
+## When the user cannot be reached
+
+Neither your review nor the critic's is approval. Choose defaults, mark each one Default in `SPEC.md`, record the Phase 3 approval as `not approved (DRAFT)` in `VERIFICATION.md`, and continue through Phase 6 as a **draft**. When the mode is Reference-matched, copy the provenance statement into `README.md` under the status line, since no one heard it. The first line of `README.md` and the first line of your final report both read `DRAFT: look not approved by the user`. The hard-region decision defaults to stylized (`reference/hard-regions.md`). In `PROVENANCE.md` record the mode the brief describes, marked "Default: the user could not be reached", and under its status line say the files are not cleared for publishing until the user confirms the source. Never write "approved" for something the user has not approved.
